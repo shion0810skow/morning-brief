@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 /**
  * 毎朝 08:00 JST に GitHub Actions から実行され、
- * Gemini API（Google 検索グラウンディング）＋公式OGP画像取得で
- * src/data/seed-digests.json を最新化するスクリプト。
+ * 1) 国内外の公式メディアRSS/Atomから6ジャンルの最新記事を直接収集（完全無料・API検索枠不要）
+ * 2) Gemini API（検索ツールなしの無料テキスト枠）で厳選・日本語要約・ポイント作成
+ *    ※万一 Gemini API が利用できない・無料枠超過時も、収集記事をそのまま安全に整形して更新
+ * 3) 各公式ページから公式サムネイル画像（OGP）を取得
+ * して src/data/seed-digests.json を更新するスクリプト。
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -11,15 +14,47 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.resolve(__dirname, "../src/data/seed-digests.json");
 
-const API_KEY = process.env.GEMINI_API_KEY;
+const API_KEY = process.env.GEMINI_API_KEY || "";
 const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
-const FALLBACK_MODELS = [MODEL, "gemini-3.5-flash", "gemini-2.5-flash"];
+const FALLBACK_MODELS = [MODEL, "gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash"];
 const MAX_DAYS = 30;
 
-if (!API_KEY) {
-  console.error("Error: GEMINI_API_KEY が設定されていません。GitHub Secrets に登録してください。");
-  process.exit(1);
-}
+const USER_AGENT =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+
+const FEEDS = [
+  // テクノ・音楽
+  { category: "techno", lang: "en", source: "Mixmag", url: "https://mixmag.net/rss.xml" },
+  { category: "techno", lang: "en", source: "DJ Mag", url: "https://djmag.com/rss.xml" },
+  { category: "techno", lang: "en", source: "Attack Magazine", url: "https://www.attackmagazine.com/feed/" },
+  { category: "techno", lang: "ja", source: "iFLYER / 音楽", url: "https://news.google.com/rss/search?q=%E3%83%86%E3%82%AF%E3%83%8E+%E3%82%AF%E3%83%A9%E3%83%96+%E3%83%95%E3%82%A7%E3%82%B9+when:7d&hl=ja&gl=JP&ceid=JP:ja" },
+
+  // 音楽機材（電子楽器・シンセ・モジュラー・DJ機材を最優先＋DTM・ギター・オーディオ）
+  { category: "gear", lang: "en", source: "Synth Anatomy", url: "https://synthanatomy.com/feed/", priority: true },
+  { category: "gear", lang: "en", source: "Gearnews", url: "https://www.gearnews.com/feed/", priority: true },
+  { category: "gear", lang: "ja", source: "DTMステーション", url: "https://www.dtmstation.com/feed" },
+  { category: "gear", lang: "ja", source: "AV Watch", url: "https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf" },
+
+  // クルマ
+  { category: "cars", lang: "ja", source: "Car Watch", url: "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf" },
+  { category: "cars", lang: "ja", source: "Response", url: "https://response.jp/rss/index.rdf" },
+  { category: "cars", lang: "ja", source: "Motor-Fan", url: "https://motor-fan.jp/feed/" },
+
+  // 最新技術・テクノロジー（メカ・機構系を重視＋AI・ガジェット）
+  { category: "tech", lang: "en", source: "New Atlas Robotics", url: "https://newatlas.com/robotics/index.rss", priority: true },
+  { category: "tech", lang: "en", source: "Hackaday", url: "https://hackaday.com/blog/feed/", priority: true },
+  { category: "tech", lang: "en", source: "IEEE Spectrum", url: "https://spectrum.ieee.org/feeds/topic/robotics.rss", priority: true },
+  { category: "tech", lang: "ja", source: "MONOist", url: "https://rss.itmedia.co.jp/rss/2.0/monoist.xml", priority: true },
+  { category: "tech", lang: "ja", source: "GIGAZINE", url: "https://gigazine.net/news/rss_2.0/" },
+  { category: "tech", lang: "ja", source: "ITmedia AI+", url: "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml" },
+
+  // 旅行
+  { category: "travel", lang: "ja", source: "TRAICY", url: "https://www.traicy.com/feed" },
+  { category: "travel", lang: "ja", source: "トラベル Watch", url: "https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf" },
+
+  // ライフハック
+  { category: "lifehack", lang: "ja", source: "Lifehacker Japan", url: "https://www.lifehacker.jp/feed/index.xml" },
+];
 
 function getTodayJST() {
   const now = new Date();
@@ -37,6 +72,84 @@ function getTodayJST() {
   return { date, timestamp: `${date} ${parts.hour}:${parts.minute} JST` };
 }
 
+function decodeEntities(str) {
+  return String(str || "")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&#x27;/g, "'")
+    .replace(/&#8217;/g, "’")
+    .replace(/&#8220;|&#8221;/g, '"')
+    .replace(/&#8211;|&#8212;/g, "—")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function parseRssItems(xml, feed) {
+  const items = [];
+  const blocks = xml.match(/<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/gi) || [];
+
+  for (const block of blocks.slice(0, 8)) {
+    const titleMatch = block.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    const linkHrefMatch = block.match(/<link[^>]+href=["']([^"']+)["'][^>]*\/?>/i);
+    const linkTagMatch = block.match(/<link[^>]*>([\s\S]*?)<\/link>/i);
+    const descMatch =
+      block.match(/<description[^>]*>([\s\S]*?)<\/description>/i) ||
+      block.match(/<summary[^>]*>([\s\S]*?)<\/summary>/i) ||
+      block.match(/<content:encoded[^>]*>([\s\S]*?)<\/content:encoded>/i);
+    const imgMatch =
+      block.match(/<media:content[^>]+url=["']([^"']+)["']/i) ||
+      block.match(/<media:thumbnail[^>]+url=["']([^"']+)["']/i) ||
+      block.match(/<enclosure[^>]+url=["']([^"']+\.(?:jpg|jpeg|png|webp|avif)[^"']*)["']/i);
+
+    const title = decodeEntities(titleMatch?.[1] || "");
+    const rawLink = (linkHrefMatch?.[1] || linkTagMatch?.[1] || "").trim();
+    const url = decodeEntities(rawLink).replace(/\s+/g, "");
+    const snippet = decodeEntities(descMatch?.[1] || "").slice(0, 260);
+    const rssImage = imgMatch?.[1]?.replaceAll("&amp;", "&") || null;
+
+    if (!title || !url || !url.startsWith("http")) continue;
+    items.push({
+      category: feed.category,
+      lang: feed.lang,
+      source: feed.source,
+      priority: Boolean(feed.priority),
+      title,
+      snippet,
+      url,
+      rssImage,
+    });
+  }
+  return items;
+}
+
+async function fetchAllFeeds() {
+  const results = await Promise.all(
+    FEEDS.map(async (feed) => {
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 10000);
+        const res = await fetch(feed.url, {
+          redirect: "follow",
+          signal: controller.signal,
+          headers: { "User-Agent": USER_AGENT, Accept: "application/rss+xml, application/xml, text/xml, */*" },
+        });
+        clearTimeout(timer);
+        if (!res.ok) return [];
+        const xml = await res.text();
+        return parseRssItems(xml, feed);
+      } catch {
+        return [];
+      }
+    })
+  );
+  return results.flat();
+}
+
 function extractImageFromHtml(html, baseUrl) {
   if (!html) return null;
   const patterns = [
@@ -47,48 +160,216 @@ function extractImageFromHtml(html, baseUrl) {
     /<meta[^>]+(?:property|name)=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/i,
     /<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']twitter:image(?::src)?["']/i,
   ];
-
-  let raw = null;
   for (const pat of patterns) {
     const m = html.match(pat);
     if (m?.[1]) {
       const candidate = m[1].trim().replaceAll("&amp;", "&");
       if (candidate && !candidate.startsWith("data:")) {
-        raw = candidate;
-        break;
+        try {
+          return new URL(candidate, baseUrl).toString();
+        } catch {
+          return candidate;
+        }
       }
     }
   }
-  if (!raw) return null;
-  try {
-    return new URL(raw, baseUrl).toString();
-  } catch {
-    return raw;
-  }
+  return null;
 }
 
-async function resolveOfficialMedia(articleUrl) {
+async function resolveOfficialMedia(articleUrl, fallbackImg) {
   try {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 10000);
+    const timer = setTimeout(() => controller.abort(), 9000);
     const res = await fetch(articleUrl, {
       redirect: "follow",
       signal: controller.signal,
       headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "User-Agent": USER_AGENT,
         Accept: "text/html,application/xhtml+xml",
         "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
       },
     });
     clearTimeout(timer);
     const finalUrl = res.url || articleUrl;
-    if (!res.ok) return { url: finalUrl, image: null };
+    if (!res.ok) return { url: finalUrl, image: fallbackImg || null };
     const html = await res.text();
-    return { url: finalUrl, image: extractImageFromHtml(html, finalUrl) };
+    return { url: finalUrl, image: extractImageFromHtml(html, finalUrl) || fallbackImg || null };
   } catch {
-    return { url: articleUrl, image: null };
+    return { url: articleUrl, image: fallbackImg || null };
   }
+}
+
+async function curateWithGemini(candidates, date, timestamp) {
+  if (!API_KEY) return null;
+
+  const compact = candidates.map((c, idx) => ({
+    idx,
+    category: c.category,
+    lang: c.lang,
+    source: c.source,
+    priority: c.priority,
+    title: c.title,
+    snippet: c.snippet,
+  }));
+
+  const prompt = `あなたは個人向け朝刊アプリの編集長です。以下の「実在する最新記事候補リスト」から、合計18〜22件を厳選し、自然な日本語のダイジェストJSONを作成してください。
+
+選定ルール:
+- 全6ジャンル（techno, gear, cars, tech, travel, lifehack）からバランスよく各3〜4件選ぶ
+- gear（音楽機材）は電子楽器・シンセ・モジュラー・サンプラー・DJ機材の新製品・アップデート等のニュースがあれば漏らさず最優先で選び、あわせてDTM・ギター/エフェクター・オーディオも幅広く選ぶ
+- tech（最新技術）はロボット・アクチュエータ・機構・精密機械などの「メカ・機構」系を2〜3件必ず含め、AI・ガジェットも1〜2件含める
+- 英語記事（lang: "en"）の title / summary / takeaway / keyPoints はすべて自然でわかりやすい日本語に翻訳・要約する
+- 異なるジャンルからちょうど3件だけ featured: true にする
+- 出力する記事は必ず候補の idx を指定すること（URLや記事を捏造しない）
+
+出力は必ず次のJSONオブジェクトのみ（Markdownコードブロックや前置き説明なし）:
+{
+  "overview": "今日の全体ハイライトを2文以内の日本語で要約",
+  "selected": [
+    {
+      "idx": 0,
+      "featured": true,
+      "title": "日本語の見出し",
+      "summary": "2〜3文のわかりやすい日本語要約",
+      "takeaway": "1文の要点ポイント",
+      "keyPoints": ["要点1", "要点2"],
+      "tags": ["タグ1", "タグ2", "タグ3"]
+    }
+  ]
+}
+
+記事候補リスト:
+${JSON.stringify(compact)}`;
+
+  for (const modelName of [...new Set(FALLBACK_MODELS)]) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+      modelName
+    )}:generateContent?key=${encodeURIComponent(API_KEY)}`;
+
+    console.log(`Trying Gemini text curation with ${modelName}...`);
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          generationConfig: {
+            temperature: 0.25,
+            responseMimeType: "application/json",
+          },
+        }),
+      });
+
+      if (!res.ok) {
+        const errText = await res.text();
+        console.warn(`Gemini ${modelName} unavailable (${res.status}): ${errText.slice(0, 220)}`);
+        continue;
+      }
+
+      const data = await res.json();
+      const rawText = (data.candidates?.[0]?.content?.parts || [])
+        .map((p) => p.text || "")
+        .join("\n")
+        .trim();
+      const jsonMatch = rawText.match(/\{[\s\S]*\}/);
+      if (!jsonMatch) continue;
+
+      const parsed = JSON.parse(jsonMatch[0]);
+      if (!Array.isArray(parsed.selected) || parsed.selected.length < 6) continue;
+
+      const articles = [];
+      const usedIdx = new Set();
+      for (const item of parsed.selected) {
+        const cand = candidates[item.idx];
+        if (!cand || usedIdx.has(item.idx)) continue;
+        usedIdx.add(item.idx);
+        articles.push({
+          id: `${date}-${cand.category}-${String(articles.length + 1).padStart(2, "0")}`,
+          category: cand.category,
+          featured: Boolean(item.featured),
+          lang: cand.lang,
+          source: cand.source,
+          title: String(item.title || cand.title),
+          summary: String(item.summary || cand.snippet || cand.title),
+          takeaway: String(item.takeaway || ""),
+          keyPoints: Array.isArray(item.keyPoints) ? item.keyPoints.map(String).slice(0, 3) : [],
+          tags: Array.isArray(item.tags) ? item.tags.map(String).slice(0, 4) : [cand.source],
+          url: cand.url,
+          rssImage: cand.rssImage,
+        });
+      }
+
+      if (articles.length >= 6) {
+        console.log(`Gemini (${modelName}) curated ${articles.length} articles!`);
+        return {
+          overview: String(parsed.overview || `${date}の最新6ジャンルダイジェストです。`),
+          articles,
+        };
+      }
+    } catch (err) {
+      console.warn(`Gemini ${modelName} error:`, err.message);
+    }
+  }
+  return null;
+}
+
+function curateDirectFallback(candidates, date) {
+  console.log("Using direct RSS curation fallback (0 API cost).");
+  const targets = { techno: 3, gear: 4, cars: 3, tech: 5, travel: 3, lifehack: 3 };
+  const picked = [];
+  const featuredCats = new Set();
+
+  for (const [cat, limit] of Object.entries(targets)) {
+    const pool = candidates
+      .filter((c) => c.category === cat)
+      .sort((a, b) => Number(b.priority) - Number(a.priority));
+
+    // Diversify across sources within the category
+    const bySource = new Map();
+    for (const item of pool) {
+      if (!bySource.has(item.source)) bySource.set(item.source, []);
+      bySource.get(item.source).push(item);
+    }
+
+    const selected = [];
+    let round = 0;
+    while (selected.length < limit) {
+      let added = false;
+      for (const list of bySource.values()) {
+        if (list[round] && selected.length < limit) {
+          selected.push(list[round]);
+          added = true;
+        }
+      }
+      if (!added) break;
+      round++;
+    }
+
+    selected.forEach((cand, i) => {
+      const makeFeatured =
+        i === 0 && featuredCats.size < 3 && ["gear", "tech", "cars", "techno"].includes(cat);
+      if (makeFeatured) featuredCats.add(cat);
+      picked.push({
+        id: `${date}-${cat}-${String(i + 1).padStart(2, "0")}`,
+        category: cat,
+        featured: makeFeatured,
+        lang: cand.lang,
+        source: cand.source,
+        title: cand.title,
+        summary: cand.snippet || `${cand.source} からの最新記事です。詳細は元記事リンクから確認できます。`,
+        takeaway: `${cand.source} 掲載の注目トピック。`,
+        keyPoints: [],
+        tags: [cand.source],
+        url: cand.url,
+        rssImage: cand.rssImage,
+      });
+    });
+  }
+
+  return {
+    overview: `${date}の国内外6ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、旅行、ライフハック）の最新ニュースを公式メディアから自動収集しました。`,
+    articles: picked,
+  };
 }
 
 async function main() {
@@ -97,122 +378,45 @@ async function main() {
     ? JSON.parse(fs.readFileSync(DATA_PATH, "utf8"))
     : { digests: [] };
 
-  const previousTitles = (existing.digests?.[0]?.articles || [])
-    .map((a) => `- ${a.title}`)
-    .slice(0, 25)
-    .join("\n");
+  const previousUrls = new Set(
+    (existing.digests || [])
+      .slice(0, 5)
+      .flatMap((d) => (d.articles || []).map((a) => a.url))
+  );
 
-  const prompt = `今日（${date}・日本時間）の最新ニュースをWeb検索し、以下の6ジャンルから合計18〜22件の日本語ダイジェストを作成してください。
-海外メディアの記事も積極的に拾い、海外記事は自然な日本語に要約して lang を "en"、国内記事は "ja" にしてください。
+  console.log(`Fetching official RSS feeds for ${date}...`);
+  const allFetched = await fetchAllFeeds();
+  const seenUrl = new Set();
+  const candidates = allFetched.filter((item) => {
+    if (seenUrl.has(item.url) || previousUrls.has(item.url)) return false;
+    seenUrl.add(item.url);
+    return true;
+  });
 
-${previousTitles ? `直近で掲載済みの記事（重複を避けて新しいニュースを優先してください）:\n${previousTitles}\n` : ""}
-対象ジャンル（category 値）:
-- techno: テクノ・音楽（Resident Advisor, Mixmag, クラブ・フェス・新譜など、3件目安）
-- gear: 音楽機材（電子楽器・シンセサイザー・モジュラーシンセ/Eurorack・サンプラー・DJ機材の新製品・アップデート等のニュースが出たときは漏らさず最優先で拾う〈新着がない日に無理な水増しはしない〉。あわせてDTM/制作機材〈オーディオI/F・モニター・プラグイン〉、ギター/エフェクター、リスニングオーディオ〈レコードプレイヤー等〉も幅広く収録。3〜4件目安）
-- cars: クルマ（新車, EV, スポーツカー, Car Watch, Response, Motor-Fanなど、3件目安）
-- tech: 最新技術・テクノロジー（とくにロボット・アクチュエータ・減速機・精密機械・新機構・ハードウェア工学などの「メカ・機構」系を2〜3件必ず含め、あわせてAI・ガジェット系も1〜2件含める。MONOist, IEEE Spectrum, New Atlas, Hackaday, GIGAZINE, ITmedia, The Vergeなど。4件目安）
-- travel: 旅行（航空・マイル, 新規ホテル, 観光スポット, セール情報, TRAICYなど、3件目安）
-- lifehack: ライフハック（仕事術, 生産性向上, 便利アプリ・自動化, Lifehackerなど、3件目安）
-
-出力は必ず次のJSONオブジェクトのみ（Markdownコードブロックや前置き説明なし）で返してください:
-{
-  "date": "${date}",
-  "generatedAt": "${timestamp}",
-  "overview": "今日の全体ハイライトを2文以内の日本語で要約",
-  "articles": [
-    {
-      "id": "${date}-gear-01",
-      "category": "gear",
-      "featured": true,
-      "lang": "en",
-      "source": "媒体名",
-      "title": "日本語の見出し",
-      "summary": "2〜3文のわかりやすい日本語要約",
-      "takeaway": "1文の要点ポイント",
-      "keyPoints": ["要点1", "要点2", "要点3"],
-      "tags": ["タグ1", "タグ2", "タグ3"],
-      "url": "検索で取得した実在する記事URL"
-    }
-  ]
-}
-制約:
-- 異なるジャンルから3件だけ featured: true にする
-- すべての url は実在する個別記事のURLを使う`;
-
-  const modelsToTry = [...new Set(FALLBACK_MODELS)];
-  let data = null;
-  let lastError = null;
-
-  for (const modelName of modelsToTry) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-      modelName
-    )}:generateContent?key=${encodeURIComponent(API_KEY)}`;
-
-    console.log(`Fetching daily digest for ${date} using ${modelName}...`);
-    const res = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        tools: [{ google_search: {} }],
-        generationConfig: { temperature: 0.3 },
-      }),
-    });
-
-    if (res.ok) {
-      data = await res.json();
-      break;
-    }
-
-    const errText = await res.text();
-    lastError = `Gemini API error (${res.status} on ${modelName}): ${errText.slice(0, 400)}`;
-    console.warn(lastError);
-    if (res.status !== 404) {
-      break;
-    }
+  console.log(`Collected ${candidates.length} fresh candidate articles across 6 categories.`);
+  if (candidates.length === 0) {
+    throw new Error("公式RSSから記事を取得できませんでした");
   }
 
-  if (!data) {
-    throw new Error(lastError || "Gemini API 呼び出しに失敗しました");
-  }
-  const rawText = (data.candidates?.[0]?.content?.parts || [])
-    .map((p) => p.text || "")
-    .join("\n")
-    .trim();
-
-  const jsonMatch = rawText.match(/\{[\s\S]*\}/);
-  if (!jsonMatch) {
-    throw new Error("Gemini 応答から JSON を抽出できませんでした");
+  // Cap candidates sent to LLM to keep token usage tiny & fast
+  const perCatCap = { techno: 8, gear: 12, cars: 8, tech: 14, travel: 8, lifehack: 8 };
+  const trimmed = [];
+  for (const [cat, cap] of Object.entries(perCatCap)) {
+    const items = candidates.filter((c) => c.category === cat).slice(0, cap);
+    trimmed.push(...items);
   }
 
-  const parsed = JSON.parse(jsonMatch[0]);
-  if (!Array.isArray(parsed.articles) || parsed.articles.length === 0) {
-    throw new Error("記事配列が空でした");
-  }
+  const curated =
+    (await curateWithGemini(trimmed, date, timestamp)) ||
+    curateDirectFallback(trimmed, date);
 
-  const validCats = new Set(["techno", "gear", "cars", "tech", "travel", "lifehack"]);
-  const cleanedArticles = parsed.articles
-    .filter((a) => a && validCats.has(a.category) && a.title && a.url)
-    .map((a, idx) => ({
-      id: a.id || `${date}-${a.category}-${String(idx + 1).padStart(2, "0")}`,
-      category: a.category,
-      featured: Boolean(a.featured),
-      lang: a.lang === "en" ? "en" : "ja",
-      source: String(a.source || "Web"),
-      title: String(a.title),
-      summary: String(a.summary || ""),
-      takeaway: String(a.takeaway || ""),
-      keyPoints: Array.isArray(a.keyPoints) ? a.keyPoints.map(String) : [],
-      tags: Array.isArray(a.tags) ? a.tags.map(String).slice(0, 4) : [],
-      url: String(a.url),
-    }));
-
-  console.log(`Resolving official OGP images for ${cleanedArticles.length} articles...`);
+  console.log(`Resolving official OGP images for ${curated.articles.length} articles...`);
   const enrichedArticles = await Promise.all(
-    cleanedArticles.map(async (article) => {
-      const media = await resolveOfficialMedia(article.url);
+    curated.articles.map(async (article) => {
+      const media = await resolveOfficialMedia(article.url, article.rssImage);
+      const { rssImage: _ignore, ...rest } = article;
       return {
-        ...article,
+        ...rest,
         url: media.url,
         image: media.image || null,
       };
@@ -222,7 +426,7 @@ ${previousTitles ? `直近で掲載済みの記事（重複を避けて新しい
   const newDigest = {
     date,
     generatedAt: timestamp,
-    overview: String(parsed.overview || ""),
+    overview: curated.overview,
     articles: enrichedArticles,
   };
 
