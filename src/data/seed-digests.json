@@ -1,0 +1,650 @@
+{
+  "digests": [
+    {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21 22:35 JST",
+      "overview": "音楽機材ではElektron限定モデルやTeenage Engineeringの戦略転換、クルマではケータハムEVスポーツや次期GR86実験車が注目。最新技術では電動Atlas・QDDアクチュエータ・モーターレス折り紙機構といったメカ系に加え、軽量ローカルAIの躍進も盛りだくさんです。",
+      "articles": [
+        {
+          "id": "2026-12-21-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Elektron / Synth Anatomy",
+          "title": "Elektron、世界400台限定の「Digitakt II / Digitone II Urskog Edition」を発表",
+          "summary": "Elektronが森をテーマにした超限定モデル「Urskog Edition」を投入。Digitakt IIはフォレストブラウン、Digitone IIはフォレストグリーン仕上げとなり、専用ボタンキャップやコットンポーチ、特別起動画面が付属します。",
+          "takeaway": "人気グルーヴボックス2機種の世界限定400台スペシャルカラー。コレクターズアイテム化必至。",
+          "keyPoints": [
+            "Digitakt II（フォレストブラウン）とDigitone II（フォレストグリーン）の2機種を展開",
+            "専用パッケージ、コットンポーチ、カスタムボタンキャップ、特別ブート画面を同梱",
+            "部品コスト高騰に伴うElektron全体の価格改定も別途進められている"
+          ],
+          "tags": [
+            "Elektron",
+            "Digitakt II",
+            "Digitone II",
+            "シンセ"
+          ],
+          "image": "https://www.elektron.se/media/2025/11/Tonverk-hero-3560x2000-1-scaled.avif",
+          "url": "https://www.elektron.se/urskog-edition"
+        },
+        {
+          "id": "2026-12-21-cars-01",
+          "category": "cars",
+          "featured": true,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ケータハムのEVスポーツ「PROJECT V」、走行可能プロトタイプをCES 2027で米国初公開へ",
+          "summary": "英ケータハムの軽量EVスポーツクーペ「PROJECT V」の走行可能なプロトタイプが、2027年1月のCES 2027（ENEOSブース）で米国初披露されることが決定。ヤマハ発動機のeアクスルとENEOSの液浸冷却技術が組み合わされています。",
+          "takeaway": "日本勢の技術（ヤマハ×ENEOS）を載せた軽量EVスポーツが量産へ大きく前進。",
+          "keyPoints": [
+            "2027年1月開催のCES 2027にて走行可能なプロトタイプを米国初公開",
+            "ヤマハ発動機のeアクスルとENEOSのバッテリー冷却技術を採用",
+            "ケータハムらしいライトウェイト思想と電動パワートレインの両立を目指す"
+          ],
+          "tags": [
+            "Caterham",
+            "EVスポーツ",
+            "CES2027",
+            "ヤマハ"
+          ],
+          "image": "https://car.watch.impress.co.jp/img/car/list/2165/228/01.jpg",
+          "url": "https://car.watch.impress.co.jp/docs/news/2165228.html"
+        },
+        {
+          "id": "2026-12-21-techno-01",
+          "category": "techno",
+          "featured": true,
+          "lang": "en",
+          "source": "Resident Advisor",
+          "title": "ロンドンの名門クラブ「fabric」、2027年ワールドツアーを発表—Ellen AllienやHelena Hauffら参戦",
+          "summary": "ロンドンを象徴するクラブfabricが2027年初頭に向けた大規模ワールドツアーを発表。Daniel Avery、Ellen Allien、Helena Hauffら実力派アンダーグラウンド勢を擁し、ヨハネスブルグ、ケープタウン、メキシコシティなどを巡回します。",
+          "takeaway": "欧州発のクラブブランドが南アフリカ・中南米シーンへ本格進出する象徴的ツアー。",
+          "keyPoints": [
+            "Daniel Avery、Ellen Allien、Helena Hauffら重量級アーティストが出演予定",
+            "ヨハネスブルグ、ケープタウン、メキシコシティなどグローバルな開催地を選定",
+            "世界各地のローカル・クラブコミュニティとの連携強化が加速"
+          ],
+          "tags": [
+            "fabric",
+            "Techno",
+            "ワールドツアー",
+            "RA"
+          ],
+          "image": "https://theplayground.co.uk/wp-content/uploads/2026/11/Untitled-1100-x-756-px-16-1024x704.png",
+          "url": "https://theplayground.co.uk/fabric-world-tour-brings-johannesburg-cape-town-and-mexico-city-dates-in-2027/"
+        },
+        {
+          "id": "2026-12-21-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag / Resident Advisor",
+          "title": "2026年クラブシーン総括：Mixmagが選ぶ注目アーティスト＆RA年間ベストミックス",
+          "summary": "年末恒例の総括企画が各誌で公開。Mixmagは『BANK STORM』EPで注目を浴びたオーストラリアのMoktarらを今年の顔に選出。Resident AdvisorはFløristやLoidisによるディープテック／ダブテクノの秀作ミックスを取り上げています。",
+          "takeaway": "年末年始のディグに最適な年間ベスト＆ミックス特集が出揃うタイミング。",
+          "keyPoints": [
+            "Mixmagが地域シーンとグローバルを繋ぐ気鋭セレクターとしてMoktarらを特集",
+            "RA年間ベストではディープテック（Flørist）や重厚なダブテクノ（Loidis）が高評価",
+            "大型フェスも豪華ヘッドライナー偏重からコミュニティ重視・サステナブル路線へ移行"
+          ],
+          "tags": [
+            "年間ベスト",
+            "Mixmag",
+            "DubTechno",
+            "DJミックス"
+          ],
+          "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
+          "url": "https://mixmag.net/feature/artists-djs-producers-defined-year-2026-best-dance-electronic-music"
+        },
+        {
+          "id": "2026-12-21-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Resident Advisor",
+          "title": "5,000組超を網羅するラテンアメリカ電子音楽アーカイブ「Discótica」始動",
+          "summary": "ラテンアメリカの電子音楽アーティスト5,000組以上を登録した大規模デジタルアーカイブ「Discótica」が公開。欧州では北アイルランドの『Free The Night』など、独立系ベニューを守るための法改正運動も続いています。",
+          "takeaway": "アンダーグラウンド音楽の歴史をデジタル保存し、夜間文化を守る動きが世界規模で進展。",
+          "keyPoints": [
+            "中南米の電子音楽アーティスト5,000組超を体系化した「Discótica」がローンチ",
+            "北アイルランドなどで古い営業許可法の見直しを求めるナイトカルチャー保護運動が活発化",
+            "年末年始はメルボルンやサンフランシスコなど世界各地で大型NYEパーティが開催予定"
+          ],
+          "tags": [
+            "アーカイブ",
+            "クラブカルチャー",
+            "電子音楽"
+          ],
+          "url": "https://ra.co/festivals"
+        },
+        {
+          "id": "2026-12-21-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag / RTS.FM",
+          "title": "Teenage Engineering、スタンドアロン・シンセ戦略転換の波紋とOP-XY大型「OS 1.2.0」配信",
+          "summary": "Teenage Engineering幹部の発言により、今後のスタンドアロン・シンセ製造からの戦略転換が業界で大きな話題に。一方、既存機へのソフトウェア投資は続いており、OP-XY向けに新ドラムシンセやマルチチャンネルUSBオーディオを追加するOS 1.2.0が公開されました。",
+          "takeaway": "新ハード方針には驚きが広がる一方、OP-XYの使い勝手は大型アプデで大幅強化。",
+          "keyPoints": [
+            "幹部発言を機に、単独シンセサイザー製造からのピボット観測が業界を駆け巡る",
+            "OP-XY向けOS 1.2.0で「drumline」ドラムシンセ、ダイナミックフィルターを追加",
+            "マルチチャンネルUSBオーディオ対応によりDAW連携のワークフローが大きく改善"
+          ],
+          "tags": [
+            "TeenageEngineering",
+            "OP-XY",
+            "ファームウェア"
+          ],
+          "image": "https://rts.fm/images/commons/Teenage_Engineering_OP-1_2011.jpg",
+          "url": "https://rts.fm/blog/teenage-engineering-stop-making-synthesizers"
+        },
+        {
+          "id": "2026-12-21-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Attack Magazine",
+          "title": "Roland「Jupiter-08」＆ハイブリッド・パフォーマンスミキサー「Union Audio area.6」が話題",
+          "summary": "Rolandが32ボイスポリフォニー＆ステップシーケンサー搭載のコンパクト機「Jupiter-08」を発表。またDJとライブ機材を繋ぐアナログミキサー「Union Audio area.6」も内蔵コンプとフィルターの質感で高い評価を獲得しています。",
+          "takeaway": "コンパクト高ポリフォニー機と、DJ＋ハード機材を融合する高品位ミキサーがトレンド。",
+          "keyPoints": [
+            "Roland Jupiter-08は32ボイス同時発音、ポリフォニック・ステップシーケンサー、内蔵エフェクトを搭載",
+            "Union Audio area.6はアナログならではの音作りとライブ/DJ横断の設計が高評価",
+            "ターンテーブル分野でもTechnics SL-1210MKXなどステージ制振を突き詰めたモデルが注目"
+          ],
+          "tags": [
+            "Roland",
+            "Jupiter-08",
+            "DJミキサー",
+            "UnionAudio"
+          ],
+          "image": "https://www.attackmagazine.com/wp-content/uploads/2026/12/Attack-Mag-The-Best-Feature-Images-TOTB-2026-Best-Gear.png",
+          "url": "https://www.attackmagazine.com/reviews/the-best/the-best-gear-of-2026/"
+        },
+        {
+          "id": "2026-12-21-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "MusicRadar / Synth Anatomy",
+          "title": "激安シンセ「M-Vave FM-1」がカスタムファームウェア旋風で売上チャート急上昇",
+          "summary": "低価格ハードウェア「M-Vave FM-1」が音楽機材の売れ筋チャートを急上昇中。コミュニティ主導で開発されたカスタムファームウェア（名機エミュレーションのfm1-d50など）により、価格以上の化け方をする点が支持されています。",
+          "takeaway": "「安い機材＋コミュニティ製ファーム（Vibe Coding）」で遊ぶ新しい機材カルチャーが拡大中。",
+          "keyPoints": [
+            "手頃な価格のM-Vave FM-1が有志カスタムファームウェアの登場で一気にブレイク",
+            "fm1-d50などのエミュレーション導入でハード本来の枠を超えた音作りが可能に",
+            "Elektron機でもコミュニティ製ツール・拡張が人気を後押しする流れが強まっている"
+          ],
+          "tags": [
+            "M-Vave",
+            "カスタムファーム",
+            "激安シンセ",
+            "DTM"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/jszMi9HM7hWTknVABoF7EC-1920-80.jpg",
+          "url": "https://www.musicradar.com/music-tech/this-usd50-synth-just-crashed-reverbs-2026-bestsellers-list-and-its-only-been-out-for-six-months"
+        },
+        {
+          "id": "2026-12-21-gear-modular-01",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Make Noise「New Universal Skiff System」登場—モジュラーシンセのマルチチャンネル＆ポリフォニック新潮流",
+          "summary": "モジュラーシンセ界を牽引するMake Noiseが、単音パッチの枠を超えたマルチチャンネル・モジュラーシステム「New Universal Skiff System」を披露。Tiptop AudioのART規格などを含め、2026年のEurorack界は実践的なポリフォニーと立体的なステレオ処理へ大きく舵を切っています。",
+          "takeaway": "「単音で実験するモジュラー」から「多チャンネルで空間ごと組むモジュラー」へ進化中。",
+          "keyPoints": [
+            "Make Noiseが複数の音源・モジュレーションを有機的に絡めるマルチチャンネル設計を提示",
+            "Tiptop AudioのARTなど、Eurorack上でポリフォニーを扱いやすくする規格も拡大",
+            "Intellijelの7UパフォーマンスケースやMutable Instruments系オープンソース設計も依然定番"
+          ],
+          "tags": [
+            "モジュラーシンセ",
+            "Eurorack",
+            "MakeNoise",
+            "シンセ"
+          ],
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/01/Make-Noise-New-Universal-Skiff-System-Buchla-and-Friends-2026.jpg",
+          "url": "https://synthanatomy.com/2026/01/make-noise-new-universal-skiff-system-a-multi-channel-modular-synthesizer.html"
+        },
+        {
+          "id": "2026-12-21-gear-turntable-01",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "AV Watch",
+          "title": "オーディオテクニカ、磁気反発で浮遊するターンテーブル「Hotaru」展開—Technics・Denonも新作続々",
+          "summary": "オーディオテクニカが磁気反発による「浮遊構造」と20色LED・スピーカーを一体化した革新的なレコードプレイヤー『Hotaru（AT-FTT）』を展開し話題に。さらに高密度アクリルプラッター搭載の『AT-LP7X』や、Technicsのオートリフト付きダイレクトドライブ『SL-1500CW』などアナログ新機種が充実しています。",
+          "takeaway": "振動を断つ磁気浮遊メカニズムと、デザイン・利便性を両立した新世代アナログ機が熱い。",
+          "keyPoints": [
+            "オーディオテクニカ『Hotaru』は磁気浮遊構造で振動を遮断しつつ光と音を融合した異色モデル",
+            "Technics『SL-1500CW』はフォノイコ内蔵・オートリフト搭載で手軽に高音質再生を実現",
+            "オーディオテクニカ『AT-LP7X』など中〜上級者向けベルトドライブ機も刷新"
+          ],
+          "tags": [
+            "レコードプレイヤー",
+            "AudioTechnica",
+            "Technics",
+            "オーディオ"
+          ],
+          "image": "https://av.watch.impress.co.jp/img/avw/list/2068/661/h00.jpg",
+          "url": "https://av.watch.impress.co.jp/docs/news/2068661.html"
+        },
+        {
+          "id": "2026-12-21-gear-guitar-01",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "Roland / BOSS",
+          "title": "BOSS小型電池駆動マルチ『GX-1 / GX-1B』＆Neural DSP『Quad Cortex mini』、カシオのモーション操作ペダルも注目",
+          "summary": "BOSSから軽量・単3電池駆動にも対応したギター／ベース用マルチエフェクター『GX-1』『GX-1B』が登場。ボード収まり抜群のNeural DSP『Quad Cortex mini』や、ストラップに付けて体の動きで音を変えるカシオ「DIMENSION SHIFTER」など、足元・操作系の革新が続いています。",
+          "takeaway": "超小型高音質モデラーと「体の動きで音を操る」新インターフェースがギタリストの間で話題。",
+          "keyPoints": [
+            "BOSS『GX-1 / GX-1B』はペダル付き小型ボディに電池駆動を組み合わせた高機動モデル",
+            "Neural DSP『Quad Cortex mini』が7インチ画面とボード収納性を両立し高評価",
+            "カシオ「DIMENSION SHIFTER」はストラップの張力・動きでエフェクトを直感操作"
+          ],
+          "tags": [
+            "BOSS",
+            "エフェクター",
+            "ギター機材",
+            "NeuralDSP"
+          ],
+          "image": "https://static.roland.com/jp/news/1182/thumb_GX-1_GX-1B.jpg",
+          "url": "https://www.roland.com/jp/news/1182/"
+        },
+        {
+          "id": "2026-12-21-gear-dtm-01",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "ICON / DTMステーション",
+          "title": "DTM制作機材の最新動向：ムービングフェーダー小型コントローラー＆Arturia「Mix VOCALS」など宅録環境が進化",
+          "summary": "卓上でDAWを直感操作できるiCON Pro Audio「P1-Nano」など小型フィジカルコントローラーや、スマホ・配信向けループバック標準搭載のUSB-CオーディオI/Fが主流に。ソフト面でもArturia「Mix VOCALS」やAI補助系プラグインがミックス作業を大きく短縮しています。",
+          "takeaway": "コンパクトなハード操作子＋USB-CオーディオI/F＋AI補助プラグインで宅録の完成度が底上げ。",
+          "keyPoints": [
+            "iCON Pro AudioやNUXなど高コスパな小型フィジカルコントローラーが存在感を拡大",
+            "ニアフィールド向け3〜5インチ小型モニター＋手元モニターコントローラーの組み合わせが定番化",
+            "Arturia「Mix VOCALS」や高精度ヴィンテージ系プラグインで処理スピードが大幅向上"
+          ],
+          "tags": [
+            "DTM",
+            "オーディオIF",
+            "プラグイン",
+            "制作機材"
+          ],
+          "image": "https://icon.jp/images/materials/new/icon-20240919-1200-630-a.jpg",
+          "url": "https://icon.jp/"
+        },
+        {
+          "id": "2026-12-21-cars-02",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Motor-Fan",
+          "title": "トヨタ、次期GR86を見据えた「GR86 Future FR concept」を実戦テスト中—直4 NA＆ダブルウィッシュボーン検証",
+          "summary": "トヨタがスーパー耐久などの現場で、次期型GR86の方向性を探る実験車両「GR86 Future FR concept」をテスト中。従来の水平対向から2.0L直列4気筒自然吸気（G20Eベース）やダブルウィッシュボーン式サスを採用し、新たなFRスポーツ像を磨いています。",
+          "takeaway": "水平対向からの転換も視野に、軽快な次世代FRスポーツの骨格をレース現場で検証中。",
+          "keyPoints": [
+            "G20Eベースの2.0L直列4気筒NAエンジンを搭載して実戦環境でデータを蓄積",
+            "フロント/リア周りの足回りにダブルウィッシュボーン式サスペンションをテスト",
+            "純粋に「意のままに操れる軽量FR」を次世代へ繋ぐ開発アプローチ"
+          ],
+          "tags": [
+            "トヨタ",
+            "GR86",
+            "スポーツカー",
+            "FR"
+          ],
+          "image": "https://motor-fan.jp/wp-content/uploads/2026/12/GR86_red-2.jpg?v=1797303892",
+          "url": "https://motor-fan.jp/article/1705441/"
+        },
+        {
+          "id": "2026-12-21-cars-03",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "VAGUE",
+          "title": "メルセデスAMG、680馬力の新型電動SUV「GLC 53 4MATIC」世界初公開—疑似変速ショックも搭載",
+          "summary": "メルセデスAMGがシステム最高出力680馬力を誇る新型ハイパフォーマンス電動SUVを世界初公開。EVでありながら6気筒エンジン風のサウンドや疑似的な変速ショックを再現する演出を備え、官能的なドライビング体験を追求しています。",
+          "takeaway": "ハイパワーEVに「音と変速のリズム」を取り戻すAMG流のスポーツ演出が話題。",
+          "keyPoints": [
+            "システム最高出力680馬力の強力な電動パワートレインを搭載",
+            "6気筒エンジンを想起させるサウンドと疑似シフトショック機能を実装",
+            "静粛なEV性能とドライバーの高揚感を両立する新世代AMGのアプローチ"
+          ],
+          "tags": [
+            "MercedesAMG",
+            "EV",
+            "SUV",
+            "新車"
+          ],
+          "image": "https://vague.style/wp-content/uploads/2027/12/20261207_GLC53_6.jpg",
+          "url": "https://vague.style/post/483653"
+        },
+        {
+          "id": "2026-12-21-cars-04",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch / Response",
+          "title": "三菱、新型「パジェロ」国内発売＆20年ぶりアフリカ・ラリー参戦へ—レクサスは3列BEV「TZ」投入",
+          "summary": "三菱自動車が新型「パジェロ」を国内発売するとともに「アフリカエコレース2027」参戦を発表し大きな反響を呼んでいます。一方レクサスからは一充電航続707kmを誇る3列シートBEV「TZ」が登場し、国内市場の注目モデルが相次いでいます。",
+          "takeaway": "往年の名門クロカン「パジェロ」復活とレクサス長距離3列BEVという対照的な2大トピック。",
+          "keyPoints": [
+            "三菱が新型パジェロを国内投入し、20年ぶりのアフリカ・クロスカントリーラリーに挑戦",
+            "レクサス「TZ」は航続707km・全席特等席の「Driving Lounge」を謳う3列BEV",
+            "スズキ「スペーシアベース」刷新など日常・レジャー向けの軽モデル改良も活発"
+          ],
+          "tags": [
+            "パジェロ",
+            "三菱",
+            "レクサスTZ",
+            "クロカン"
+          ],
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/620/list.jpg",
+          "url": "https://car.watch.impress.co.jp/category/car/"
+        },
+        {
+          "id": "2026-12-21-tech-mech-01",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "GIGAZINE",
+          "title": "ボストン・ダイナミクス電動人型ロボ「Atlas」、全身機構で冷蔵庫を運ぶ重労働デモを公開",
+          "summary": "油圧から完全電動へと刷新されたボストン・ダイナミクスの新型「Atlas」が、冷蔵庫のような重量物を全身の関節トルクとバランス制御で運び出すデモを公開。実験室レベルを超え、現場作業をこなす高出力な電動アクチュエータ機構の完成度が注目されています。",
+          "takeaway": "油圧から完全電動へ移行した高トルク関節機構が、重量物運搬の実用フェーズに到達。",
+          "keyPoints": [
+            "完全電動化された高出力アクチュエータと広い可動域により人間離れした関節動作を実現",
+            "重心移動と全身協調制御で大型家電などの重労働ハンドリングを実証",
+            "製造・物流の現場導入に向けたフィジカルAI＋高剛性メカの代表例として話題"
+          ],
+          "tags": [
+            "ロボティクス",
+            "Atlas",
+            "電動アクチュエータ",
+            "機構"
+          ],
+          "image": "https://i.gzn.jp/img/2026/05/19/atlas-hard-work/00.jpg",
+          "url": "https://gigazine.net/news/20260519-atlas-hard-work/"
+        },
+        {
+          "id": "2026-12-21-tech-mech-02",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas",
+          "title": "モーターも金属ギアも不要！液晶エラストマーを3Dプリントした「熱駆動・折り紙ソフトロボット機構」",
+          "summary": "プリンストン大学などの研究チームが、分子配向を領域ごとにプログラムして3Dプリントする液晶エラストマー製ソフトロボットを発表。熱を加えるだけで内部の“ヒンジ”が折り紙のように狙い通り折り畳まれ、重い金属ギアやモーターなしで動作する新発想の機構です。",
+          "takeaway": "材料そのものに折り畳み機構をプログラムする「モーターレス・メカニクス」の最前線。",
+          "keyPoints": [
+            "3Dプリント時に液晶エラストマーの分子向きを部位ごとに精密制御してヒンジ構造を形成",
+            "熱刺激のみで決定論的な収縮・折り畳み動作を生み出し、金属ギアや配線が不要",
+            "医療用マイクロ操作や狭い空間へ入り込む次世代ソフト機構への応用に期待"
+          ],
+          "tags": [
+            "ソフトロボティクス",
+            "折り紙機構",
+            "3Dプリント",
+            "材料工学"
+          ],
+          "image": "https://assets.newatlas.com/dims4/default/8bd51d0/2147483647/strip/true/crop/2832x1487+0+201/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcd%2Fa9%2F6da131f24dc19ae7aa4a3c1a7f9e%2Fscreenshot-2026-04-22-at-10-35-48-am.jpeg&na.image_optimisation=0",
+          "url": "https://newatlas.com/robotics/soft-bodied-origami-robot/"
+        },
+        {
+          "id": "2026-12-21-tech-mech-03",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "歩行ロボット向けアクチュエータを自作！カスタム減速ギアボックス＆FOC制御のDIY機構設計",
+          "summary": "高額になりがちな四足・歩行ロボットの関節コストを打破するため、自作の減速ギアボックスとフィールド指向制御（FOC）を組み合わせたDIYロボットアクチュエータ設計がHackadayで話題に。3Dプリントと機械加工のハイブリッドで高トルクと低バックラッシを両立させています。",
+          "takeaway": "高価な市販ロボ関節を、自作ギアボックス＋オープンソースFOC制御で再現する熱量あるメカ工作。",
+          "keyPoints": [
+            "歩行ロボットに求められる耐衝撃性とバックドライバビリティを意識したギア設計",
+            "3Dプリント部品と金属加工パーツを組み合わせ、個人でも再現可能なモジュール化を実現",
+            "オープンソースのFOCファームウェアで滑らかなトルク制御と位置決めを両立"
+          ],
+          "tags": [
+            "アクチュエータ",
+            "ギアボックス",
+            "DIYメカ",
+            "Hackaday"
+          ],
+          "image": "https://hackaday.com/wp-content/uploads/2026/08/robot_actuator_test.png",
+          "url": "https://hackaday.com/2026/08/16/building-an-actuator-for-a-walking-robot/"
+        },
+        {
+          "id": "2026-12-21-tech-mech-04",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "MONOist",
+          "title": "日本精工（NSK）がヒューマノイド向け新型QDDアクチュエータ拡充—滑らかな関節動作と多指ハンド機構が進化",
+          "summary": "日本精工（NSK）が人型ロボット向けに小型・大型のロータリー／リニアアクチュエータやQDD（準ダイレクトドライブ）方式の新機構を展開。上肢向けの波動歯車減速機、下肢向けの遊星歯車・ローラねじなど、部位別に最適化された精密メカの標準化が加速しています。",
+          "takeaway": "精密ベアリング・減速機メーカーが本気で仕掛ける「人型ロボ関節の標準モジュール化」。",
+          "keyPoints": [
+            "QDD（準ダイレクトドライブ）方式により、外力を受け流す柔軟さと高応答なトルク制御を両立",
+            "缶から卵まで力加減を変えて掴む多指ロボットハンドや全方向移動機構の展示も増加",
+            "従来の特注切削から、エンコーダ・減速機一体型のカタログ標準アクチュエータへ移行中"
+          ],
+          "tags": [
+            "NSK",
+            "QDD",
+            "減速機",
+            "精密機械"
+          ],
+          "image": "https://image.itmedia.co.jp/images/logo/1200x630_500x500_mn.gif",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2606/30/news015_2.html"
+        },
+        {
+          "id": "2026-12-21-tech-01",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "GIGAZINE",
+          "title": "OpenAI × ジョナサン・アイブのAI専用ハードウェア、サム・アルトマンCEOが年内発表見送りを表明",
+          "summary": "元Appleデザイン責任者のジョナサン・アイブ氏と共同開発中とされるOpenAIのAI専用デバイスについて、サム・アルトマンCEOが2026年内の発表を見送る方針を示しました。量産・サプライチェーン調整と完成度追求を優先した判断とみられます。",
+          "takeaway": "AI専用ガジェットのハードルは依然高く、単体デバイスより既存端末＋グラス統合論も根強い。",
+          "keyPoints": [
+            "ジョナサン・アイブ氏と進めるAIハードウェアの2026年内お披露目は見送りに",
+            "ハードウェア特有のサプライチェーン調整やデザイン詰めに慎重な姿勢",
+            "海外テック界では「スマホ・PC・スマートグラス統合が現実解」という議論も活発"
+          ],
+          "tags": [
+            "OpenAI",
+            "AIガジェット",
+            "ハードウェア"
+          ],
+          "image": "https://i.gzn.jp/img/2026/12/12/openai-hardware-will-not-reveal-in-2026/00_m.png",
+          "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/"
+        },
+        {
+          "id": "2026-12-21-tech-02",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "ITmedia / GIGAZINE",
+          "title": "軽量オープンウェイトAIが急加速：Meta「Muse Glimmer 1.5」＆Mistral「Mistral 5 Flash / Nano」登場",
+          "summary": "手元やエッジ端末で軽快に動く最新AIモデルが立て続けに発表。Metaはローカル動作対応の動画入力モデル「Muse Glimmer 1.5」を公開し、Mistralも高速・軽量な「Mistral 5 Flash / Nano」のプレビュー版を投入しています。",
+          "takeaway": "クラウド任せだけでなく「手元のマシンで高速に動くマルチモーダルAI」が実用フェーズへ。",
+          "keyPoints": [
+            "Meta「Muse Glimmer 1.5」は動画入力に対応しつつローカル環境での動作を視野に設計",
+            "仏Mistralが軽量・低遅延を狙った「Mistral 5 Flash / Nano」プレビューを公開",
+            "プライバシー重視の個人ツールやオフライン自動化への応用が広がりやすい"
+          ],
+          "tags": [
+            "ローカルAI",
+            "Meta",
+            "Mistral",
+            "オープンウェイト"
+          ],
+          "image": "https://i.gzn.jp/img/2026/12/21/meta-muse-glimmer-1-5/00.png",
+          "url": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/"
+        },
+        {
+          "id": "2026-12-21-tech-03",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "ITmedia",
+          "title": "常時稼働「パーソナルAIエージェント」の普及と、OS権限・セキュリティを巡る新課題",
+          "summary": "ユーザーの好みや作業パターンを継続学習し自律的に動くパーソナルAIエージェントが日常化しつつあります。一方でOSレベルでのデータアクセスに伴うプライバシー懸念や、開発フレームワークの脆弱性悪用インシデントへの対策強化が急務となっています。",
+          "takeaway": "AIエージェントの自動化が当たり前になるほど、権限管理とセキュリティ設計が鍵に。",
+          "keyPoints": [
+            "ユーザーのルーティンや好みを継続的に把握して自律動作するAIエージェントが普及期へ",
+            "OSレベルのデータ参照に伴うプライバシー境界の設計が主要テーマに",
+            "開発基盤の脆弱性を狙うサイバー攻撃も相次いでおり防御策のアップデートが不可欠"
+          ],
+          "tags": [
+            "AIエージェント",
+            "セキュリティ",
+            "プライバシー"
+          ],
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004160/10015147/2048",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/2"
+        },
+        {
+          "id": "2026-12-21-travel-01",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "JAL「旅リピマイル」第2弾で1,500マイル進呈 ＆ ANA羽田〜LA線に新仕様787-9を2月投入",
+          "summary": "JALが国内線の再搭乗で1,500マイルを獲得できる「旅リピマイル」第2弾を発表。ANAは2月21日から東京/羽田〜ロサンゼルス線へ新仕様のボーイング787-9を投入するなど、来春に向けた航空トピックが充実しています。",
+          "takeaway": "春の旅行計画に合わせ、マイルキャンペーンと最新機材の投入路線をチェックしておきたい。",
+          "keyPoints": [
+            "JALは4〜9月に1度搭乗した国内線への再搭乗で1,500マイルを付与する第2弾を実施",
+            "ANAは2月21日より羽田〜ロサンゼルス線に新仕様787-9を投入",
+            "海外ではブリティッシュ・エアウェイズの欧州新路線やAAの新ステータス導入予定も発表"
+          ],
+          "tags": [
+            "JAL",
+            "ANA",
+            "マイル",
+            "航空"
+          ],
+          "image": "https://www.traicy.com/wp-content/uploads/2020/03/TRAICY-logo-data.jpg",
+          "url": "https://www.traicy.com/"
+        },
+        {
+          "id": "2026-12-21-travel-02",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "新横浜マリオット＆浅草に新ホテル続々開業—ヒルトンは1月15日から5,000Pボーナス施策",
+          "summary": "旧ホテルアソシア新横浜を刷新した「コートヤード・バイ・マリオット新横浜駅」や「KOKO HOTEL Residence 浅草二天門」が相次いで開業。ヒルトン・オナーズも1月15日から5滞在ごとに5,000ポイントが付く新キャンペーンを告知しています。",
+          "takeaway": "都市部の新開業・リブランドホテルが増加中。年明けのホテルステイ計画に好条件。",
+          "keyPoints": [
+            "駅直結で利便性の高い「コートヤード・バイ・マリオット新横浜駅」がリブランド開業",
+            "浅草エリアに長期滞在にも向く「KOKO HOTEL Residence 浅草二天門」がオープン",
+            "ヒルトン・オナーズは1月15日開始で5滞在ごとに5,000ボーナスポイントを付与"
+          ],
+          "tags": [
+            "ホテル",
+            "マリオット",
+            "ヒルトン",
+            "新開業"
+          ],
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/DSC_6576.jpeg",
+          "url": "https://www.traicy.com/posts/20261218397950/"
+        },
+        {
+          "id": "2026-12-21-travel-03",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "HIS「初夢フェア2027」＆九州ふっこう応援割など、年末年始・新春トラベルセールが本格化",
+          "summary": "HISの「初夢フェア2027」や近畿日本ツーリストの国内最大1万円引き「新春お年玉キャンペーン」がスタート。一休・Yahoo!トラベルの48時間セールや、各社での「九州ふっこう応援割」再販売など、お得な予約機会が集中しています。",
+          "takeaway": "冬〜春の国内・海外旅行を押さえるなら、新春セールと応援割が重なる今が狙い目。",
+          "keyPoints": [
+            "HIS「初夢フェア2027」、近畿日本ツーリスト最大1万円引きキャンペーンが始動",
+            "九州各県を対象とした「九州ふっこう応援割」がANA X・じゃらん・楽天などで販売・再販中",
+            "Yahoo!トラベルや一休の48時間タイムセールも随時開催されている"
+          ],
+          "tags": [
+            "旅行セール",
+            "初夢フェア",
+            "九州旅行",
+            "クーポン"
+          ],
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/his_hatsuyume.jpg",
+          "url": "https://www.traicy.com/posts/20261218397860/"
+        },
+        {
+          "id": "2026-12-21-lifehack-01",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker / note",
+          "title": "決断疲れを削る「一度だけ触れる」ルールとポモドーロ再評価—集中力を守る最新仕事術",
+          "summary": "ツールを増やすのではなく認知負荷を極限まで減らす仕事術が主流に。タスクやメールを目にした瞬間に2分以内で処理するか予定へ入れる「一度だけ触れる」習慣と、通知を完全遮断する25分集中（ポモドーロ）の組み合わせが再評価されています。",
+          "takeaway": "「後でやる」の先送りこそが最大の疲労源。2分ルール＋通知ゼロ時間で集中を取り戻す。",
+          "keyPoints": [
+            "メール・タスクは放置せず「今2分で片付ける」か「カレンダーに枠を入れる」で即決",
+            "25分作業＋5分休憩のポモドーロ時はスマホ通知と不要なブラウザタブを視界から消す",
+            "休憩そのものを先にカレンダーへ予定登録し、燃え尽きを防ぐ工夫も有効"
+          ],
+          "tags": [
+            "仕事術",
+            "ポモドーロ",
+            "集中力",
+            "決断疲れ"
+          ],
+          "image": "https://www.lifehacker.jp/images/ogp.png",
+          "url": "https://www.lifehacker.jp/category/productivity/"
+        },
+        {
+          "id": "2026-12-21-lifehack-02",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker",
+          "title": "OS標準機能×AI連携で朝のルーティンを全自動化—「情報一元化」のタイパ術",
+          "summary": "専用アプリを次々に入れるよりも、PC・スマホの標準機能（ショートカットやAIエージェント連携）を組み合わせて、朝のニュース収集・スケジュール確認・メモ整理をワンタップまたは全自動で回す手法が最もタイムパフォーマンスに優れると注目されています。",
+          "takeaway": "毎日の定型チェックを自動化して、朝から判断エネルギーを温存するのが最新ライフハック。",
+          "keyPoints": [
+            "AIを単発の質問相手ではなく、予定・メモ・情報収集を繋ぐ常駐の相棒として組み込む",
+            "ファイル名を「YYYY-MM-DD_件名」で統一するなど検索時間ゼロ化の小技も依然効果大",
+            "ホーム画面やデスクトップの断捨離とセットで実行すると朝の立ち上がりが一気に軽くなる"
+          ],
+          "tags": [
+            "自動化",
+            "ルーティン",
+            "AI活用",
+            "タイパ"
+          ],
+          "image": "https://media.loom-app.com/loom/2026/10/19/27e3da09-74b4-4455-90f8-9861543b8c32/original.jpg?w=1200&h=630&f=jpg",
+          "url": "https://www.lifehacker.jp/article/2612-android-gemini-automation-features-xzo/"
+        },
+        {
+          "id": "2026-12-21-lifehack-03",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker / Tinrec",
+          "title": "会議・ブレストの議事録作成をゼロにするAI文字起こし＆自動ToDo抽出の使いこなし",
+          "summary": "長時間の会議やアイデア出しをリアルタイム文字起こしし、「要点」と「誰が何をするか（ToDo）」まで自動で構造化するAIツールが実務で定着。メモ取りの負担から解放され、議論そのものに集中できる環境づくりが広がっています。",
+          "takeaway": "音声→文字起こし→ToDo自動抽出まで繋げることで、会議後の事務作業をほぼゼロに。",
+          "keyPoints": [
+            "リアルタイム音声認識＋要約により、会議終了と同時に議事録ドラフトが完成",
+            "アクションアイテム（担当者・期限）の自動抽出で抜け漏れを防止",
+            "個人の音声メモをそのままタスク管理や記事アイデアに流し込む使い方も人気"
+          ],
+          "tags": [
+            "AI文字起こし",
+            "議事録",
+            "生産性",
+            "タスク管理"
+          ],
+          "image": "https://record-img.tos-accelerate.volces.com/images/2026/12/01/1796132817262342665.png",
+          "url": "https://tinrec.com/ja/blog/25583"
+        }
+      ]
+    }
+  ]
+}
