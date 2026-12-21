@@ -12,7 +12,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.resolve(__dirname, "../src/data/seed-digests.json");
 
 const API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+const FALLBACK_MODELS = [MODEL, "gemini-3.5-flash", "gemini-2.5-flash"];
 const MAX_DAYS = 30;
 
 if (!API_KEY) {
@@ -138,27 +139,42 @@ ${previousTitles ? `直近で掲載済みの記事（重複を避けて新しい
 - 異なるジャンルから3件だけ featured: true にする
 - すべての url は実在する個別記事のURLを使う`;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-    MODEL
-  )}:generateContent?key=${encodeURIComponent(API_KEY)}`;
+  const modelsToTry = [...new Set(FALLBACK_MODELS)];
+  let data = null;
+  let lastError = null;
 
-  console.log(`Fetching daily digest for ${date} using ${MODEL}...`);
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }],
-      generationConfig: { temperature: 0.3 },
-    }),
-  });
+  for (const modelName of modelsToTry) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+      modelName
+    )}:generateContent?key=${encodeURIComponent(API_KEY)}`;
 
-  if (!res.ok) {
+    console.log(`Fetching daily digest for ${date} using ${modelName}...`);
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        tools: [{ google_search: {} }],
+        generationConfig: { temperature: 0.3 },
+      }),
+    });
+
+    if (res.ok) {
+      data = await res.json();
+      break;
+    }
+
     const errText = await res.text();
-    throw new Error(`Gemini API error (${res.status}): ${errText.slice(0, 400)}`);
+    lastError = `Gemini API error (${res.status} on ${modelName}): ${errText.slice(0, 400)}`;
+    console.warn(lastError);
+    if (res.status !== 404) {
+      break;
+    }
   }
 
-  const data = await res.json();
+  if (!data) {
+    throw new Error(lastError || "Gemini API 呼び出しに失敗しました");
+  }
   const rawText = (data.candidates?.[0]?.content?.parts || [])
     .map((p) => p.text || "")
     .join("\n")
