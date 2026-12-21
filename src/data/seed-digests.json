@@ -1,6 +1,349 @@
 {
   "digests": [
     {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22 01:12 JST",
+      "overview": "2026-12-22の国内外6ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、旅行、ライフハック）の最新ニュースを公式メディアから自動収集しました。",
+      "articles": [
+        {
+          "id": "2026-12-22-techno-01",
+          "category": "techno",
+          "featured": true,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "New music on our radar this week: Fred again.., Clara!, DJ Slugo",
+          "summary": "All the biggest releases on our radar Continue reading...",
+          "takeaway": "Mixmag 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Mixmag"
+          ],
+          "url": "https://mixmag.net/read/new-music-on-our-radar-this-week-fred-again-clara-dj-slugo-news",
+          "image": null
+        },
+        {
+          "id": "2026-12-22-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "Festival line-ups you might have missed: Horst, Kappa FuturFestival, PHILLGOOD",
+          "summary": "Rounding up festival news from across the dance and electronic world Continue reading...",
+          "takeaway": "Mixmag 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Mixmag"
+          ],
+          "url": "https://mixmag.net/read/festival-line-ups-you-might-have-missed-horst-kappa-futurfestival-phillgood-news",
+          "image": null
+        },
+        {
+          "id": "2026-12-22-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "Manchester&#039;s White Hotel pushes back closure, will remain open until end of February 2027",
+          "summary": "Despite having originally slated its closure for January, the Salford venue will remain open for an additional two months Continue reading...",
+          "takeaway": "Mixmag 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Mixmag"
+          ],
+          "url": "https://mixmag.net/read/manchesters-white-hotel-pushes-back-closure-will-remain-open-until-end-of-february-2027-news",
+          "image": null
+        },
+        {
+          "id": "2026-12-22-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "E-MU Audity: will Dave Rossum’s analog polysynth finally arrive at NAMM 2027?",
+          "summary": "Rossum Electro-Music is teasing a new product for NAMM 2027, possibly the E-MU Audity polyphonic analog Synthesizer as a product. In a little over a month, NAMM 2027 will kick off in Anaheim (LA). New [...] The post E-MU Audity: will Dave Rossum’s analog polys",
+          "takeaway": "Synth Anatomy 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Synth Anatomy"
+          ],
+          "url": "https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/E-Mu-Audity-NAMM-2027-synth.jpg"
+        },
+        {
+          "id": "2026-12-22-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "Templo Devices 4 Track: The Portastudio Reborn?",
+          "summary": "The Templo Devices 4 Track is a portable multitrack recorder and looper inspired by the home recording revolution of the late 1970s and early 1980s. The post Templo Devices 4 Track: The Portastudio Reborn? appeared first on gearnews.com .",
+          "takeaway": "Gearnews 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Gearnews"
+          ],
+          "url": "https://www.gearnews.com/templo-devices-4-track-studio/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/templo-devices-4-track-ft.jpg"
+        },
+        {
+          "id": "2026-12-22-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Audiothingies MicroMonsta 2 digital synth: firmware 3.1 brings more wavetables, two delays and more",
+          "summary": "Audiothingies MicroMonsta 2: the popular French bi-timbral digital 3-oscillator Synthesizer just got another update: firmware 3.1 adds more + custom wavetables, two delays, and more. In early November, Audiothingies released firmware 3.0 for the MicroMonsta [.",
+          "takeaway": "Synth Anatomy 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Synth Anatomy"
+          ],
+          "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/11/Audiothingies-MicroMonsta-2-firmware-3.1.jpg"
+        },
+        {
+          "id": "2026-12-22-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell",
+          "summary": "The Black Hole Sun guitar tone can be achieved with plugins, on a budget with gear, and by going all in. We'll show you how! The post The Black Hole Sun Guitar Tone: How to Sound like Chris Cornell appeared first on gearnews.com .",
+          "takeaway": "Gearnews 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Gearnews"
+          ],
+          "url": "https://www.gearnews.com/the-black-hole-sun-guitar-tone-1/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2025/12/kim-thayil-und-chris-cornell-soundgarden.jpg"
+        },
+        {
+          "id": "2026-12-22-cars-01",
+          "category": "cars",
+          "featured": true,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "D-SPORT、ムーヴ・タント・タフト用「スポーツエアフィルター」",
+          "summary": "D-SPORTは、ダイハツ「ムーヴ（LA850S/LA860S）」「ムーヴキャンバス（LA850S/LA860S）」「タント（LA650S/LA660S）」「タフト（LA900S/LA910S）」用の新製品「スポーツエアフィルター」を12月下旬に発売する。ターボエンジン用と自然吸気エンジン用があり価格はいずれも4400円。",
+          "takeaway": "Car Watch 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Car Watch"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2166620.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/620/002.jpg"
+        },
+        {
+          "id": "2026-12-22-cars-02",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "キャムショップ、「頭文字D名言アクリル御守り」のイベント限定“ゴールド仕様”を東京オートサロン2027で先行販売",
+          "summary": "ノリモノ雑貨ブランド「CAMSHOP.JP（キャムショップ）」は12月21日、講談社公認の「頭文字D名言アクリル御守り」のゴールド仕様を、2027年1月15日から幕張メッセ（千葉県）で開催される「東京オートサロン2027」のCAMSHOP.JPブース（ブースNo.602）にて先行販売すると発表した。価格は1650円で、数量限定のためなくなり次第終了。",
+          "takeaway": "Car Watch 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Car Watch"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2166603.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/603/002.jpg"
+        },
+        {
+          "id": "2026-12-22-cars-03",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "レクサス新型「TZ」にLIXILの「PremiAL R70」初採用 リサイクルアルミ使用比率70％で製造時CO2排出量を約55％削減する循環型低炭素アルミ",
+          "summary": "LIXILは12月17日、レクサスの新型BEV（バッテリ電気自動車）3列シートSUVモデル「TZ」に、循環型低炭素アルミ「PremiAL R70」が採用されたことを明らかにした。LIXILがトヨタ自動車へ本素材を提供するのは今回が初めてとしている。",
+          "takeaway": "Car Watch 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Car Watch"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2166592.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/592/06.jpg"
+        },
+        {
+          "id": "2026-12-22-tech-01",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "New artificial muscles could finally give robots a human touch",
+          "summary": "Given some of the hilarious things we’ve made robots do, from funny dances to races where they end up tumbling, they would probably be rolling their eyes at us if they could. Well, it may only be a matter of time before they can. Scientists have developed arti",
+          "takeaway": "New Atlas Robotics 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "New Atlas Robotics"
+          ],
+          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+          "image": "https://assets.newatlas.com/dims4/default/061e08c/2147483647/strip/true/crop/6000x3150+0+425/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-22-tech-02",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "The Disposable Bluetooth Lollipop",
+          "summary": "On a recent visit to a local \"outlet\" store, I saw something that seemed improbable: a lollipop that claimed you could hear music when you had it in your mouth. &#8230;read more",
+          "takeaway": "Hackaday 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Hackaday"
+          ],
+          "url": "https://hackaday.com/2026/12/21/the-disposable-bluetooth-lollipop/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/lollipop.png"
+        },
+        {
+          "id": "2026-12-22-tech-03",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "Transforming robot courier to hit the streets for fee-free deliveries",
+          "summary": "A mobility startup is trying to tackle last mile delivery with a robot unlike any form factor we've seen rolling about our streets so far. It also promises to make your takeout orders cheaper. Continue Reading Category: Robotics , Engineering Tags: Delivery ro",
+          "takeaway": "New Atlas Robotics 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "New Atlas Robotics"
+          ],
+          "url": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
+          "image": "https://assets.newatlas.com/dims4/default/7112631/2147483647/strip/true/crop/1200x630+0+85/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2F21%2Fdafc7b4f4fc2941a2e95b2e2c9e5%2Fthese-shrunken-segways-are-actually-delivery-robots-from-sf-based-hyprlabs.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-22-tech-04",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "Building the Smallest 3D-Printed Seven-Segment Display",
+          "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited &#8230;read more",
+          "takeaway": "Hackaday 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Hackaday"
+          ],
+          "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/mechanical_seven_segment_display.png"
+        },
+        {
+          "id": "2026-12-22-tech-05",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "$20,000 robot butler helps you with your household chores",
+          "summary": "In the future, robots will be all around us, whether we like it or not. While today’s commercial robotics industry is mainly focused on building robots for industrial use, they're slowly but surely making their way into our homes, too. Continue Reading Categor",
+          "takeaway": "New Atlas Robotics 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "New Atlas Robotics"
+          ],
+          "url": "https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/",
+          "image": "https://assets.newatlas.com/dims4/default/cfbd328/2147483647/strip/true/crop/2160x1134+0+153/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F22%2Ff3%2F993d00754338970baedd7f559378%2Fhero-kitchen.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-22-travel-01",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ふるさと納税「ふるなびトラベル予約」、最大15,000円オフ",
+          "summary": "アイモバイルは、旅行予約サービス「ふるなびトラベル予約」で、冬旅クーポンキャンペーンを12月21日正午から2027年1月13日午前11時59分まで開催する。 15,000円、7,500円、5,000円を割り引くクーポンを […] 投稿 ふるさと納税「ふるなびトラベル予約」、最大15,000円オフ は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "TRAICY 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "TRAICY"
+          ],
+          "url": "https://www.traicy.com/posts/20261221398782/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/03/furunavi_travel_reservation.jpg"
+        },
+        {
+          "id": "2026-12-22-travel-02",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "商船三井クルーズ、三井オーシャンサクラとフジの新旅程を発表 計46本を企画",
+          "summary": "商船三井クルーズは、クルーズ船「MITSUI OCEAN SAKURA（三井オーシャンサクラ）」と「MITSUI OCEAN FUJI（三井オーシャンフジ）」の新しい旅程を発表した。 三井オーシャンサクラは2027年6月 […] 投稿 商船三井クルーズ、三井オーシャンサクラとフジの新旅程を発表 計46本を企画 は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "TRAICY 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "TRAICY"
+          ],
+          "url": "https://www.traicy.com/posts/20261221398714/",
+          "image": "https://www.traicy.com/wp-content/uploads/2024/12/DSC_9887.jpeg"
+        },
+        {
+          "id": "2026-12-22-travel-03",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ブリティッシュ・エアウェイズ、ロンドン/シティ〜オビエド線を新規開設 5月21日から週2往復",
+          "summary": "ブリティッシュ・エアウェイズは、ロンドン/シティ〜オビエド線を2027年5月21日に新規開設する。 月・金曜の週2往復を、8月30日まで運航する。傘下のBAシティフライヤーが運航を担う。所要時間はロンドン/シティ発・オビ […] 投稿 ブリティッシュ・エアウェイズ、ロンドン/シティ〜オビエド線を新規開設 5月21日から週2往復 は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "TRAICY 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "TRAICY"
+          ],
+          "url": "https://www.traicy.com/posts/20261221398712/",
+          "image": "https://www.traicy.com/wp-content/uploads/2024/08/BA_E170.jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-01",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "地味だけど大きな違い。デスクチェアの足を履き替えてみたら、驚くほど静かになった",
+          "summary": "FLEXISPOTのデスクチェア交換用キャスターの使用レビュー。床を守り、静かでスムーズな動きは快適そのもの。使ってみた感想をお届けします。",
+          "takeaway": "Lifehacker Japan 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Lifehacker Japan"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-lht-flexispot-casters/",
+          "image": "https://media.loom-app.com/loom/2026/04/20/726c9939-5718-4ce3-9e0f-402e19de5eda/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-02",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "ノートアプリに「Claude Code」を組み合わせたら、執筆ワークフローに革新が起きた",
+          "summary": "高機能なノートアプリ「Joplin」を使い込むほどに直面する、情報の散逸と検索の限界。その課題を解決し、生産性を劇的に引き上げてくれたのがAI「Claude Code」との連携でした。曖昧な記憶からのノート検索、自動でのタグ付け・階層整理、そして散らかったメモのレポート化まで。手作業の雑務から解放される新しいノート術を紹介します。",
+          "takeaway": "Lifehacker Japan 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Lifehacker Japan"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-connect-joplin-claude-code-productivity-boost/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/8301381d-8838-4f6b-8802-d2379c92e998/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-03",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "Androidの容量不足を解消するために、大切な写真を消す必要はなかった",
+          "summary": "Androidスマホのストレージを整理し、写真や動画を消さずに空き容量を増やす3つの方法を解説。標準機能やFilesアプリの活用、外付けストレージへのバックアップで端末の動作を快適に保つ方法をご紹介します。",
+          "takeaway": "Lifehacker Japan 掲載の注目トピック。",
+          "keyPoints": [],
+          "tags": [
+            "Lifehacker Japan"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-android-storage-cleanup-tips/",
+          "image": "https://media.loom-app.com/loom/2026/12/18/2745a7f8-a27c-414c-8ff2-99962330f1ca/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21 22:35 JST",
       "overview": "音楽機材ではElektron限定モデルやTeenage Engineeringの戦略転換、クルマではケータハムEVスポーツや次期GR86実験車が注目。最新技術では電動Atlas・QDDアクチュエータ・モーターレス折り紙機構といったメカ系に加え、軽量ローカルAIの躍進も盛りだくさんです。",
