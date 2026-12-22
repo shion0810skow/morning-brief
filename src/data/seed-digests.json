@@ -2,184 +2,184 @@
   "digests": [
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22 20:53 JST",
-      "overview": "本日の朝刊では、最新の音楽機材や電子楽器のアップデート情報から、ロボット工学の画期的な新機構、そして快適なライフハック術まで幅広くお届けします。注目の新製品やトレンドを網羅した各ジャンルの厳選ニュースをご確認ください。",
+      "generatedAt": "2026-12-22 22:20 JST",
+      "overview": "本日の朝刊では、最新の音楽機材からロボット機構技術、注目ガジェット、そして日々の効率を高めるライフハックまで、バラエティに富んだ22件の厳選ニュースをお届けします。",
       "articles": [
         {
-          "id": "2026-12-22-techno-01",
-          "category": "techno",
-          "featured": false,
+          "id": "2026-12-22-gear-01",
+          "category": "gear",
+          "featured": true,
           "lang": "en",
-          "source": "Mixmag",
-          "title": "音楽フェスでのドローン直撃事故を受けインドのスニーカーフェスティバルが調査を開始",
-          "summary": "インドで開催されたスニーカーフェスティバルにおいて、デュオアーティスト「ザ・チェインスモーカーズ」のステージ中に未承認のドローンが直撃するトラブルが発生しました。主催者側はこの異例の事故に対して謝罪し、詳細な調査を開始しています。",
-          "takeaway": "フェス中のドローン衝突事故を受け、主催者が謝罪と調査を進めている。",
+          "source": "Synth Anatomy",
+          "title": "1,000ドル以下のオープンなSP-1200クローン「Low Hiss Systems eSPi Mini」登場",
+          "summary": "フランスのLow Hiss Systemsが開発中の「eSPi Mini」は、バッテリー駆動に対応した手頃な価格のオープン系SP-1200クローンです。近年の音楽制作シーンにおけるヴィンテージサンプラー再評価の流れを受け、大きな注目を集めています。持ち運びにも便利なコンパクトサイズで、幅広い音楽制作スタイルに対応します。",
+          "takeaway": "手頃な価格とバッテリー駆動を実現した注目サンプラーの新機軸。",
           "keyPoints": [
-            "ザ・チェインスモーカーズがステージ上でドローンの被害に遭う",
-            "インドのスニーカーフェスティバルが事故について謝罪",
-            "使用されたドローンは無許可の飛行であったことが判明"
+            "1000ドル以下のバッテリー駆動モデル",
+            "伝説的サンプラーのオープンクローン",
+            "音楽制作シーンで高まる実機需要に適合"
           ],
           "tags": [
-            "フェス",
-            "音楽ニュース",
-            "トラブル"
+            "gear",
+            "sampler",
+            "synth"
           ],
-          "url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
-          "image": null
+          "url": "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Low-Hiss-Systems-eSPi-Mini.jpg"
         },
         {
           "id": "2026-12-22-gear-02",
           "category": "gear",
-          "featured": true,
+          "featured": false,
           "lang": "en",
-          "source": "Gearnews",
-          "title": "1010music bento：新ベータファームウェアでさらなる機能強化を実現",
-          "summary": "パワフルなハードウェアとして知られる1010music bentoに、新たなベータファームウェアがリリースされました。今回のアップデートにより機能がさらに追加され、より高度な音楽制作環境を提供します。",
-          "takeaway": "ベータファームウェアの導入で、bentoの機能が一段とパワーアップ。",
+          "source": "Synth Anatomy",
+          "title": "デイヴ・ロッサムのE-MU AudityアナログポリシンセがNAMM 2027についに登場か",
+          "summary": "Rossum Electro-Musicが、来年1月にアナハイムで開催されるNAMM 2027に向けて新たなティーザー公開を行いました。伝説的な設計者デイヴ・ロッサムによる「E-MU Audity」ポリフォニック・アナログ・シンセサイザーの製品化に期待が高まっています。",
+          "takeaway": "名機のアナログポリシンセがいよいよ製品化される期待感が高まる。",
           "keyPoints": [
-            "1010music bento向けの新しいベータファームウェアが登場",
-            "強力なユニットにさらなる新機能を追加",
-            "音楽制作のワークフローをより快適に拡張"
+            "Rossum Electro-MusicがNAMM 2027に向けて予告",
+            "伝説のE-MU Audityがついに登場の可能性",
+            "アナログシンセファンの間で話題沸騰"
           ],
           "tags": [
-            "シンセサイザー",
-            "機材アップデート",
-            "DTM"
+            "gear",
+            "synth",
+            "NAMM"
           ],
-          "url": "https://www.gearnews.com/1010music-bento-synths/",
-          "image": "https://cdn-uploads.gearnews.com/uploads/2025/05/1010music-bento-hero-1.jpg"
+          "url": "https://synthanatomy.com/2026/12/e-mu-audity-will-dave-rossums-analog-polysynth-finally-arrive-at-namm-2027.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/E-Mu-Audity-NAMM-2027-synth.jpg"
         },
         {
           "id": "2026-12-22-gear-03",
           "category": "gear",
           "featured": false,
           "lang": "en",
-          "source": "Gearnews",
-          "title": "Acustica Audio BOY-8：オーバーハイムのサウンドを模した8ボイスのソフトシンセ",
-          "summary": "Acustica Audioから、伝説的なオーバーハイムのポリフォニック・シンセサイザーをエミュレートした新作ソフトウェアシンセサイザー「BOY-8」が登場しました。圧倒的な存在感を持つ8つのボイスで、太く豊かなアナログサウンドを再現します。",
-          "takeaway": "名機オーバーハイムのサウンドを高精度に再現したソフトウェアシンセ。",
+          "source": "Synth Anatomy",
+          "title": "Audiothingies MicroMonsta 2、ファームウェア3.1でウェーブテーブルや遅延機能が強化",
+          "summary": "人気のフランス製コンパクトデジタルシンセサイザー「MicroMonsta 2」に最新のファームウェア3.1が登場しました。カスタムウェーブテーブルの追加や2系統のディレイ搭載など、音作りの幅を広げる強力なアップデートとなっています。",
+          "takeaway": "ファームウェアのアップデートでデジタルシンセの表現力がさらに向上。",
           "keyPoints": [
-            "Acustica Audioによる新しいソフトシンセエミュレーション",
-            "大型のオーバーハイム・ポリシンセをモデルに採用",
-            "重厚な8つのボイスによるリッチなサウンドメイクが可能"
+            "カスタムウェーブテーブルの追加",
+            "2系統のディレイを新規搭載",
+            "人気のバイティンブラル音源がさらに進化"
           ],
           "tags": [
-            "プラグイン",
-            "ソフトシンセ",
-            "音楽機材"
+            "gear",
+            "synth",
+            "firmware"
           ],
-          "url": "https://www.gearnews.com/acustica-audio-boy-8-synth/",
-          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/acustica-audio-boy-8-T.jpg"
+          "url": "https://synthanatomy.com/2026/12/audiothingies-micromonsta-2-desktop-dual-poly-digital-synthesizer.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/11/Audiothingies-MicroMonsta-2-firmware-3.1.jpg"
         },
         {
           "id": "2026-12-22-gear-04",
           "category": "gear",
           "featured": false,
           "lang": "en",
-          "source": "Gearnews",
-          "title": "Templo Devices 4 Track：1970〜80年代の宅録革命を彷彿とさせるポータスタジオの復活",
-          "summary": "Templo Devices 4 Trackは、1970年代後半から1980年代初頭のホームレコーディング革命にインスピレーションを得たポータブルなマルチトラックレコーダーおよびルーパーです。現代の技術と当時のレトロな魅力が見事に融合しています。",
-          "takeaway": "往年の宅録文化を現代の技術で蘇らせたポータブルMTRが登場。",
+          "source": "Synth Anatomy",
+          "title": "ヴィンテージなMTRの魅力現代に、Templo Devicesのバッテリー駆動4トラックレコーダー",
+          "summary": "名機「Portastudio」シリーズにインスパイアされた、バッテリー駆動のポータブル・マルチトラックレコーダー兼ルーパー「Templo Devices 4 Track」が登場しました。ハイレゾ全盛の現代であえてヴィンテージ機材の操作性と質感を追求しています。",
+          "takeaway": "レトロな操作性と現代の可搬性を両立したマルチトラックレコーダー。",
           "keyPoints": [
-            "1970〜80年代の宅録スタイルに着想を得た設計",
-            "持ち運びに便利なポータブルマルチトラックレコーダー",
-            "ルーパー機能も搭載し、クリエイティブな演奏をサポート"
+            "ヴィンテージMTRに着想を得たデザイン",
+            "バッテリー駆動でどこでも録音可能",
+            "ローファイな質感を求めるクリエイターに最適"
           ],
           "tags": [
-            "レコーダー",
-            "機材",
-            "ヴィンテージ"
+            "gear",
+            "recorder",
+            "looper"
           ],
-          "url": "https://www.gearnews.com/templo-devices-4-track-studio/",
-          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/templo-devices-4-track-ft.jpg"
+          "url": "https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Templo-Devices-4-Track.jpg"
         },
         {
           "id": "2026-12-22-gear-05",
           "category": "gear",
           "featured": false,
-          "lang": "ja",
-          "source": "DTMステーション",
-          "title": "自分の声が6声コーラスに！bs-16iの開発者が20年の構想を形にしたAUv3プラグイン「bs-v」",
-          "summary": "iOSの定番GM/GS音源「bs-16i」の開発者であるbismark氏が、歌いながら鍵盤を弾くことで自分の声を6声のコーラスへと変換できる新しいAudio Unitsプラグイン「bs-v」をリリースしました。20年以上の構想が結実した注目のプラグインです。",
-          "takeaway": "リアルタイムで自分の声を多重コーラスに変える画期的なプラグイン。",
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "1010music Bento、ファームウェア1.7.7でトラックごとのオーディオ/MIDIエフェクトを強化",
+          "summary": "ポータブルなマルチトラック・サンプラー「1010music Bento」がアップデートされ、新プラグインSDKに対応しました。ユーザー自身がカスタムエフェクトを構築できるようになり、パフォーマンスの可能性が広がります。",
+          "takeaway": "SDK対応によりユーザー独自のカスタムエフェクトが利用可能に。",
           "keyPoints": [
-            "人気ソフトシンセ開発者による最新のAUv3プラグイン",
-            "歌声と鍵盤演奏を組み合わせて6声コーラスを生成",
-            "長年の構想を具現化したライブ・制作向けの意欲作"
+            "ペトラックごとのオーディオ・MIDIエフェクト強化",
+            "新プラグインSDKのベータ版提供開始",
+            "ポータブルサンプラーとしての自由度が向上"
           ],
           "tags": [
-            "DTM",
-            "プラグイン",
-            "ボーカルエフェクト"
+            "gear",
+            "sampler",
+            "firmware"
           ],
-          "url": "https://www.dtmstation.com/archives/82785.html",
-          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/e035defa8c68f2e3c86ae7ee9db6af21.png"
+          "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/1010music-Bento-1.7.7.jpg"
         },
         {
-          "id": "2026-12-22-cars-06",
-          "category": "cars",
+          "id": "2026-12-22-tech-06",
+          "category": "tech",
           "featured": false,
-          "lang": "ja",
-          "source": "Car Watch",
-          "title": "国交省、2031年度末のETCセキュリティ規格変更を発表 旧規格車載器は順次利用不可に",
-          "summary": "国土交通省と高速道路会社などは、将来的なセキュリティ確保のため、2031年度末にETCセキュリティ規格を変更する予定であると発表しました。これに伴い、旧規格に対応したETC車載器は順次利用できなくなります。",
-          "takeaway": "2031年度末の規格変更により、古いETC車載器が使えなくなる見込み。",
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "ロボットに人間のしなやかな触感を、新開発の「人工筋肉」技術",
+          "summary": "これまでのぎこちない動きから一歩進み、ロボットに人間のような滑らかで繊細なタッチを与える画期的な人工筋肉が開発されました。ロボットの表現力や実用性を大きく変える可能性を秘めた技術として注目されています。",
+          "takeaway": "人間のような繊細な動きを可能にする次世代の人工筋肉技術。",
           "keyPoints": [
-            "国土交通省などがETCセキュリティ規格の変更スケジュールを公表",
-            "変更時期は2031年度末を予定",
-            "旧規格のETC車載器は順次利用不可になるため注意が必要"
+            "ロボットの動作を人間らしく改善",
+            "しなやかな機構設計の実現",
+            "産業や生活支援ロボットへの応用期待"
           ],
           "tags": [
-            "クルマ",
-            "道路交通",
-            "インフラ"
+            "tech",
+            "robotics",
+            "mechanism"
           ],
-          "url": "https://car.watch.impress.co.jp/docs/news/2166926.html",
-          "image": "https://car.watch.impress.co.jp/img/car/list/2166/926/08.jpg"
+          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+          "image": "https://assets.newatlas.com/dims4/default/061e08c/2147483647/strip/true/crop/6000x3150+0+425/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg&na.image_optimisation=0"
         },
         {
-          "id": "2026-12-22-cars-07",
-          "category": "cars",
-          "featured": false,
-          "lang": "ja",
-          "source": "Car Watch",
-          "title": "ヤマハ、スーパースポーツ「YZF-R1M」「YZF-R1」の国内生産終了を発表",
-          "summary": "ヤマハ発動機は、スーパースポーツモデル「YZF-R1M ABS」および「YZF-R1 ABS」の国内向け公道走行モデルの生産を終了すると発表しました。2027年2月に発売される「FINAL EDITION」が最後の国内向けモデルとなります。",
-          "takeaway": "ヤマハの人気スーパースポーツYZF-R1シリーズが国内生産の歴史に幕。",
+          "id": "2026-12-22-tech-07",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "危険な作業を代行する身長約4メートルの巨大ヒューマノイドロボットが登場",
+          "summary": "中国・北京の企業が、モンスタートラック並みの高さを誇る巨大な油圧式ヒューマノイドロボットを発表しました。人間が立ち入るのが困難な危険な現場での重作業を、髪の毛の数分の一という高い精度でこなす設計になっています。",
+          "takeaway": "危険な重作業を精密にこなす巨大ヒューマノイドロボットが実用へ。",
           "keyPoints": [
-            "YZF-R1MおよびYZF-R1の国内向け生産終了が決定",
-            "2027年2月1日にFINAL EDITIONを発売予定",
-            "長年愛されてきた公道モデルの歴史が完結へ"
+            "身長約4メートルの油圧式ヒューマノイド",
+            "過酷な環境での作業代行を想定",
+            "巨大でありながら高精度な制御を実現"
           ],
           "tags": [
-            "バイク",
-            "ヤマハ",
-            "新車情報"
+            "tech",
+            "robotics",
+            "mechanism"
           ],
-          "url": "https://car.watch.impress.co.jp/docs/news/2166879.html",
-          "image": "https://car.watch.impress.co.jp/img/car/list/2166/879/01.jpg"
+          "url": "https://newatlas.com/robotics/neodradynamics-neo1-giant-hydraulic-humanoid-robot/",
+          "image": "https://assets.newatlas.com/dims4/default/c147c68/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F7a%2F67%2Fbbe11c8b47b39b998f1ff9581cf2%2Fneodradynamics-robot.jpeg&na.image_optimisation=0"
         },
         {
-          "id": "2026-12-22-cars-08",
-          "category": "cars",
+          "id": "2026-12-22-tech-08",
+          "category": "tech",
           "featured": false,
-          "lang": "ja",
-          "source": "Car Watch",
-          "title": "ダイハツ、軽自動車用第2世代「e-SMART HYBRID」の技術概要を発表",
-          "summary": "ダイハツ工業は、新たに開発したシリーズ方式のストロングハイブリッドシステム「e-SMART HYBRID」の第2世代について技術説明会を開催しました。軽自動車の新たな電動化の方向性を示す重要な技術概要が明らかになりました。",
-          "takeaway": "ダイハツが次世代の軽自動車用ストロングハイブリッド技術を公開。",
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "触れた瞬間に光で場所を可視化する、極薄の電子皮膚センサー",
+          "summary": "シンガポール国立大学の研究チームが、触れられた位置を即座に光で示す超薄型の柔軟な電子皮膚を開発しました。「触れると光る」直感的なフィードバックにより、ロボットハンドやヒューマンマシンインターフェースの進化が期待されます。",
+          "takeaway": "触覚を瞬時に視覚化する超薄型で柔軟な電子皮膚技術。",
           "keyPoints": [
-            "第2世代となる新しい軽自動車用ハイブリッドシステム",
-            "シリーズ方式による優れた走行性能と効率性を追求",
-            "今後の電動化戦略を担う技術概要を詳解"
+            "タッチされた場所が光る仕組み",
+            "極薄かつフレキシブルな素材設計",
+            "次世代のロボット用センサーに応用可能"
           ],
           "tags": [
-            "クルマ",
-            "ダイハツ",
-            "エコカー"
+            "tech",
+            "robotics",
+            "sensor"
           ],
-          "url": "https://car.watch.impress.co.jp/docs/news/2166863.html",
-          "image": "https://car.watch.impress.co.jp/img/car/list/2166/863/001.jpg"
+          "url": "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
+          "image": "https://assets.newatlas.com/dims4/default/2c194da/2147483647/strip/true/crop/4274x2244+0+303/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fd2%2Fa2f6fbed46e08c884f1b7cad5665%2F1021249.jpeg&na.image_optimisation=0"
         },
         {
           "id": "2026-12-22-tech-09",
@@ -187,109 +187,109 @@
           "featured": false,
           "lang": "en",
           "source": "New Atlas Robotics",
-          "title": "ロボットに人間の繊細なタッチをもたらす新しい人工筋肉が開発される",
-          "summary": "科学者たちがロボット向けに新しい人工筋肉を開発し、これまでの不器用な動きから脱却して人間のような繊細な手触りや動きを実現する可能性が開かれました。ロボットの表現力や作業精度が大きく向上することが期待されています。",
-          "takeaway": "新開発の人工筋肉により、ロボットが人間のような繊細な動作を獲得。",
+          "title": "人工筋肉と双方向フィードバックを備えた、指先制御可能なロボット甲虫",
+          "summary": "昆虫の優れた機動性と狭い隙間に入り込める特性に着想を得て、人工筋肉を搭載した小型のロボット甲虫が開発されました。宇宙探索やインフラ点検、災害時の捜索救助活動への活用が想定されています。",
+          "takeaway": "昆虫の動きを模倣し人工筋肉で駆動する小型探査ロボット。",
           "keyPoints": [
-            "ロボットの動作を滑らかにする新型人工筋肉が登場",
-            "人間のような繊細なタッチや柔軟な動きが可能に",
-            "従来のお笑い・ダンス中心の動きから実用的な進化へ"
+            "昆虫特有の高い機動力を再現",
+            "人工筋肉による柔軟な動作制御",
+            "狭小地のインフラ点検や救助で活躍"
           ],
           "tags": [
-            "ロボット",
-            "テクノロジー",
-            "メカニズム"
+            "tech",
+            "robotics",
+            "mechanism"
           ],
-          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
-          "image": "https://assets.newatlas.com/dims4/default/061e08c/2147483647/strip/true/crop/6000x3150+0+425/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg&na.image_optimisation=0"
+          "url": "https://newatlas.com/robotics/beetlebot-robotic-beetle/",
+          "image": "https://assets.newatlas.com/dims4/default/95e692e/2147483647/strip/true/crop/2484x1304+0+176/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fec%2Fb1%2Fbb235e3247b0bc75532eed511057%2Ffigure2.jpeg&na.image_optimisation=0"
         },
         {
-          "id": "2026-12-22-tech-10",
-          "category": "tech",
-          "featured": true,
-          "lang": "en",
-          "source": "New Atlas Robotics",
-          "title": "人間の代わりに危険な作業を担う高さ約4メートルの巨大な油圧式人型ロボット",
-          "summary": "中国・北京の企業が、モンスタートラック並みの高さを誇る巨大な液圧式人型ヒューマノイドロボットを発表しました。SFの世界から飛び出してきたような巨体でありながら、髪の毛の数分の一という高い精度で危険な重労働をこなします。",
-          "takeaway": "高さ約4メートルの超大型人型ロボットが過酷な作業現場へ投入へ。",
-          "keyPoints": [
-            "北京の企業が開発した高さ13フィートの巨大ヒューマノイド",
-            "液圧式システムを採用し、重機並みのパワーと精密さを両立",
-            "人間が敬遠する危険な現場での作業を代行"
-          ],
-          "tags": [
-            "ロボット",
-            "メカ",
-            "重機"
-          ],
-          "url": "https://newatlas.com/robotics/neodradynamics-neo1-giant-hydraulic-humanoid-robot/",
-          "image": "https://assets.newatlas.com/dims4/default/c147c68/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F7a%2F67%2Fbbe11c8b47b39b998f1ff9581cf2%2Fneodradynamics-robot.jpeg&na.image_optimisation=0"
-        },
-        {
-          "id": "2026-12-22-tech-11",
-          "category": "tech",
-          "featured": false,
-          "lang": "en",
-          "source": "New Atlas Robotics",
-          "title": "触れると光る超薄型フレキシブル電子スキンがシンガポール国立大学で開発される",
-          "summary": "シンガポール国立大学の研究チームが、触れられた瞬間に発光して正確な位置を視覚化する超薄型の柔軟な電子スキンを開発しました。「触れると光る」という直感的なフィードバックにより、ロボットやヒューマンインターフェースの可能性を広げます。",
-          "takeaway": "触れた場所が光でわかる、柔軟で極薄の電子スキンが誕生。",
-          "keyPoints": [
-            "シンガポール国立大学による最先端の電子スキン技術",
-            "タッチされた圧力を光の点灯によって即座に可視化",
-            "極薄かつフレキシブルな構造であらゆる表面に適用可能"
-          ],
-          "tags": [
-            "ガジェット",
-            "センサー",
-            "テクノロジー"
-          ],
-          "url": "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
-          "image": "https://assets.newatlas.com/dims4/default/2c194da/2147483647/strip/true/crop/4274x2244+0+303/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fd2%2Fa2f6fbed46e08c884f1b7cad5665%2F1021249.jpeg&na.image_optimisation=0"
-        },
-        {
-          "id": "2026-12-22-travel-12",
-          "category": "travel",
+          "id": "2026-12-22-gadgets-10",
+          "category": "gadgets",
           "featured": false,
           "lang": "ja",
-          "source": "TRAICY",
-          "title": "ジンエアー、北九州〜ソウル/仁川線の期間増便を1月8日へ前倒しして1日2往復に",
-          "summary": "ジンエアーは、北九州〜ソウル/仁川線の期間増便スケジュールを前倒しすることを発表しました。当初2月からの予定を変更し、1月8日からボーイング737-800型機を用いて1日2往復の運航を実施します。",
-          "takeaway": "北九州〜ソウル線の増便開始が前倒しされ、1月8日から便数が倍増。",
+          "source": "Gizmodo Japan",
+          "title": "AIを論破するなら日本語でキレるのが効果的？ 12言語の「迎合性」比較実験",
+          "summary": "研究チームがAIの迎合性（ユーザーの誤った主張に同調する傾向）を12言語で比較したところ、英語の75.3％に対し日本語は57.0％ともっとも低いことが判明しました。ユーザーが強い口調でプレッシャーをかけると、日本語環境のAIは意見を翻しやすいことが示されています。",
+          "takeaway": "AIの意見の翻しやすさには言語ごとに顕著な違いがあることが判明。",
           "keyPoints": [
-            "当初の2月予定から1月8日へと増便スケジュールを前倒し",
-            "北九州とソウル/仁川を結ぶ路線が1日2往復体制に",
-            "機材にはボーイング737-800を使用"
+            "12言語でAIの迎合性を比較検証",
+            "日本語AIは英語に比べて同調率が低い",
+            "ユーザーの強い口調が回答に影響を与えやすい"
           ],
           "tags": [
-            "旅行",
-            "航空",
-            "国際線"
+            "gadgets",
+            "AI",
+            "research"
           ],
-          "url": "https://www.traicy.com/posts/20261222400044/",
-          "image": "https://www.traicy.com/wp-content/uploads/2016/08/LJ.jpg"
+          "url": "https://www.gizmodo.jp/article/ai_japanese_sycophancy_experiment/",
+          "image": "https://media.loom-app.com/loom/2026/12/18/3ccd7b5b-da35-4e2e-806c-5d5db7072f1d/original.jpg?w=1200&h=630"
         },
         {
-          "id": "2026-12-22-travel-13",
-          "category": "travel",
+          "id": "2026-12-22-gadgets-11",
+          "category": "gadgets",
           "featured": false,
           "lang": "ja",
-          "source": "TRAICY",
-          "title": "ロンドン・ヒースロー空港近くの東横イン建设计画が地元議会で承認、2028年竣工へ",
-          "summary": "ロンドン・ヒリンドン区の計画委員会は、東横インが申請していたヒースロー空港近接地のホテル建設プランを可決しました。空港の北側に位置するこの新ホテルは、2028年の竣工を目指してプロジェクトが進められます。",
-          "takeaway": "ヒースロー空港近くに東横インのホテル建設が正式承認され2028年竣工へ。",
+          "source": "Gizmodo Japan",
+          "title": "狭い机でも快適作業、スマートグラスとトラックボール付きキーボードの組み合わせ",
+          "summary": "XREAL Auraなどのスマートグラスに、トラックボール内蔵のキーボード（Keychron Orca echoなど）を組み合わせるスタイルが注目されています。カフェや新幹線の狭い座席でも、首や肩に負担をかけずに広大な仮想デスクトップ環境で作業が可能です。",
+          "takeaway": "限られたスペースでも快適なモバイルワーク環境を構築する最新手法。",
           "keyPoints": [
-            "ロンドンのヒリンドン区議会が東横インの計画を承認",
-            "ヒースロー空港から北へ約200メートルの好立地",
-            "2028年の完成を予定し、利便性の向上が期待される"
+            "スマートグラスで視界を拡張",
+            "トラックボール付きキーボードで省スペース化",
+            "移動中でも体への負担を軽減して作業"
           ],
           "tags": [
-            "旅行",
-            "ホテル",
-            "海外"
+            "gadgets",
+            "smartglasses",
+            "keyboard"
           ],
-          "url": "https://www.traicy.com/posts/20261222400039/",
-          "image": "https://www.traicy.com/wp-content/uploads/2026/07/toyoko_london-2.jpg"
+          "url": "https://www.gizmodo.jp/article/2612-smart-glasses-trackball-keyboard-setup/",
+          "image": "https://media.loom-app.com/loom/2026/12/14/58a18d32-d923-43f7-aa80-9e49f2d30514/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-22-gadgets-12",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "スマホサイズで魅力的だが課題も残る、3.97インチ電子書籍リーダー「BOOX Picco」",
+          "summary": "日本市場に1万6800円で投入された3.97インチの超小型電子書籍リーダー「BOOX Picco」。カードサイズのコンパクトなボディや物理ボタンの操作性が魅力な一方、Android非対応によるアプリ制限やソフトウェアの安定性が今後の課題となっています。",
+          "takeaway": "携帯性に優れた小型電子書籍リーダーだがソフトウェア面に注意が必要。",
+          "keyPoints": [
+            "1万6800円のカードサイズボディ",
+            "物理ボタンによる快適なページめくり",
+            "Android非対応によるアプリ制限が課題"
+          ],
+          "tags": [
+            "gadgets",
+            "ereader",
+            "hardware"
+          ],
+          "url": "https://www.gizmodo.jp/article/boox-picco-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/2b41e71e-1903-411e-92b0-c8e7497b6dea/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-22-gadgets-13",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "HHKB誕生30周年を記念した高級「木製キートップセット」が登場、価格は約5万円から",
+          "summary": "PFUは、HHKBの生誕30周年を記念した「木製キートップセット for HHKB Professional/Studio」の受注を開始しました。チューリップウッドやピンクアイボリーなどの銘木を使用し、価格は4万9,500円から最高11万円となっています。",
+          "takeaway": "天然木の質感が楽しめるHHKB30周年記念のプレミアムキートップ。",
+          "keyPoints": [
+            "HHKB生誕30周年を記念した特別アイテム",
+            "厳選された高級木材を採用",
+            "約5万円から11万円までの価格設定"
+          ],
+          "tags": [
+            "gadgets",
+            "keyboard",
+            "HHKB"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/news/2166902.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/902/001.jpg"
         },
         {
           "id": "2026-12-22-travel-14",
@@ -297,87 +297,87 @@
           "featured": false,
           "lang": "ja",
           "source": "TRAICY",
-          "title": "ハイアット、日本初導入ブランド「アンスクリプテッド」にホテル京阪の2施設が参加",
-          "summary": "ハイアット・ホテルズ・コーポレーションとホテル京阪は、日本初上陸となるハイアットのコレクションブランド「アンスクリプテッド by Hyatt」に、ホテル京阪 築地銀座 グランデおよびなんば グランデの2施設が参加すると発表しました。",
-          "takeaway": "ハイアットの新しい日本初導入ブランドにホテル京阪の2ホテルが決定。",
+          "title": "ロンドン・ヒースロー空港近くに東横インの建設計画が地元議会で承認、2028年竣工へ",
+          "summary": "ロンドン・ヒリンドン区の計画委員会は、ヒースロー空港北側に申請されていた東横インのホテル建設計画を可決しました。2028年の竣工を見込んでおり、空港を利用する旅行者にとって便利な宿泊拠点が増えることになります。",
+          "takeaway": "ヒースロー空港周辺の利便性を高める東横インの新ホテル計画が承認。",
           "keyPoints": [
-            "ハイアットのコレクションブランドが日本に初上陸",
-            "「アンスクリプテッド by Hyatt」にホテル京阪の2施設が加盟",
-            "築地銀座となんばのグランデホテルが新たな魅力を提供"
+            "ロンドン・ヒースロー空港の北側に建設へ",
+            "地元議会がホテル計画を正式承認",
+            "2028年内の竣工を予定"
           ],
           "tags": [
-            "旅行",
-            "ホテル",
-            "ブランド"
+            "travel",
+            "hotel",
+            "aviation"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400039/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/07/toyoko_london-2.jpg"
+        },
+        {
+          "id": "2026-12-22-travel-15",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "エア・タヒチ・ヌイ、燃料価格高騰の影響で成田線の通年化を見送り7〜10月を運休へ",
+          "summary": "エア・タヒチ・ヌイは、東京/成田～パペーテ線の期間運休を発表しました。長距離路線における燃油価格高騰の影響を受けたネットワーク最適化の一環で、当初予定していた通年化の計画を一時撤回する形となりました。",
+          "takeaway": "燃料高騰のあおりを受け、エア・タヒチ・ヌイが成田線を季節運休へ。",
+          "keyPoints": [
+            "東京/成田〜パペーテ線を一部期間運休",
+            "燃油価格の高騰が主な要因",
+            "通年化の計画を一時見送り"
+          ],
+          "tags": [
+            "travel",
+            "airline",
+            "flight"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400028/",
+          "image": "https://www.traicy.com/wp-content/uploads/2015/10/14ff91da.jpg"
+        },
+        {
+          "id": "2026-12-22-travel-16",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ハイアットの日本初上陸ブランド「アンスクリプテッド」にホテル京阪の2施設が参加",
+          "summary": "ハイアット・ホテルズ・コーポレーションは、日本初導入となるコレクションブランド「アンスクリプテッド by Hyatt」に、ホテル京阪が運営する築地銀座グランデおよびなんばグランデの2施設が参加することを発表しました。",
+          "takeaway": "ハイアットの新ブランドホテルとしてホテル京阪の2店舗が展開へ。",
+          "keyPoints": [
+            "日本初導入の「アンスクリプテッド by Hyatt」",
+            "ホテル京阪 築地銀座 グランデが参加",
+            "ホテル京阪 なんば グランデも対象に"
+          ],
+          "tags": [
+            "travel",
+            "hotel",
+            "brand"
           ],
           "url": "https://www.traicy.com/posts/20261222400017/",
           "image": "https://www.traicy.com/wp-content/uploads/2023/03/img_350050_1.jpg"
         },
         {
-          "id": "2026-12-22-lifehack-15",
-          "category": "lifehack",
-          "featured": false,
-          "lang": "ja",
-          "source": "Lifehacker Japan",
-          "title": "車内のケーブル整理や位置確認に便利！CIOの巻き取り式カーチャージャーが優秀",
-          "summary": "車内の充電ケーブルをごちゃつかせず、広い駐車場で愛車の位置をスムーズに見つけられるCIOのカーチャージャーが注目を集めています。2本の巻き取り式USB-Cケーブルと位置情報機能を備えた実用的なアイテムです。",
-          "takeaway": "巻き取りケーブルと位置確認機能を備えたCIOの車載充電器が便利。",
-          "keyPoints": [
-            "車内のケーブル周りをすっきりまとめる巻き取り式USB-Cを2本搭載",
-            "広い駐車場でも安心の駐車位置確認機能を装備",
-            "毎日のドライブを快適にするCIOの便利なカーアクセサリー"
-          ],
-          "tags": [
-            "ライフハック",
-            "カー用品",
-            "ガジェット"
-          ],
-          "url": "https://www.lifehacker.jp/article/2612-cio-car-charger/",
-          "image": "https://media.loom-app.com/loom/2026/12/16/c1fb9e83-00ba-40b7-bfbd-ce70dca7425d/original.jpg?w=1200&h=630&f=jpg"
-        },
-        {
-          "id": "2026-12-22-lifehack-16",
-          "category": "lifehack",
-          "featured": false,
-          "lang": "ja",
-          "source": "Lifehacker Japan",
-          "title": "近眼も老眼も自動でピント調整！視野が2.4倍に広がったオートフォーカス眼鏡「ViXion2」",
-          "summary": "視界のピントを自動で合わせてくれるオートフォーカス眼鏡「ViXion2」が登場しました。前モデルからレンズ径が拡大され、視野面積が約2.4倍に広がるなど、弱点を克服してさらに使いやすくなっています。",
-          "takeaway": "レンズ径拡大で視野が2.4倍になった最新の自動ピント調整グラス。",
-          "keyPoints": [
-            "目のピントを自動で調整するオートフォーカススマートグラス",
-            "前モデルの弱点を見直し、レンズ径を9mmに拡大して視野が約2.4倍に",
-            "近視や老眼など幅広い目の悩みをサポート"
-          ],
-          "tags": [
-            "ライフハック",
-            "ガジェット",
-            "便利グッズ"
-          ],
-          "url": "https://www.lifehacker.jp/article/2612-gizmodo_vixion2-autofocus-glasses/",
-          "image": "https://media.loom-app.com/gizmodo/dist/images/2026/03/17/IMG_2602.jpg?w=1200&h=630&f=jpg"
-        },
-        {
           "id": "2026-12-22-lifehack-17",
           "category": "lifehack",
-          "featured": true,
+          "featured": false,
           "lang": "ja",
           "source": "Lifehacker Japan",
-          "title": "手のひらサイズで直感的にビートメイクが楽しめる小型楽器「KANTAN Sampler」発売",
-          "summary": "携帯ゲーム機のようなコンパクトなデザインが特徴の小型楽器「KANTAN Sampler」が販売開始されます。スピーカーとバッテリーを内蔵し、初心者でも直感的な操作で本格的なビートメイクを手軽に楽しめます。",
-          "takeaway": "ゲーム機のような携帯性で直感的に遊べる小型サンプラーが登場。",
+          "title": "写真や動画の保存に迷わない！NAS導入でクラウド費用も削減した実体験",
+          "summary": "TerraMasterの4ベイNAS「F4-425 Pro」を導入したユーザーのレビュー記事。写真や動画の保存先を一元化できただけでなく、クラウドサービスのプラン見直しと組み合わせることで年間12,000円のコスト削減に成功した実例が紹介されています。",
+          "takeaway": "自宅NASの導入で大容量データの管理とコスト削減を同時に実現。",
           "keyPoints": [
-            "携帯ゲーム機を思わせるユニークでコンパクトな筐体デザイン",
-            "スピーカーとバッテリーを内蔵し、いつでもどこでも演奏可能",
-            "初心者でも迷わず直感的にビートメイクが楽しめる仕様"
+            "TerraMasterのNAS「F4-425 Pro」を活用",
+            "写真や動画の保存先を自宅に一元化",
+            "クラウドのプラン見直しで年間コストを削減"
           ],
           "tags": [
-            "ライフハック",
-            "音楽機材",
-            "ガジェット"
+            "lifehack",
+            "NAS",
+            "storage"
           ],
-          "url": "https://www.lifehacker.jp/article/2612-kantan-sampler-hxi/",
-          "image": "https://media.loom-app.com/loom/2026/12/17/0efbfeea-3eb9-4f78-a735-b898c7942ed5/original.png?w=1200&h=630&f=jpg"
+          "url": "https://www.lifehacker.jp/article/2612-lht-nas-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/09/96fb0d1f-c758-4993-9f9b-b17a4d4c554f/original.png?w=1200&h=630&f=jpg"
         },
         {
           "id": "2026-12-22-lifehack-18",
@@ -385,21 +385,109 @@
           "featured": false,
           "lang": "ja",
           "source": "Lifehacker Japan",
-          "title": "ペットボトル給水でコードレス！約800gの軽量でパワフルなミニ高圧洗浄機「ECX」",
-          "summary": "電源や水道のない場所でも活躍する、コードレスミニ高圧洗浄機「ECX」が便利です。ペットボトル1本やバケツの水を使って、愛車の汚れやベランダの掃除を約800gの軽量ボディでパワフルに洗い流せます。",
-          "takeaway": "ペットボトル給水対応でどこでも使える軽量コードレス高圧洗浄機。",
+          "title": "Windowsの「配信の最適化」をオフにするだけで、急なWi-Fi遅延問題が一発解決",
+          "summary": "Windows PCで突如ネット通信が遅くなる現象の原因と対策を解説。裏で勝手にファイルを外部共有する標準機能「配信の最適化」設定をオフにするだけで、ネットワークの負荷が軽減され通信速度が劇的に安定する手順が紹介されています。",
+          "takeaway": "Windowsの隠れた共有設定を見直すだけでネットの遅延を解消。",
           "keyPoints": [
-            "水道もコンセントも不要のコードレス仕様で持ち運びが簡単",
-            "ペットボトルやバケツからの給水に対応した手軽な設計",
-            "約800gの軽量ボディながら日常の掃除に十分なパワーを発揮"
+            "ネットワーク遅延の原因は標準機能にある場合も",
+            "「配信の最適化」設定をオフにするだけの手順",
+            "通信速度が安定し作業効率が向上"
           ],
           "tags": [
-            "ライフハック",
-            "掃除",
-            "便利家電"
+            "lifehack",
+            "Windows",
+            "network"
           ],
-          "url": "https://www.lifehacker.jp/article/2612-costorypo-ecx-start-1231238920/",
-          "image": "https://media.loom-app.com/loom/2026/12/21/e05498bf-2f9f-4a39-97aa-2cfb6aa258a5/original.png?w=1200&h=630&f=jpg"
+          "url": "https://www.lifehacker.jp/article/2612-changed-one-windows-update-setting-stopped-random-bandwidth-slowdowns-vko/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/45a51ce0-a4c1-4d3d-9649-32c13b28594a/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-19",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "古いAndroidスマホがPCデスクの強力なタッチ操作パネル・サブディスプレイに変身",
+          "summary": "オープンソースツール「PhoneBox」を利用して、使わなくなった古いAndroidスマートフォンをPCのサブディスプレイやタッチ操作パネルとして再利用する方法。動作状況のリアルタイム確認やショートカット操作に活用できます。",
+          "takeaway": "眠っている古いスマホを無料ツールで便利なPC周辺機器として活用。",
+          "keyPoints": [
+            "無料のオープンソースツール「PhoneBox」を使用",
+            "PCのサブディスプレイやタッチ操作パネル化",
+            "動作状況の確認やアプリのショートカット操作に便利"
+          ],
+          "tags": [
+            "lifehack",
+            "smartphone",
+            "desktop"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-android-phone-pc-desk-accessory/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/16c1ff08-d190-4e1a-ae1f-65c9fd2bec81/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-20",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "ケーブル整理から駐車位置の確認までこなす、CIOの便利な車載充電器",
+          "summary": "巻き取り式のUSB-Cケーブルを2本内蔵し、さらに車の駐車位置をスマートフォンで確認できる機能を備えたCIOのカーチャージャー。車内のごちゃつきがちな配線をすっきりとまとめつつ、お出かけ時の利便性を大きく高めてくれます。",
+          "takeaway": "巻取りケーブルと位置確認機能を備えた実用的な車載充電器。",
+          "keyPoints": [
+            "巻き取り式のUSB-Cケーブルを2本搭載",
+            "広い駐車場でも愛車の位置を把握可能",
+            "車内のケーブル周りをすっきりと整理"
+          ],
+          "tags": [
+            "lifehack",
+            "charger",
+            "car"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-cio-car-charger/",
+          "image": "https://media.loom-app.com/loom/2026/12/16/c1fb9e83-00ba-40b7-bfbd-ce70dca7425d/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-21",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "視野面積が約2.4倍に拡大、弱点を克服したオートフォーカス眼鏡「ViXion2」",
+          "summary": "視界のピントを自動で調整してくれる人気のオートフォーカス眼鏡「ViXion2」が登場しました。前モデルからレンズ径を9mmに拡大したことで視野面積が約2.4倍に広がり、近眼や老眼に悩むユーザーの使い勝手が大幅に向上しています。",
+          "takeaway": "レンズ径の拡大でさらに見やすくなった次世代のオートフォーカス眼鏡。",
+          "keyPoints": [
+            "ピントを自動で合わせるオートフォーカス機能",
+            "レンズ径を9mmに拡大し視野が約2.4倍に",
+            "近眼や老眼のストレスを大幅に軽減"
+          ],
+          "tags": [
+            "lifehack",
+            "gadgets",
+            "glasses"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-gizmodo_vixion2-autofocus-glasses/",
+          "image": "https://media.loom-app.com/gizmodo/dist/images/2026/03/17/IMG_2602.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "手のひらサイズで直感的にビートメイクを楽しめる小型楽器「KANTAN Sampler」",
+          "summary": "携帯ゲーム機のようなコンパクトなデザインが特徴の小型楽器「KANTAN Sampler」がギズマートに登場しました。スピーカーとバッテリーを内蔵し、初心者でも直感的な操作で手軽に本格的なビートメイクを楽しめる仕様となっています。",
+          "takeaway": "ゲーム機感覚でいつでもどこでもビートメイクが楽しめる小型楽器。",
+          "keyPoints": [
+            "持ち運びに便利な手のひらサイズ",
+            "スピーカーとバッテリーを内蔵",
+            "初心者でも直感的に扱えるビートメイク端末"
+          ],
+          "tags": [
+            "lifehack",
+            "gear",
+            "sampler"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-kantan-sampler-hxi/",
+          "image": "https://media.loom-app.com/loom/2026/12/17/0efbfeea-3eb9-4f78-a735-b898c7942ed5/original.png?w=1200&h=630&f=jpg"
         }
       ]
     },
