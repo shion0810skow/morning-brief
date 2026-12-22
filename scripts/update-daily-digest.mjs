@@ -89,6 +89,102 @@ function decodeEntities(str) {
     .trim();
 }
 
+function cleanSnippet(raw) {
+  return decodeEntities(raw)
+    .replace(/The post .*? appeared first on .*$/i, "")
+    .replace(/Continue reading.*$/i, "")
+    .replace(/Read more.*$/i, "")
+    .replace(/\[\s*(?:\.{3}|…)\s*\]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function needsJapaneseTranslation(text) {
+  if (!text) return false;
+  const jpChars = (text.match(/[\u3040-\u30ff\u4e00-\u9faf]/g) || []).length;
+  const latinChars = (text.match(/[A-Za-z]/g) || []).length;
+  return latinChars >= 8 && jpChars < latinChars * 0.25;
+}
+
+async function translateToJapanese(text) {
+  const cleaned = String(text || "").trim();
+  if (!cleaned || !needsJapaneseTranslation(cleaned)) return cleaned;
+
+  // 1. Google Translate free endpoint
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    const url =
+      "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=ja&dt=t&q=" +
+      encodeURIComponent(cleaned.slice(0, 900));
+    const res = await fetch(url, {
+      signal: controller.signal,
+      headers: { "User-Agent": USER_AGENT },
+    });
+    clearTimeout(timer);
+    if (res.ok) {
+      const data = await res.json();
+      const translated = Array.isArray(data?.[0])
+        ? data[0].map((part) => (Array.isArray(part) ? part[0] || "" : "")).join("")
+        : "";
+      if (translated.trim()) {
+        return translated.replace(/\s+/g, " ").trim();
+      }
+    }
+  } catch {
+    // fall through to MyMemory
+  }
+
+  // 2. Fallback: MyMemory free translation API
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    const url =
+      "https://api.mymemory.translated.net/get?q=" +
+      encodeURIComponent(cleaned.slice(0, 480)) +
+      "&langpair=en|ja";
+    const res = await fetch(url, {
+      signal: controller.signal,
+      headers: { "User-Agent": USER_AGENT },
+    });
+    clearTimeout(timer);
+    if (res.ok) {
+      const data = await res.json();
+      const translated = data?.responseData?.translatedText || "";
+      if (translated && !translated.includes("MYMEMORY WARNING")) {
+        return translated.replace(/\s+/g, " ").trim();
+      }
+    }
+  } catch {
+    // keep original if all translators fail
+  }
+
+  return cleaned;
+}
+
+const SOURCE_TAGS_JA = {
+  Mixmag: ["テクノ", "クラブ"],
+  "DJ Mag": ["DJ", "ダンスミュージック"],
+  "Attack Magazine": ["電子音楽", "制作"],
+  "iFLYER / 音楽": ["テクノ", "国内音楽"],
+  "Synth Anatomy": ["シンセ", "電子楽器"],
+  Gearnews: ["音楽機材", "シンセ"],
+  "DTMステーション": ["DTM", "制作機材"],
+  "AV Watch": ["オーディオ", "音響機材"],
+  "Car Watch": ["クルマ", "新車"],
+  Response: ["自動車", "モビリティ"],
+  "Motor-Fan": ["クルマ", "技術"],
+  "New Atlas Robotics": ["ロボティクス", "メカ・機構"],
+  Hackaday: ["DIYメカ", "機構設計"],
+  "IEEE Spectrum": ["ロボット工学", "最新機構"],
+  MONOist: ["精密機械", "モノづくり"],
+  GIGAZINE: ["最新技術", "ガジェット"],
+  "ITmedia AI+": ["AI", "テクノロジー"],
+  TRAICY: ["旅行", "航空・ホテル"],
+  "トラベル Watch": ["旅行", "観光"],
+  "Lifehacker Japan": ["ライフハック", "仕事術"],
+};
+
 function parseRssItems(xml, feed) {
   const items = [];
   const blocks = xml.match(/<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/gi) || [];
@@ -109,7 +205,7 @@ function parseRssItems(xml, feed) {
     const title = decodeEntities(titleMatch?.[1] || "");
     const rawLink = (linkHrefMatch?.[1] || linkTagMatch?.[1] || "").trim();
     const url = decodeEntities(rawLink).replace(/\s+/g, "");
-    const snippet = decodeEntities(descMatch?.[1] || "").slice(0, 260);
+    const snippet = cleanSnippet(descMatch?.[1] || "").slice(0, 280);
     const rssImage = imgMatch?.[1]?.replaceAll("&amp;", "&") || null;
 
     if (!title || !url || !url.startsWith("http")) continue;
@@ -313,10 +409,10 @@ ${JSON.stringify(compact)}`;
   return null;
 }
 
-function curateDirectFallback(candidates, date) {
-  console.log("Using direct RSS curation fallback (0 API cost).");
+async function curateDirectFallback(candidates, date) {
+  console.log("Using direct RSS curation + free Japanese auto-translation.");
   const targets = { techno: 3, gear: 4, cars: 3, tech: 5, travel: 3, lifehack: 3 };
-  const picked = [];
+  const rawPicked = [];
   const featuredCats = new Set();
 
   for (const [cat, limit] of Object.entries(targets)) {
@@ -324,7 +420,6 @@ function curateDirectFallback(candidates, date) {
       .filter((c) => c.category === cat)
       .sort((a, b) => Number(b.priority) - Number(a.priority));
 
-    // Diversify across sources within the category
     const bySource = new Map();
     for (const item of pool) {
       if (!bySource.has(item.source)) bySource.set(item.source, []);
@@ -349,25 +444,43 @@ function curateDirectFallback(candidates, date) {
       const makeFeatured =
         i === 0 && featuredCats.size < 3 && ["gear", "tech", "cars", "techno"].includes(cat);
       if (makeFeatured) featuredCats.add(cat);
-      picked.push({
-        id: `${date}-${cat}-${String(i + 1).padStart(2, "0")}`,
-        category: cat,
-        featured: makeFeatured,
-        lang: cand.lang,
-        source: cand.source,
-        title: cand.title,
-        summary: cand.snippet || `${cand.source} からの最新記事です。詳細は元記事リンクから確認できます。`,
-        takeaway: `${cand.source} 掲載の注目トピック。`,
-        keyPoints: [],
-        tags: [cand.source],
-        url: cand.url,
-        rssImage: cand.rssImage,
-      });
+      rawPicked.push({ cand, cat, i, makeFeatured });
+    });
+  }
+
+  // Translate all English titles & summaries into natural Japanese
+  const picked = [];
+  for (const { cand, cat, i, makeFeatured } of rawPicked) {
+    const titleJa = await translateToJapanese(cand.title);
+    const rawSummary = cand.snippet || "";
+    const summaryJa = rawSummary
+      ? await translateToJapanese(rawSummary)
+      : `${cand.source} が報じた最新ニュースです。詳しい内容は元記事から確認できます。`;
+
+    const firstSentence = summaryJa.split("。")[0]?.trim() || "";
+    const takeaway =
+      firstSentence && firstSentence.length >= 12 && firstSentence.length <= 85
+        ? `${firstSentence}。`
+        : `${cand.source} 発の注目ニュース。`;
+
+    picked.push({
+      id: `${date}-${cat}-${String(i + 1).padStart(2, "0")}`,
+      category: cat,
+      featured: makeFeatured,
+      lang: cand.lang,
+      source: cand.source,
+      title: titleJa,
+      summary: summaryJa,
+      takeaway,
+      keyPoints: [],
+      tags: SOURCE_TAGS_JA[cand.source] || [cand.source],
+      url: cand.url,
+      rssImage: cand.rssImage,
     });
   }
 
   return {
-    overview: `${date}の国内外6ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、旅行、ライフハック）の最新ニュースを公式メディアから自動収集しました。`,
+    overview: `${date}の国内外6ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。`,
     articles: picked,
   };
 }
@@ -392,6 +505,7 @@ async function main() {
 
   const previousUrls = new Set(
     (existing.digests || [])
+      .filter((d) => d.date !== date)
       .slice(0, 5)
       .flatMap((d) => (d.articles || []).map((a) => a.url))
   );
@@ -420,7 +534,20 @@ async function main() {
 
   const curated =
     (await curateWithGemini(trimmed, date, timestamp)) ||
-    curateDirectFallback(trimmed, date);
+    (await curateDirectFallback(trimmed, date));
+
+  // Safety net: ensure no article remains untranslated English
+  for (const article of curated.articles) {
+    if (needsJapaneseTranslation(article.title)) {
+      article.title = await translateToJapanese(article.title);
+    }
+    if (needsJapaneseTranslation(article.summary)) {
+      article.summary = await translateToJapanese(article.summary);
+    }
+    if (needsJapaneseTranslation(article.takeaway)) {
+      article.takeaway = await translateToJapanese(article.takeaway);
+    }
+  }
 
   console.log(`Resolving official OGP images for ${curated.articles.length} articles...`);
   const enrichedArticles = await Promise.all(
