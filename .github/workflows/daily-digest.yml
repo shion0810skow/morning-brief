@@ -4,8 +4,10 @@ on:
   push:
     branches: ["main"]
   schedule:
-    # 毎日 23:00 UTC = 08:00 JST（日本時間 朝8時）
-    - cron: "0 23 * * *"
+    # 混雑する00分を避けて 07:17 JST（22:17 UTC）にメイン実行、
+    # 万一GitHub側の混雑でスキップされた場合の保険として 07:47 JST（22:47 UTC）にも設定
+    - cron: "17 22 * * *"
+    - cron: "47 22 * * *"
   workflow_dispatch:
     inputs:
       run_digest:
@@ -38,6 +40,7 @@ jobs:
       - name: Fetch daily news & official images
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: node scripts/update-daily-digest.mjs
 
       - name: Commit updated digest
