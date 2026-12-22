@@ -2,104 +2,74 @@
   "digests": [
     {
       "date": "2026-12-22",
-      "generatedAt": "2026-12-22 09:34 JST",
-      "overview": "2026-12-22の国内外6ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、旅行、ライフハック）の最新ニュースを公式メディアから自動収集しました。",
+      "generatedAt": "2026-12-22 20:53 JST",
+      "overview": "本日の朝刊では、最新の音楽機材や電子楽器のアップデート情報から、ロボット工学の画期的な新機構、そして快適なライフハック術まで幅広くお届けします。注目の新製品やトレンドを網羅した各ジャンルの厳選ニュースをご確認ください。",
       "articles": [
         {
           "id": "2026-12-22-techno-01",
           "category": "techno",
-          "featured": true,
-          "lang": "en",
-          "source": "Mixmag",
-          "title": "New online archive is charting Berghain track IDs",
-          "summary": "Klubnacht ID has gathered over 5,000 tracks played at the Berlin nightclub Continue reading...",
-          "takeaway": "Mixmag 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Mixmag"
-          ],
-          "url": "https://mixmag.net/read/new-online-archive-is-tracking-berghain-track-ids-news",
-          "image": null
-        },
-        {
-          "id": "2026-12-22-techno-02",
-          "category": "techno",
-          "featured": false,
-          "lang": "en",
-          "source": "DJ Mag",
-          "title": "Kappa FuturFestival 2027 line-up announced",
-          "summary": "<div class=\"clearfix text-formatted field field--name-field-standfirst field--type-text-long field--label-hidden field__item\"><p>Skrillex, Joy Orbison and&nbsp;Indira Paganotto are among the artists heading to Turin next summer</p> </div>",
-          "takeaway": "DJ Mag 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "DJ Mag"
-          ],
-          "url": "https://djmag.com/news/kappa-futurfestival-2027-line-announced",
-          "image": null
-        },
-        {
-          "id": "2026-12-22-techno-03",
-          "category": "techno",
           "featured": false,
           "lang": "en",
           "source": "Mixmag",
-          "title": "Fyre Festival’s Andy King on the 2027 comeback and the Evian water saga",
-          "summary": "Now taking over the reins to bring Fyre Festival back after a decade in 2027, event producer Andy King talks to us about Billy McFarland’s $30 million debt, his plans for Fyre 2.0, and going the “extra mile” for Evian water Continue reading...",
-          "takeaway": "Mixmag 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Mixmag"
+          "title": "音楽フェスでのドローン直撃事故を受けインドのスニーカーフェスティバルが調査を開始",
+          "summary": "インドで開催されたスニーカーフェスティバルにおいて、デュオアーティスト「ザ・チェインスモーカーズ」のステージ中に未承認のドローンが直撃するトラブルが発生しました。主催者側はこの異例の事故に対して謝罪し、詳細な調査を開始しています。",
+          "takeaway": "フェス中のドローン衝突事故を受け、主催者が謝罪と調査を進めている。",
+          "keyPoints": [
+            "ザ・チェインスモーカーズがステージ上でドローンの被害に遭う",
+            "インドのスニーカーフェスティバルが事故について謝罪",
+            "使用されたドローンは無許可の飛行であったことが判明"
           ],
-          "url": "https://mixmag.net/feature/fyre-festivals-andy-king-2027-comeback-evian-water-billy-mcfarland",
+          "tags": [
+            "フェス",
+            "音楽ニュース",
+            "トラブル"
+          ],
+          "url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
           "image": null
-        },
-        {
-          "id": "2026-12-22-gear-01",
-          "category": "gear",
-          "featured": true,
-          "lang": "en",
-          "source": "Synth Anatomy",
-          "title": "Templo Devices 4 Track: a modern take on the vintage Portastudio multitrack recorders",
-          "summary": "Templo Devices 4 Track is a new battery-powered multitrack recorder and looper inspired by the legendary vintage Portastudio devices. Even though we have all sorts of modern, high-resolution recording options available today, vintage recording equipment [...] ",
-          "takeaway": "Synth Anatomy 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Synth Anatomy"
-          ],
-          "url": "https://synthanatomy.com/2026/12/templo-devices-4-track-a-modern-take-on-the-vintage-portastudio-multitrack-recorders.html",
-          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Templo-Devices-4-Track.jpg"
         },
         {
           "id": "2026-12-22-gear-02",
           "category": "gear",
-          "featured": false,
+          "featured": true,
           "lang": "en",
           "source": "Gearnews",
-          "title": "5 Ways to Spot Bad NAM Captures Before You Download",
-          "summary": "NAM Captures - there are so many! Almost 1 million at TONE3000! How do you tell good ones from bad ones? We've got a few tips! The post 5 Ways to Spot Bad NAM Captures Before You Download appeared first on gearnews.com .",
-          "takeaway": "Gearnews 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Gearnews"
+          "title": "1010music bento：新ベータファームウェアでさらなる機能強化を実現",
+          "summary": "パワフルなハードウェアとして知られる1010music bentoに、新たなベータファームウェアがリリースされました。今回のアップデートにより機能がさらに追加され、より高度な音楽制作環境を提供します。",
+          "takeaway": "ベータファームウェアの導入で、bentoの機能が一段とパワーアップ。",
+          "keyPoints": [
+            "1010music bento向けの新しいベータファームウェアが登場",
+            "強力なユニットにさらなる新機能を追加",
+            "音楽制作のワークフローをより快適に拡張"
           ],
-          "url": "https://www.gearnews.com/5-ways-to-spot-bad-nam-captures-before-you-download/",
-          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/tk3_teaser1.jpg"
+          "tags": [
+            "シンセサイザー",
+            "機材アップデート",
+            "DTM"
+          ],
+          "url": "https://www.gearnews.com/1010music-bento-synths/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2025/05/1010music-bento-hero-1.jpg"
         },
         {
           "id": "2026-12-22-gear-03",
           "category": "gear",
           "featured": false,
           "lang": "en",
-          "source": "Synth Anatomy",
-          "title": "1010music Bento multi-track sampler: firmware 1.7.7 adds per-track audio and MIDI FX and more",
-          "summary": "1010music Bento is a portable, battery-powered creative multi-track sampler with granular and more: a new plugin SDK allows custom effects. In early December, 1010music released a beta version of its plugin SDK, which lets users [...] The post 1010music Bento ",
-          "takeaway": "Synth Anatomy 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Synth Anatomy"
+          "source": "Gearnews",
+          "title": "Acustica Audio BOY-8：オーバーハイムのサウンドを模した8ボイスのソフトシンセ",
+          "summary": "Acustica Audioから、伝説的なオーバーハイムのポリフォニック・シンセサイザーをエミュレートした新作ソフトウェアシンセサイザー「BOY-8」が登場しました。圧倒的な存在感を持つ8つのボイスで、太く豊かなアナログサウンドを再現します。",
+          "takeaway": "名機オーバーハイムのサウンドを高精度に再現したソフトウェアシンセ。",
+          "keyPoints": [
+            "Acustica Audioによる新しいソフトシンセエミュレーション",
+            "大型のオーバーハイム・ポリシンセをモデルに採用",
+            "重厚な8つのボイスによるリッチなサウンドメイクが可能"
           ],
-          "url": "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html",
-          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/1010music-Bento-1.7.7.jpg"
+          "tags": [
+            "プラグイン",
+            "ソフトシンセ",
+            "音楽機材"
+          ],
+          "url": "https://www.gearnews.com/acustica-audio-boy-8-synth/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/acustica-audio-boy-8-T.jpg"
         },
         {
           "id": "2026-12-22-gear-04",
@@ -107,239 +77,329 @@
           "featured": false,
           "lang": "en",
           "source": "Gearnews",
-          "title": "The Best Channel Strip Plugins: Get That Console Experience in Your DAW",
-          "summary": "We look at some of the best channel strip plugins that combine EQ, dynamics, and more for shaping each and every element in your mixes. The post The Best Channel Strip Plugins: Get That Console Experience in Your DAW appeared first on gearnews.com .",
-          "takeaway": "Gearnews 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Gearnews"
+          "title": "Templo Devices 4 Track：1970〜80年代の宅録革命を彷彿とさせるポータスタジオの復活",
+          "summary": "Templo Devices 4 Trackは、1970年代後半から1980年代初頭のホームレコーディング革命にインスピレーションを得たポータブルなマルチトラックレコーダーおよびルーパーです。現代の技術と当時のレトロな魅力が見事に融合しています。",
+          "takeaway": "往年の宅録文化を現代の技術で蘇らせたポータブルMTRが登場。",
+          "keyPoints": [
+            "1970〜80年代の宅録スタイルに着想を得た設計",
+            "持ち運びに便利なポータブルマルチトラックレコーダー",
+            "ルーパー機能も搭載し、クリエイティブな演奏をサポート"
           ],
-          "url": "https://www.gearnews.com/best-channel-strip-plugins-studio/",
-          "image": "https://cdn-uploads.gearnews.com/uploads/2025/12/softube-console-1-ft.jpg"
+          "tags": [
+            "レコーダー",
+            "機材",
+            "ヴィンテージ"
+          ],
+          "url": "https://www.gearnews.com/templo-devices-4-track-studio/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/templo-devices-4-track-ft.jpg"
         },
         {
-          "id": "2026-12-22-cars-01",
+          "id": "2026-12-22-gear-05",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "自分の声が6声コーラスに！bs-16iの開発者が20年の構想を形にしたAUv3プラグイン「bs-v」",
+          "summary": "iOSの定番GM/GS音源「bs-16i」の開発者であるbismark氏が、歌いながら鍵盤を弾くことで自分の声を6声のコーラスへと変換できる新しいAudio Unitsプラグイン「bs-v」をリリースしました。20年以上の構想が結実した注目のプラグインです。",
+          "takeaway": "リアルタイムで自分の声を多重コーラスに変える画期的なプラグイン。",
+          "keyPoints": [
+            "人気ソフトシンセ開発者による最新のAUv3プラグイン",
+            "歌声と鍵盤演奏を組み合わせて6声コーラスを生成",
+            "長年の構想を具現化したライブ・制作向けの意欲作"
+          ],
+          "tags": [
+            "DTM",
+            "プラグイン",
+            "ボーカルエフェクト"
+          ],
+          "url": "https://www.dtmstation.com/archives/82785.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/e035defa8c68f2e3c86ae7ee9db6af21.png"
+        },
+        {
+          "id": "2026-12-22-cars-06",
           "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "国交省、2031年度末のETCセキュリティ規格変更を発表 旧規格車載器は順次利用不可に",
+          "summary": "国土交通省と高速道路会社などは、将来的なセキュリティ確保のため、2031年度末にETCセキュリティ規格を変更する予定であると発表しました。これに伴い、旧規格に対応したETC車載器は順次利用できなくなります。",
+          "takeaway": "2031年度末の規格変更により、古いETC車載器が使えなくなる見込み。",
+          "keyPoints": [
+            "国土交通省などがETCセキュリティ規格の変更スケジュールを公表",
+            "変更時期は2031年度末を予定",
+            "旧規格のETC車載器は順次利用不可になるため注意が必要"
+          ],
+          "tags": [
+            "クルマ",
+            "道路交通",
+            "インフラ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2166926.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/926/08.jpg"
+        },
+        {
+          "id": "2026-12-22-cars-07",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ヤマハ、スーパースポーツ「YZF-R1M」「YZF-R1」の国内生産終了を発表",
+          "summary": "ヤマハ発動機は、スーパースポーツモデル「YZF-R1M ABS」および「YZF-R1 ABS」の国内向け公道走行モデルの生産を終了すると発表しました。2027年2月に発売される「FINAL EDITION」が最後の国内向けモデルとなります。",
+          "takeaway": "ヤマハの人気スーパースポーツYZF-R1シリーズが国内生産の歴史に幕。",
+          "keyPoints": [
+            "YZF-R1MおよびYZF-R1の国内向け生産終了が決定",
+            "2027年2月1日にFINAL EDITIONを発売予定",
+            "長年愛されてきた公道モデルの歴史が完結へ"
+          ],
+          "tags": [
+            "バイク",
+            "ヤマハ",
+            "新車情報"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2166879.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/879/01.jpg"
+        },
+        {
+          "id": "2026-12-22-cars-08",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ダイハツ、軽自動車用第2世代「e-SMART HYBRID」の技術概要を発表",
+          "summary": "ダイハツ工業は、新たに開発したシリーズ方式のストロングハイブリッドシステム「e-SMART HYBRID」の第2世代について技術説明会を開催しました。軽自動車の新たな電動化の方向性を示す重要な技術概要が明らかになりました。",
+          "takeaway": "ダイハツが次世代の軽自動車用ストロングハイブリッド技術を公開。",
+          "keyPoints": [
+            "第2世代となる新しい軽自動車用ハイブリッドシステム",
+            "シリーズ方式による優れた走行性能と効率性を追求",
+            "今後の電動化戦略を担う技術概要を詳解"
+          ],
+          "tags": [
+            "クルマ",
+            "ダイハツ",
+            "エコカー"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2166863.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/863/001.jpg"
+        },
+        {
+          "id": "2026-12-22-tech-09",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "ロボットに人間の繊細なタッチをもたらす新しい人工筋肉が開発される",
+          "summary": "科学者たちがロボット向けに新しい人工筋肉を開発し、これまでの不器用な動きから脱却して人間のような繊細な手触りや動きを実現する可能性が開かれました。ロボットの表現力や作業精度が大きく向上することが期待されています。",
+          "takeaway": "新開発の人工筋肉により、ロボットが人間のような繊細な動作を獲得。",
+          "keyPoints": [
+            "ロボットの動作を滑らかにする新型人工筋肉が登場",
+            "人間のような繊細なタッチや柔軟な動きが可能に",
+            "従来のお笑い・ダンス中心の動きから実用的な進化へ"
+          ],
+          "tags": [
+            "ロボット",
+            "テクノロジー",
+            "メカニズム"
+          ],
+          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+          "image": "https://assets.newatlas.com/dims4/default/061e08c/2147483647/strip/true/crop/6000x3150+0+425/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-22-tech-10",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "人間の代わりに危険な作業を担う高さ約4メートルの巨大な油圧式人型ロボット",
+          "summary": "中国・北京の企業が、モンスタートラック並みの高さを誇る巨大な液圧式人型ヒューマノイドロボットを発表しました。SFの世界から飛び出してきたような巨体でありながら、髪の毛の数分の一という高い精度で危険な重労働をこなします。",
+          "takeaway": "高さ約4メートルの超大型人型ロボットが過酷な作業現場へ投入へ。",
+          "keyPoints": [
+            "北京の企業が開発した高さ13フィートの巨大ヒューマノイド",
+            "液圧式システムを採用し、重機並みのパワーと精密さを両立",
+            "人間が敬遠する危険な現場での作業を代行"
+          ],
+          "tags": [
+            "ロボット",
+            "メカ",
+            "重機"
+          ],
+          "url": "https://newatlas.com/robotics/neodradynamics-neo1-giant-hydraulic-humanoid-robot/",
+          "image": "https://assets.newatlas.com/dims4/default/c147c68/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F7a%2F67%2Fbbe11c8b47b39b998f1ff9581cf2%2Fneodradynamics-robot.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-22-tech-11",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "触れると光る超薄型フレキシブル電子スキンがシンガポール国立大学で開発される",
+          "summary": "シンガポール国立大学の研究チームが、触れられた瞬間に発光して正確な位置を視覚化する超薄型の柔軟な電子スキンを開発しました。「触れると光る」という直感的なフィードバックにより、ロボットやヒューマンインターフェースの可能性を広げます。",
+          "takeaway": "触れた場所が光でわかる、柔軟で極薄の電子スキンが誕生。",
+          "keyPoints": [
+            "シンガポール国立大学による最先端の電子スキン技術",
+            "タッチされた圧力を光の点灯によって即座に可視化",
+            "極薄かつフレキシブルな構造であらゆる表面に適用可能"
+          ],
+          "tags": [
+            "ガジェット",
+            "センサー",
+            "テクノロジー"
+          ],
+          "url": "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
+          "image": "https://assets.newatlas.com/dims4/default/2c194da/2147483647/strip/true/crop/4274x2244+0+303/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fd2%2Fa2f6fbed46e08c884f1b7cad5665%2F1021249.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-22-travel-12",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ジンエアー、北九州〜ソウル/仁川線の期間増便を1月8日へ前倒しして1日2往復に",
+          "summary": "ジンエアーは、北九州〜ソウル/仁川線の期間増便スケジュールを前倒しすることを発表しました。当初2月からの予定を変更し、1月8日からボーイング737-800型機を用いて1日2往復の運航を実施します。",
+          "takeaway": "北九州〜ソウル線の増便開始が前倒しされ、1月8日から便数が倍増。",
+          "keyPoints": [
+            "当初の2月予定から1月8日へと増便スケジュールを前倒し",
+            "北九州とソウル/仁川を結ぶ路線が1日2往復体制に",
+            "機材にはボーイング737-800を使用"
+          ],
+          "tags": [
+            "旅行",
+            "航空",
+            "国際線"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400044/",
+          "image": "https://www.traicy.com/wp-content/uploads/2016/08/LJ.jpg"
+        },
+        {
+          "id": "2026-12-22-travel-13",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ロンドン・ヒースロー空港近くの東横イン建设计画が地元議会で承認、2028年竣工へ",
+          "summary": "ロンドン・ヒリンドン区の計画委員会は、東横インが申請していたヒースロー空港近接地のホテル建設プランを可決しました。空港の北側に位置するこの新ホテルは、2028年の竣工を目指してプロジェクトが進められます。",
+          "takeaway": "ヒースロー空港近くに東横インのホテル建設が正式承認され2028年竣工へ。",
+          "keyPoints": [
+            "ロンドンのヒリンドン区議会が東横インの計画を承認",
+            "ヒースロー空港から北へ約200メートルの好立地",
+            "2028年の完成を予定し、利便性の向上が期待される"
+          ],
+          "tags": [
+            "旅行",
+            "ホテル",
+            "海外"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400039/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/07/toyoko_london-2.jpg"
+        },
+        {
+          "id": "2026-12-22-travel-14",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ハイアット、日本初導入ブランド「アンスクリプテッド」にホテル京阪の2施設が参加",
+          "summary": "ハイアット・ホテルズ・コーポレーションとホテル京阪は、日本初上陸となるハイアットのコレクションブランド「アンスクリプテッド by Hyatt」に、ホテル京阪 築地銀座 グランデおよびなんば グランデの2施設が参加すると発表しました。",
+          "takeaway": "ハイアットの新しい日本初導入ブランドにホテル京阪の2ホテルが決定。",
+          "keyPoints": [
+            "ハイアットのコレクションブランドが日本に初上陸",
+            "「アンスクリプテッド by Hyatt」にホテル京阪の2施設が加盟",
+            "築地銀座となんばのグランデホテルが新たな魅力を提供"
+          ],
+          "tags": [
+            "旅行",
+            "ホテル",
+            "ブランド"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400017/",
+          "image": "https://www.traicy.com/wp-content/uploads/2023/03/img_350050_1.jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-15",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "車内のケーブル整理や位置確認に便利！CIOの巻き取り式カーチャージャーが優秀",
+          "summary": "車内の充電ケーブルをごちゃつかせず、広い駐車場で愛車の位置をスムーズに見つけられるCIOのカーチャージャーが注目を集めています。2本の巻き取り式USB-Cケーブルと位置情報機能を備えた実用的なアイテムです。",
+          "takeaway": "巻き取りケーブルと位置確認機能を備えたCIOの車載充電器が便利。",
+          "keyPoints": [
+            "車内のケーブル周りをすっきりまとめる巻き取り式USB-Cを2本搭載",
+            "広い駐車場でも安心の駐車位置確認機能を装備",
+            "毎日のドライブを快適にするCIOの便利なカーアクセサリー"
+          ],
+          "tags": [
+            "ライフハック",
+            "カー用品",
+            "ガジェット"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-cio-car-charger/",
+          "image": "https://media.loom-app.com/loom/2026/12/16/c1fb9e83-00ba-40b7-bfbd-ce70dca7425d/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-16",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "近眼も老眼も自動でピント調整！視野が2.4倍に広がったオートフォーカス眼鏡「ViXion2」",
+          "summary": "視界のピントを自動で合わせてくれるオートフォーカス眼鏡「ViXion2」が登場しました。前モデルからレンズ径が拡大され、視野面積が約2.4倍に広がるなど、弱点を克服してさらに使いやすくなっています。",
+          "takeaway": "レンズ径拡大で視野が2.4倍になった最新の自動ピント調整グラス。",
+          "keyPoints": [
+            "目のピントを自動で調整するオートフォーカススマートグラス",
+            "前モデルの弱点を見直し、レンズ径を9mmに拡大して視野が約2.4倍に",
+            "近視や老眼など幅広い目の悩みをサポート"
+          ],
+          "tags": [
+            "ライフハック",
+            "ガジェット",
+            "便利グッズ"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-gizmodo_vixion2-autofocus-glasses/",
+          "image": "https://media.loom-app.com/gizmodo/dist/images/2026/03/17/IMG_2602.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-22-lifehack-17",
+          "category": "lifehack",
           "featured": true,
           "lang": "ja",
-          "source": "Car Watch",
-          "title": "ロールス・ロイス、特注モデル「カリナン・ドリームランド」 ゲームキャラクターから着想を得た鮮やかなピンクを新開発",
-          "summary": "ロールス・ロイスは12月18日、プライベート・オフィス・ソウルを通じてオーダーされたビスポーク（特注）モデル「カリナン・ドリームランド（Cullinan Dreamland）」を発表した。",
-          "takeaway": "Car Watch 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Car Watch"
+          "source": "Lifehacker Japan",
+          "title": "手のひらサイズで直感的にビートメイクが楽しめる小型楽器「KANTAN Sampler」発売",
+          "summary": "携帯ゲーム機のようなコンパクトなデザインが特徴の小型楽器「KANTAN Sampler」が販売開始されます。スピーカーとバッテリーを内蔵し、初心者でも直感的な操作で本格的なビートメイクを手軽に楽しめます。",
+          "takeaway": "ゲーム機のような携帯性で直感的に遊べる小型サンプラーが登場。",
+          "keyPoints": [
+            "携帯ゲーム機を思わせるユニークでコンパクトな筐体デザイン",
+            "スピーカーとバッテリーを内蔵し、いつでもどこでも演奏可能",
+            "初心者でも迷わず直感的にビートメイクが楽しめる仕様"
           ],
-          "url": "https://car.watch.impress.co.jp/docs/news/2166728.html",
-          "image": "https://car.watch.impress.co.jp/img/car/list/2166/728/001.jpg"
+          "tags": [
+            "ライフハック",
+            "音楽機材",
+            "ガジェット"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-kantan-sampler-hxi/",
+          "image": "https://media.loom-app.com/loom/2026/12/17/0efbfeea-3eb9-4f78-a735-b898c7942ed5/original.png?w=1200&h=630&f=jpg"
         },
         {
-          "id": "2026-12-22-cars-02",
-          "category": "cars",
-          "featured": false,
-          "lang": "ja",
-          "source": "Response",
-          "title": "1/27申込締切【CES2027最速分析】世界主要プレイヤーの電動化・技術トレンド～日本企業が勝ち抜くための競争力強化戦略～",
-          "summary": "Response からの最新記事です。詳細は元記事リンクから確認できます。",
-          "takeaway": "Response 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Response"
-          ],
-          "url": "https://response.jp/article/2026/12/22/420527.html",
-          "image": "https://response.jp/imgs/ogp_f/2272168.jpg"
-        },
-        {
-          "id": "2026-12-22-cars-03",
-          "category": "cars",
-          "featured": false,
-          "lang": "ja",
-          "source": "Car Watch",
-          "title": "小糸製作所、次世代コンセプト「光のキャッチボール」を「CES 2027」で初公開",
-          "summary": "小糸製作所は12月21日、米国子会社のノース・アメリカン・ライティング・インクと共同で、2027年1月6日より米国ネバダ州ラスベガスで開催される「CES 2027」に出展すると発表した。CESへの出展は、2018年の初出展から今回で9回目となる。",
-          "takeaway": "Car Watch 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Car Watch"
-          ],
-          "url": "https://car.watch.impress.co.jp/docs/news/2166679.html",
-          "image": "https://car.watch.impress.co.jp/img/car/list/2166/679/001.jpg"
-        },
-        {
-          "id": "2026-12-22-tech-01",
-          "category": "tech",
-          "featured": false,
-          "lang": "en",
-          "source": "New Atlas Robotics",
-          "title": "Robot moth grows new sensor using its own blood",
-          "summary": "Robots usually leave the factory with every sensor they'll ever have bolted on. But what if they could grow new ones when needed? Scientists have now built a moth-shaped robot that uses chemicals in its artificial blood to do just that. Continue Reading Catego",
-          "takeaway": "New Atlas Robotics 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "New Atlas Robotics"
-          ],
-          "url": "https://newatlas.com/robotics/tartu-iit-robot-moth-artificial-blood-uv-sensor/",
-          "image": "https://assets.newatlas.com/dims4/default/3c4528b/2147483647/strip/true/crop/2417x1269+231+0/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F4a%2F4acd235442af8a74baa0b5d94f47%2Frobot-moth-gained-an-e-2.jpg&na.image_optimisation=0"
-        },
-        {
-          "id": "2026-12-22-tech-02",
-          "category": "tech",
-          "featured": false,
-          "lang": "en",
-          "source": "Hackaday",
-          "title": "Sony Camera’s Security Features Lacking",
-          "summary": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify &#8230;read more",
-          "takeaway": "Hackaday 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Hackaday"
-          ],
-          "url": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/sony-camera-main.jpg"
-        },
-        {
-          "id": "2026-12-22-tech-03",
-          "category": "tech",
-          "featured": false,
-          "lang": "en",
-          "source": "IEEE Spectrum",
-          "title": "Video Friday: All Terrain Quadruped Rocks Arms",
-          "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–",
-          "takeaway": "IEEE Spectrum 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "IEEE Spectrum"
-          ],
-          "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-          "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68955293&width=1200&height=600&coordinates=0%2C416%2C0%2C417"
-        },
-        {
-          "id": "2026-12-22-tech-04",
-          "category": "tech",
-          "featured": false,
-          "lang": "en",
-          "source": "New Atlas Robotics",
-          "title": "Hopping, flying robot gets an all-terrain upgrade",
-          "summary": "When it comes to designing modern robots, various researchers are all trying to solve pretty much the same problem: how to make robots that can reach places difficult for humans to access. They’ve come up with robots that can swim underwater, crawl through rub",
-          "takeaway": "New Atlas Robotics 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "New Atlas Robotics"
-          ],
-          "url": "https://newatlas.com/robotics/hopcopter-hopping-robot-flexible-foot-pad/",
-          "image": "https://assets.newatlas.com/dims4/default/465906c/2147483647/strip/true/crop/1310x688+0+93/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2Fb2%2F83fdf180445aa8c1210047983576%2Fhopcopter-6-1500x1000.jpeg&na.image_optimisation=0"
-        },
-        {
-          "id": "2026-12-22-tech-05",
-          "category": "tech",
-          "featured": false,
-          "lang": "en",
-          "source": "Hackaday",
-          "title": "3D Printing the FDM Version of Wax Audio Cylinders",
-          "summary": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th &#8230;read more",
-          "takeaway": "Hackaday 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Hackaday"
-          ],
-          "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
-          "image": "https://hackaday.com/wp-content/uploads/2026/12/fdm_printed_phonograph_cylinder_unnecessary_automation_youtube.jpg"
-        },
-        {
-          "id": "2026-12-22-travel-01",
-          "category": "travel",
-          "featured": false,
-          "lang": "ja",
-          "source": "TRAICY",
-          "title": "成田空港の「ANA DUTY FREE SHOP」旗艦店がリニューアル バーチャルメイクや酒の試飲を導入",
-          "summary": "全日空商事デューティーフリーは、成田空港第1ターミナル南ウイングの「ANA DUTY FREE SHOP」の旗艦店を改装し、リニューアルオープンした。 「五感がワクワクで満たされる免税店」をコンセプトに、空港免税店では珍 […] 投稿 成田空港の「ANA DUTY FREE SHOP」旗艦店がリニューアル バーチャルメイクや酒の試飲を導入 は TRAICY（トライシー） に最初に表示されました。",
-          "takeaway": "TRAICY 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "TRAICY"
-          ],
-          "url": "https://www.traicy.com/posts/20261221398776/",
-          "image": "https://www.traicy.com/wp-content/uploads/2026/12/narita.jpg"
-        },
-        {
-          "id": "2026-12-22-travel-02",
-          "category": "travel",
-          "featured": false,
-          "lang": "ja",
-          "source": "トラベル Watch",
-          "title": "ピングー＆ピンガのポーチ入り文房具セット付録、リンネル2月号増刊発売。愛らしい2匹のシール/マステ/メモ帳ほか",
-          "summary": "宝島社は、「リンネル」2027年2月号増刊を12月18日に発売した。価格は1720円。書店やECサイトで取り扱う。",
-          "takeaway": "トラベル Watch 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "トラベル Watch"
-          ],
-          "url": "https://travel.watch.impress.co.jp/docs/news/2166680.html",
-          "image": "https://travel.watch.impress.co.jp/img/trw/list/2166/680/01.jpg"
-        },
-        {
-          "id": "2026-12-22-travel-03",
-          "category": "travel",
-          "featured": false,
-          "lang": "ja",
-          "source": "TRAICY",
-          "title": "JR西日本、「Wesmo！」の送金機能を刷新 金額を指定しないQRコードで集金可能に",
-          "summary": "JR西日本は、スマホ決済サービス「Wesmo！（ウェスモ！）」のアプリで送金機能などのアップデートを実施した。 送金を依頼する際に発行するQRコード・リンクについて、送金金額を指定せずに発行できるようになった。金額を指定 […] 投稿 JR西日本、「Wesmo！」の送金機能を刷新 金額を指定しないQRコードで集金可能に は TRAICY（トライシー） に最初に表示されました。",
-          "takeaway": "TRAICY 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "TRAICY"
-          ],
-          "url": "https://www.traicy.com/posts/20261221398785/",
-          "image": "https://www.traicy.com/wp-content/uploads/2026/12/wesmo.jpg"
-        },
-        {
-          "id": "2026-12-22-lifehack-01",
+          "id": "2026-12-22-lifehack-18",
           "category": "lifehack",
           "featured": false,
           "lang": "ja",
           "source": "Lifehacker Japan",
-          "title": "Windows 11がかなり快適になった！ 2026年のうれしい6つの進化",
-          "summary": "2026年のWindows 11アップデートで追加された、サイズ変更可能なタスクバーやポイントインタイム復元など6つの新機能について、実際の使用感をレビューします。",
-          "takeaway": "Lifehacker Japan 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Lifehacker Japan"
+          "title": "ペットボトル給水でコードレス！約800gの軽量でパワフルなミニ高圧洗浄機「ECX」",
+          "summary": "電源や水道のない場所でも活躍する、コードレスミニ高圧洗浄機「ECX」が便利です。ペットボトル1本やバケツの水を使って、愛車の汚れやベランダの掃除を約800gの軽量ボディでパワフルに洗い流せます。",
+          "takeaway": "ペットボトル給水対応でどこでも使える軽量コードレス高圧洗浄機。",
+          "keyPoints": [
+            "水道もコンセントも不要のコードレス仕様で持ち運びが簡単",
+            "ペットボトルやバケツからの給水に対応した手軽な設計",
+            "約800gの軽量ボディながら日常の掃除に十分なパワーを発揮"
           ],
-          "url": "https://www.lifehacker.jp/article/2612-windows-11-2026-new-features/",
-          "image": "https://media.loom-app.com/loom/2026/12/21/33995db1-0952-4a68-adab-80610e6bd13f/original.jpg?w=1200&h=630&f=jpg"
-        },
-        {
-          "id": "2026-12-22-lifehack-02",
-          "category": "lifehack",
-          "featured": false,
-          "lang": "ja",
-          "source": "Lifehacker Japan",
-          "title": "「消すとPCが速くなる」と言われるWindowsのフォルダ、消すと逆に遅くなる",
-          "summary": "WindowsのPrefetchフォルダを削除してもPCは速くならず、むしろデータの再構築により一時的に動作が遅くなる原因となります。",
-          "takeaway": "Lifehacker Japan 掲載の注目トピック。",
-          "keyPoints": [],
           "tags": [
-            "Lifehacker Japan"
+            "ライフハック",
+            "掃除",
+            "便利家電"
           ],
-          "url": "https://www.lifehacker.jp/article/2612-stop-clearing-this-windows-folder-to-speed-up-your-pc/",
-          "image": "https://media.loom-app.com/loom/2026/12/21/600d6a2c-ac83-4b9c-bf92-ffbac86895e4/original.png?w=1200&h=630&f=jpg"
-        },
-        {
-          "id": "2026-12-22-lifehack-03",
-          "category": "lifehack",
-          "featured": false,
-          "lang": "ja",
-          "source": "Lifehacker Japan",
-          "title": "朝から炊きたてごはんに蒸し料理まで。これ、レンチン1回でできました",
-          "summary": "朝から火を使わず、ほったらかしで炊き立て土鍋ごはんと蒸しおかずが同時に完成したら最高じゃないですか？ズボラ自炊の常識が変わった電子レンジ対応の1合土鍋、気になるお味はいかに。",
-          "takeaway": "Lifehacker Japan 掲載の注目トピック。",
-          "keyPoints": [],
-          "tags": [
-            "Lifehacker Japan"
-          ],
-          "url": "https://www.lifehacker.jp/article/machi-ya-katohan-review2-996804/",
-          "image": "https://media.loom-app.com/loom/2026/12/19/c205ae1d-3118-4c20-95ac-0629e0ad151a/original.jpg?w=1200&h=630&f=jpg"
+          "url": "https://www.lifehacker.jp/article/2612-costorypo-ecx-start-1231238920/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/e05498bf-2f9f-4a39-97aa-2cfb6aa258a5/original.png?w=1200&h=630&f=jpg"
         }
       ]
     },
