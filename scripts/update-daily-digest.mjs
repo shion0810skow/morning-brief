@@ -378,6 +378,18 @@ async function main() {
     ? JSON.parse(fs.readFileSync(DATA_PATH, "utf8"))
     : { digests: [] };
 
+  // 定期実行（schedule）の予備枠で、今朝6時以降にすでに今日の号が作成済みならスキップ
+  const isScheduled = process.env.GITHUB_EVENT_NAME === "schedule";
+  const todayExisting = (existing.digests || []).find((d) => d.date === date);
+  if (isScheduled && todayExisting?.generatedAt) {
+    const hourMatch = todayExisting.generatedAt.match(/\s(\d{2}):\d{2}\s+JST/);
+    const genHour = hourMatch ? Number(hourMatch[1]) : -1;
+    if (genHour >= 6) {
+      console.log(`Already updated this morning (${todayExisting.generatedAt}); skipping backup run.`);
+      return;
+    }
+  }
+
   const previousUrls = new Set(
     (existing.digests || [])
       .slice(0, 5)
