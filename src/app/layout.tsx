@@ -6,7 +6,7 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 export const metadata: Metadata = {
   title: "MORNING BRIEF — 毎朝の情報ダイジェスト",
   description:
-    "テクノ・音楽、音楽機材、クルマ、最新技術（メカ・AI）、旅行、ライフハックを毎朝8時に国内外から自動収集・日本語要約する自分専用ニュースアプリ",
+    "テクノ・音楽、音楽機材、クルマ、最新技術（メカ・AI）、ガジェット、旅行、ライフハックを毎朝8時に国内外から自動収集・日本語要約する自分専用ニュースアプリ",
   manifest: `${basePath}/manifest.webmanifest`,
   icons: {
     icon: `${basePath}/icon.svg`,

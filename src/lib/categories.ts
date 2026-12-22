@@ -45,6 +45,13 @@ export const CATEGORIES: CategoryMeta[] = [
     bgTint: "rgba(6, 182, 212, 0.14)",
   },
   {
+    id: "gadgets",
+    label: "ガジェット",
+    shortLabel: "ガジェット",
+    color: "#3b82f6",
+    bgTint: "rgba(59, 130, 246, 0.14)",
+  },
+  {
     id: "travel",
     label: "旅行",
     shortLabel: "旅行",

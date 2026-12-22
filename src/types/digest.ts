@@ -5,6 +5,7 @@ export const CATEGORY_IDS = [
   "gear",
   "cars",
   "tech",
+  "gadgets",
   "travel",
   "lifehack",
 ] as const;

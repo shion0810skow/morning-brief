@@ -48,6 +48,12 @@ const FEEDS = [
   { category: "tech", lang: "ja", source: "GIGAZINE", url: "https://gigazine.net/news/rss_2.0/" },
   { category: "tech", lang: "ja", source: "ITmedia AI+", url: "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml" },
 
+  // ガジェット
+  { category: "gadgets", lang: "ja", source: "Gizmodo Japan", url: "https://www.gizmodo.jp/index.xml", priority: true },
+  { category: "gadgets", lang: "ja", source: "PC Watch", url: "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf" },
+  { category: "gadgets", lang: "ja", source: "ケータイ Watch", url: "https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf" },
+  { category: "gadgets", lang: "en", source: "The Verge", url: "https://www.theverge.com/rss/index.xml" },
+
   // 旅行
   { category: "travel", lang: "ja", source: "TRAICY", url: "https://www.traicy.com/feed" },
   { category: "travel", lang: "ja", source: "トラベル Watch", url: "https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf" },
@@ -180,6 +186,10 @@ const SOURCE_TAGS_JA = {
   MONOist: ["精密機械", "モノづくり"],
   GIGAZINE: ["最新技術", "ガジェット"],
   "ITmedia AI+": ["AI", "テクノロジー"],
+  "Gizmodo Japan": ["ガジェット", "最新ギア"],
+  "PC Watch": ["PC周辺機器", "ガジェット"],
+  "ケータイ Watch": ["スマホ", "モバイル"],
+  "The Verge": ["海外ガジェット", "ハードウェア"],
   TRAICY: ["旅行", "航空・ホテル"],
   "トラベル Watch": ["旅行", "観光"],
   "Lifehacker Japan": ["ライフハック", "仕事術"],
@@ -308,12 +318,13 @@ async function curateWithGemini(candidates, date, timestamp) {
     snippet: c.snippet,
   }));
 
-  const prompt = `あなたは個人向け朝刊アプリの編集長です。以下の「実在する最新記事候補リスト」から、合計18〜22件を厳選し、自然な日本語のダイジェストJSONを作成してください。
+  const prompt = `あなたは個人向け朝刊アプリの編集長です。以下の「実在する最新記事候補リスト」から、合計21〜25件を厳選し、自然な日本語のダイジェストJSONを作成してください。
 
 選定ルール:
-- 全6ジャンル（techno, gear, cars, tech, travel, lifehack）からバランスよく各3〜4件選ぶ
+- 全7ジャンル（techno, gear, cars, tech, gadgets, travel, lifehack）からバランスよく各3〜4件選ぶ
 - gear（音楽機材）は電子楽器・シンセ・モジュラー・サンプラー・DJ機材の新製品・アップデート等のニュースがあれば漏らさず最優先で選び、あわせてDTM・ギター/エフェクター・オーディオも幅広く選ぶ
-- tech（最新技術）はロボット・アクチュエータ・機構・精密機械などの「メカ・機構」系を2〜3件必ず含め、AI・ガジェットも1〜2件含める
+- tech（最新技術）はロボット・アクチュエータ・機構・精密機械などの「メカ・機構」系を2〜3件必ず含め、AI・先端研究も1〜2件含める
+- gadgets（ガジェット）はスマホ、PC・キーボード、イヤホン、充電器、ウェアラブル、面白ハードウェアなどの注目新製品を3〜4件選ぶ
 - 英語記事（lang: "en"）の title / summary / takeaway / keyPoints はすべて自然でわかりやすい日本語に翻訳・要約する
 - 異なるジャンルからちょうど3件だけ featured: true にする
 - 出力する記事は必ず候補の idx を指定すること（URLや記事を捏造しない）
@@ -411,7 +422,7 @@ ${JSON.stringify(compact)}`;
 
 async function curateDirectFallback(candidates, date) {
   console.log("Using direct RSS curation + free Japanese auto-translation.");
-  const targets = { techno: 3, gear: 4, cars: 3, tech: 5, travel: 3, lifehack: 3 };
+  const targets = { techno: 3, gear: 4, cars: 3, tech: 4, gadgets: 4, travel: 3, lifehack: 3 };
   const rawPicked = [];
   const featuredCats = new Set();
 
@@ -480,7 +491,7 @@ async function curateDirectFallback(candidates, date) {
   }
 
   return {
-    overview: `${date}の国内外6ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。`,
+    overview: `${date}の国内外7ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、ガジェット、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。`,
     articles: picked,
   };
 }
@@ -525,7 +536,7 @@ async function main() {
   }
 
   // Cap candidates sent to LLM to keep token usage tiny & fast
-  const perCatCap = { techno: 8, gear: 12, cars: 8, tech: 14, travel: 8, lifehack: 8 };
+  const perCatCap = { techno: 8, gear: 12, cars: 8, tech: 12, gadgets: 12, travel: 8, lifehack: 8 };
   const trimmed = [];
   for (const [cat, cap] of Object.entries(perCatCap)) {
     const items = candidates.filter((c) => c.category === cat).slice(0, cap);

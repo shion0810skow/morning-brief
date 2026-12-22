@@ -1,7 +1,7 @@
 {
   "name": "MORNING BRIEF — 毎朝の情報ダイジェスト",
   "short_name": "MORNING BRIEF",
-  "description": "テクノ・音楽、音楽機材、クルマ、最新技術（メカ・AI）、旅行、ライフハックを毎朝8時に自動収集・要約",
+  "description": "テクノ・音楽、音楽機材、クルマ、最新技術（メカ・AI）、ガジェット、旅行、ライフハックを毎朝8時に自動収集・要約",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b0c10",
