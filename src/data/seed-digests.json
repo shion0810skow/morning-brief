@@ -1,6 +1,421 @@
 {
   "digests": [
     {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23 11:16 JST",
+      "overview": "2026-12-23の国内外7ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、ガジェット、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。",
+      "articles": [
+        {
+          "id": "2026-12-23-techno-01",
+          "category": "techno",
+          "featured": true,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "サディク・カーン、ロンドン全域の新しいナイトライフライセンスポリシーを導入",
+          "summary": "すべての市議会は今後、ロンドン市庁舎が定めたナイトライフに関する同じ戦略ガイドラインに従うことになります。",
+          "takeaway": "すべての市議会は今後、ロンドン市庁舎が定めたナイトライフに関する同じ戦略ガイドラインに従うことになります。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/read/sadiq-khan-introduces-new-london-wide-nightlife-licensing-policy-news",
+          "image": null
+        },
+        {
+          "id": "2026-12-23-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "最愛のモントリオールのナイトクラブ Apt. 2026年末までに200社が閉店",
+          "summary": "同会場は運営変更を理由に、12月31日で13年間の営業を終了する",
+          "takeaway": "同会場は運営変更を理由に、12月31日で13年間の営業を終了する。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/read/beloved-montreal-nightclub-apt-200-close-end-2026-news",
+          "image": null
+        },
+        {
+          "id": "2026-12-23-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "ザ・チェインスモーカーズがフェスティバルのセット中にドローンに襲われたことを受けて捜査が開始された",
+          "summary": "インディアンスニーカーフェスティバルは、ドローンは「無許可」であったと述べ、異例の事件について謝罪した。",
+          "takeaway": "インディアンスニーカーフェスティバルは、ドローンは「無許可」であったと述べ、異例の事件について謝罪した。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
+          "image": null
+        },
+        {
+          "id": "2026-12-23-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Behringer Mutator: Mutronics ステレオ アナログ フィルター クローンが完成しました",
+          "summary": "ユーロラック用 Mutronics Mutator ステレオ アナログ フィルターのクローンである Behringer Mutator が完成しました: 最初のデモ。 2 年以上前、Behringer は Mutronics Mutator ステレオ アナログ フィルターのクローン/レプリカを発表しました。完成したもの",
+          "takeaway": "ユーロラック用 Mutronics Mutator ステレオ アナログ フィルターのクローンである Behringer Mutator が完成しました: 最初のデモ。",
+          "keyPoints": [],
+          "tags": [
+            "シンセ",
+            "電子楽器"
+          ],
+          "url": "https://synthanatomy.com/2026/12/behringer-mutator.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Behringer-Mutator.jpg"
+        },
+        {
+          "id": "2026-12-23-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "低ヒス音システム eSPI Mini: ポータブル SP-1200 が 1000 ドル未満?!",
+          "summary": "Low Hiss Systems の eSPI Mini は、バッテリー、アナログ フィルター、12 ビット DAC などを備え、SP-1200 のワークフローを外出先でも利用できることを約束します。",
+          "takeaway": "Gearnews 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "音楽機材",
+            "シンセ"
+          ],
+          "url": "https://www.gearnews.com/low-hiss-systems-espi-mini-synth/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/low-hiss-systems-espi-mini-T.jpg"
+        },
+        {
+          "id": "2026-12-23-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "歌いながら鍵盤を弾けば、自分の声で6声コーラスに！bs-16iの開発者が20年以上の構想を形にした「bs-v」",
+          "summary": "iOSのスタンダード音源ともいえるGM/GS互換のソフトシンセ「bs-16i」の開発者として知られるbismark(@_bismark)さんが、新たなAudio Units（AUv3）プラグイン「bs-v」をリリースしま [&#8230;]",
+          "takeaway": "DTMステーション 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "DTM",
+            "制作機材"
+          ],
+          "url": "https://www.dtmstation.com/archives/82785.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/e035defa8c68f2e3c86ae7ee9db6af21.png"
+        },
+        {
+          "id": "2026-12-23-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Acustica Audio BOY-8: Oberheim の象徴的な 8 ボイス OB シンセのエミュレーション",
+          "summary": "Acustica Audio BOY-8 は、1979 年以降の大きな Oberheim ポリシンセをエミュレートする、macOS および Windows 用の新しいシンセサイザー プラグインです。 2 年前、イタリアの会社 Acustica Audio がシンセサイザー プラグイン ビジネスに参入しました。",
+          "takeaway": "Synth Anatomy 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "シンセ",
+            "電子楽器"
+          ],
+          "url": "https://synthanatomy.com/2026/12/acustica-audio-boy-8-an-emulation-of-oberheim-s-iconic-8-voice-ob-synths.html",
+          "image": null
+        },
+        {
+          "id": "2026-12-23-cars-01",
+          "category": "cars",
+          "featured": true,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ランドローバー、「ディフェンダー」2027年モデルに新たな「アトラスカラー」全6色導入",
+          "summary": "ジャガー・ランドローバー・ジャパンは12月22日、「DEFENDER（ディフェンダー）」2027年モデルに新たなカラーラインアップ「ATLAS COLOURS（アトラスカラー）」を導入すると発表した。",
+          "takeaway": "Car Watch 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167146.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/146/002.jpg"
+        },
+        {
+          "id": "2026-12-23-cars-02",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ナビタイムジャパン、年末年始の高速道路渋滞予測を発表 最長は1月2日18時ごろの東北道上り岩舟JCT→浦和IC間約55km、下りピークは12月30日",
+          "summary": "ナビタイムジャパンは12月22日、2026年12月25日～2027年1月4日の11日間における全国の主な高速道路（都市高速を含む）の渋滞予測を発表した。あわせて、詳細な予測を無料で確認できる渋滞情報マップ by NAVITIMEの特集ページ「渋滞予測カレンダー 年末年始版」を公開している。",
+          "takeaway": "ナビタイムジャパンは12月22日、2026年12月25日～2027年1月4日の11日間における全国の主な高速道路（都市高速を含む）の渋滞予測を発表した。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167133.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/133/004.jpg"
+        },
+        {
+          "id": "2026-12-23-cars-03",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "トヨタGR、初心者向けの「GAZOO Racing Rally Challenge Entry」を2027年から開始",
+          "summary": "トヨタ自動車は12月18日、GAZOO Racingの2027年活動計画を発表。その中で、新たなラリーイベント「GAZOO Racing Rally Challenge Entry（以下、ラリチャレエントリー）」を立ち上げることを明らかにした。",
+          "takeaway": "トヨタ自動車は12月18日、GAZOO Racingの2027年活動計画を発表。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167126.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/126/001.jpg"
+        },
+        {
+          "id": "2026-12-23-tech-01",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "ロボット宅配業者が街頭に登場し、手数料無料で配達可能に",
+          "summary": "モビリティ関連のスタートアップ企業が、これまで街路を転がっていたどのフォームファクターとも異なるロボットを使って、ラストワンマイルの配送に取り組もうとしている。また、テイクアウトの注文を安くすることも約束されています。",
+          "takeaway": "モビリティ関連のスタートアップ企業が、これまで街路を転がっていたどのフォームファクターとも異なるロボットを使って、ラストワンマイルの配送に取り組もうとしている。",
+          "keyPoints": [],
+          "tags": [
+            "ロボティクス",
+            "メカ・機構"
+          ],
+          "url": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
+          "image": "https://assets.newatlas.com/dims4/default/7112631/2147483647/strip/true/crop/1200x630+0+85/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2F21%2Fdafc7b4f4fc2941a2e95b2e2c9e5%2Fthese-shrunken-segways-are-actually-delivery-robots-from-sf-based-hyprlabs.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-23-tech-02",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "歌うショウジョウバエ",
+          "summary": "もし豚が実際に空を飛べたり、ショウジョウバエが本当に歌えたら、世界はどうなるだろうかと考えたことはありませんか? …のおかげで、後者を垣間見ることができます。",
+          "takeaway": "もし豚が実際に空を飛べたり、ショウジョウバエが本当に歌えたら、世界はどうなるだろうかと考えたことはありませんか? …のおかげで、後者を垣間見ることができます。",
+          "keyPoints": [],
+          "tags": [
+            "DIYメカ",
+            "機構設計"
+          ],
+          "url": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg"
+        },
+        {
+          "id": "2026-12-23-tech-03",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "ビデオフライデー: 全地形対応四足歩行ロックアームズ",
+          "summary": "Video Friday は、IEEE Spectrum ロボット工学の友人によって収集された素晴らしいロボット工学ビデオを毎週選択したものです。また、今後数か月間行われるロボット イベントの週次カレンダーも掲載します。あなたのイベントを含めてお送りください。 ICRA 2027 : 2027 年 5 月 24 ～ 28 日、ソウル R",
+          "takeaway": "Video Friday は、IEEE Spectrum ロボット工学の友人によって収集された素晴らしいロボット工学ビデオを毎週選択したものです。",
+          "keyPoints": [],
+          "tags": [
+            "ロボット工学",
+            "最新機構"
+          ],
+          "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+          "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68955293&width=1200&height=600&coordinates=0%2C416%2C0%2C417"
+        },
+        {
+          "id": "2026-12-23-tech-04",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "2万ドルのロボット執事が家事を手伝ってくれる",
+          "summary": "将来的には、好むと好まざるにかかわらず、ロボットが私たちの周りに存在するようになるでしょう。今日の商業ロボット産業は主に産業用ロボットの構築に焦点を当てていますが、それらはゆっくりと、しかし確実に私たちの家庭にも浸透しつつあります。",
+          "takeaway": "将来的には、好むと好まざるにかかわらず、ロボットが私たちの周りに存在するようになるでしょう。",
+          "keyPoints": [],
+          "tags": [
+            "ロボティクス",
+            "メカ・機構"
+          ],
+          "url": "https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/",
+          "image": "https://assets.newatlas.com/dims4/default/cfbd328/2147483647/strip/true/crop/2160x1134+0+153/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F22%2Ff3%2F993d00754338970baedd7f559378%2Fhero-kitchen.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-23-gadgets-01",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "Xmasプレゼントに。初めての楽器にふさわしいFender × Loogのコラボモデル",
+          "summary": "FenderとLoogが共同開発した子ども向け3弦ベースは対象年齢6歳以上、価格3万9600円。専用アプリでゲーム感覚の練習も可能で、クリスマスプレゼントの選択肢になる。",
+          "takeaway": "FenderとLoogが共同開発した子ども向け3弦ベースは対象年齢6歳以上、価格3万9600円。",
+          "keyPoints": [],
+          "tags": [
+            "ガジェット",
+            "最新ギア"
+          ],
+          "url": "https://www.gizmodo.jp/article/fender_loog_childrens_guitar/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/8d607440-2ba0-40c0-b568-6d9de7e26611/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-23-gadgets-02",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」",
+          "summary": "約1.38kgの軽さで、単体GPUのGeForce RTX 5060 Laptop GPUを搭載した14型ノートPCが登場した。マウスコンピューターは12月23日、クリエイター向けブランド「DAIV」の新モデル「DAIV Z4-I7G60SR-C」を発売した。価格は42万4,800円から。",
+          "takeaway": "約1.38kgの軽さで、単体GPUのGeForce RTX 5060 Laptop GPUを搭載した14型ノートPCが登場した。",
+          "keyPoints": [],
+          "tags": [
+            "PC周辺機器",
+            "ガジェット"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/138/1.jpg"
+        },
+        {
+          "id": "2026-12-23-gadgets-03",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "あの正方形スマホの後継機が発表。手のひらサイズの可能性は終わらないッ",
+          "summary": "正方形Androidスマホの後継機「iKKO MindOne II」がアナウンスされ、5G通信対応や最新チップセットへのアップデートなどハードウェアの進化が明かされている。",
+          "takeaway": "正方形Androidスマホの後継機「iKKO MindOne II」がアナウンスされ、5G通信対応や最新チップセットへのアップデートなどハードウェアの進化が明かされている。",
+          "keyPoints": [],
+          "tags": [
+            "ガジェット",
+            "最新ギア"
+          ],
+          "url": "https://www.gizmodo.jp/article/ikko_mindone-2/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/7c921562-cdeb-41eb-a97b-21948d45a62f/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-23-gadgets-04",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "【本日みつけたお買い得品】PHILIPSの11型タブレットが3千円引き！AmazonクリスマスSale",
+          "summary": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、PHILIPSの11型Androidタブレット「T8015」が、 直近価格から3,001円引きの3万1,979円 で販売中だ。",
+          "takeaway": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。",
+          "keyPoints": [],
+          "tags": [
+            "PC周辺機器",
+            "ガジェット"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167168.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/168/02.jpg"
+        },
+        {
+          "id": "2026-12-23-travel-01",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "JR東海、1月3日の東海道新幹線上りが大混雑予想 臨時「のぞみ」を追加運転",
+          "summary": "JR東海は、2027年1月3日の東海道新幹線上り列車が、大変な混雑が見込まれると発表した。臨時「のぞみ」を全席指定席で追加運転する。 1月3日の上り「のぞみ」「ひかり」「こだま」は終日にわたり多くの予約を受けており、特に 投稿 JR東海、1月3日の東海道新幹線上りが大混雑予想 臨時「のぞみ」を追加運転 は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "JR東海は、2027年1月3日の東海道新幹線上り列車が、大変な混雑が見込まれると発表した。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400063/",
+          "image": "https://www.traicy.com/wp-content/uploads/2023/08/DSC_2470.jpeg"
+        },
+        {
+          "id": "2026-12-23-travel-02",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "トラベル Watch",
+          "title": "Airbnbホストが語る民泊事業の可能性と地域共生の課題。中川社長「週末エアビる？くらいの身近な存在」目指す",
+          "summary": "Airbnb Japanは12月21日、ホームシェアリングの普及とホストコミュニティの発展を目的としたイベント「Airbnb Partners ホストEXPO」を開催した。会場には全国から1000人を超えるホスト希望者や運営事業者が集結。日本市場におけるホームシェアリングの現状やAirbnbの最新動向、現ホストによるトークセッション、分科会や税理士への相談会、32の出展ブースなど盛りだくさんのイベントとなった。",
+          "takeaway": "Airbnb Japanは12月21日、ホームシェアリングの普及とホストコミュニティの発展を目的としたイベント「Airbnb Partners ホストEXPO」を開催した。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "観光"
+          ],
+          "url": "https://travel.watch.impress.co.jp/docs/news/2167107.html",
+          "image": "https://travel.watch.impress.co.jp/img/trw/list/2167/107/01.jpg"
+        },
+        {
+          "id": "2026-12-23-travel-03",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "太平洋フェリー、仙台港での一時上陸を休止 後発地震注意情報受け",
+          "summary": "太平洋フェリーは、仙台港での一時上陸を休止している。 気象庁からの北海道・三陸沖後発地震注意情報の発表を受けた措置。期間は当面の間としている。仙台港での一時上陸は、名古屋～苫小牧港間を利用する場合に、途中の仙台港で一時的 投稿 太平洋フェリー、仙台港での一時上陸を休止 後発地震注意情報受け は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "太平洋フェリーは、仙台港での一時上陸を休止している。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20261222400027/",
+          "image": "https://www.traicy.com/wp-content/uploads/2018/04/taiheiyouferry.jpg"
+        },
+        {
+          "id": "2026-12-23-lifehack-01",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "不要なUSBメモリを再利用。ブラウザごと「いつもの作業環境」を持ち歩く",
+          "summary": "書き込み速度4MB/sの古いUSBメモリにFirefoxを入れ、拡張機能やCookieごと持ち運ぶ。初回起動は10秒近くかかるが、2回目以降は1秒台まで短縮され、どのPCでもいつもの環境が再現できる。",
+          "takeaway": "書き込み速度4MB/sの古いUSBメモリにFirefoxを入れ、拡張機能やCookieごと持ち運ぶ。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-old-portable-hard-disk-one-job-much-more-useful/",
+          "image": "https://media.loom-app.com/loom/2026/12/22/2346f4c3-c04d-4762-a695-36675b8ae76f/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-23-lifehack-02",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "Macも年末の大掃除を。大切なデータを守る10のバックアップ＆整理術",
+          "summary": "Macユーザー向けにストレージ容量を節約しながら安全性を高める10のバックアップ術を解説。写真の重複項目削除やTime Machineの複数ディスク活用など、今日から試せる具体的な設定方法をご紹介します。",
+          "takeaway": "Macユーザー向けにストレージ容量を節約しながら安全性を高める10のバックアップ術を解説。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-mac-backup-tips/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/eaf632ee-7385-485f-8893-d38167798e09/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-23-lifehack-03",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "武豊「勝つことの次にいいのは、負けること」。5000勝を重ねた名騎手の挑戦哲学",
+          "summary": "『逆境を乗り越え力に変える 武豊の名言』（桑原晃弥 著、ぱる出版）より、武豊の失敗や敗北を成長の糧に変える挑戦哲学を読み解く。",
+          "takeaway": "『逆境を乗り越え力に変える 武豊の名言』（桑原晃弥 著、ぱる出版）より、武豊の失敗や敗北を成長の糧に変える挑戦哲学を読み解く。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-book_to_read-2099/",
+          "image": "https://media.loom-app.com/loom/2026/12/22/296cf451-ac8e-4225-bc4e-dc852652c40d/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "generatedAt": "2026-12-22 22:20 JST",
       "overview": "本日の朝刊では、最新の音楽機材からロボット機構技術、注目ガジェット、そして日々の効率を高めるライフハックまで、バラエティに富んだ22件の厳選ニュースをお届けします。",
