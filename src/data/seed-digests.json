@@ -1,6 +1,475 @@
 {
   "digests": [
     {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24 11:34 JST",
+      "overview": "全7ジャンルから厳選した最新のテクノロジー、音楽機材、モビリティ、ガジェット、ライフハックのニュースをお届けします。",
+      "articles": [
+        {
+          "id": "2026-12-24-techno-01",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "DJ Mag",
+          "title": "ポーリーポケットに着想を得た小型ポリフォニックシンセが登場",
+          "summary": "デザイナーのLove Hultén氏が、人気玩具ポーリーポケットからインスピレーションを得た折りたたみ式の小型ポリフォニックシンセサイザーを制作しました。2つのESP32-S3ボードとミニチュアフィギュアを内蔵したユニークな仕様が話題を集めています。",
+          "takeaway": "玩具のケースに組み込まれた遊び心あふれるポータブルシンセです。",
+          "keyPoints": [
+            "Love Hultén氏によるデザイン",
+            "ESP32-S3ボードを2基搭載",
+            "折りたたみ式のユニークな筐体"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "ガジェット",
+            "音楽機材"
+          ],
+          "url": "https://djmag.com/news/tiny-portable-polyphonic-synth-inspired-polly-pocket-built-designer-love-hulten",
+          "image": null
+        },
+        {
+          "id": "2026-12-24-gear-02",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Reveal Soundのプラグインシンセ「Spire 1.5.5」が無償アップデートでウェーブテーブルに対応",
+          "summary": "人気のソフトウェアシンセサイザー「Spire」がバージョン1.5.5へとメジャーアップデートを果たしました。今回の更新では、待望のウェーブテーブル機能やLFO向けMSEGモードなどが無償で追加され、より幅広いサウンドメイクが可能になっています。",
+          "takeaway": "人気シンセのSpireが大幅に進化し、さらなる表現力を獲得しました。",
+          "keyPoints": [
+            "無償のメジャーアップデート",
+            "新しくウェーブテーブル機能を追加",
+            "LFOのMSEGモードに対応"
+          ],
+          "tags": [
+            "DTM",
+            "シンセサイザー",
+            "プラグイン"
+          ],
+          "url": "https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/11/Reveal-Sound-Spire-1.5.5.jpg"
+        },
+        {
+          "id": "2026-12-24-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "オープンソースFMシンセ「preenFM3」がファームウェア2.0でマルチエンジン化",
+          "summary": "フランスの開発者によるポータブルFMシンセサイザー「preenFM3」向けに、ファームウェア2.0がリリースされました。今回のアップデートにより、単なるFMシンセの枠を超えたマルチレイヤー・マルチエンジンの強力な音源へと生まれ変わります。",
+          "takeaway": "ファームウェアの刷新でポータブルFMシンセがモンスターマシンに進化しました。",
+          "keyPoints": [
+            "マルチレイヤー・マルチエンジンに対応",
+            "オープンソースのハードウェアシンセ",
+            "音作りの可能性が大幅に拡大"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "FM音源",
+            "音楽機材"
+          ],
+          "url": "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/ixox-PreenFM3-firmware-2.0.jpg"
+        },
+        {
+          "id": "2026-12-24-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "ベリンガーが90年代の伝説的ステレオフィルター「Mutator」を復刻",
+          "summary": "ベリンガーが1990年代に一世を風靡した名機ハードウェアフィルター「Mutator」の復刻モデルを発表しました。レイヴカルチャーを彩った温かみのあるアナログフィルターサウンドを手軽に現代の制作環境へ導入できます。",
+          "takeaway": "90年代レイヴの象徴的名機フィルターがハードウェアとして復活します。",
+          "keyPoints": [
+            "1990年代の伝説的フィルターを再現",
+            "ステレオ仕様のアナログユニット",
+            "現代の音楽制作に向けた復刻モデル"
+          ],
+          "tags": [
+            "機材",
+            "エフェクター",
+            "アナログシンセ"
+          ],
+          "url": "https://www.gearnews.com/behringer-mutator-studio/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/behringer-mutator-ft.jpg"
+        },
+        {
+          "id": "2026-12-24-tech-05",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "人工の血液で新しいセンサーを「成長させる」蛾型ロボットが開発される",
+          "summary": "通常ロボットは工場出荷時のセンサーのまま運用されますが、科学者たちが自らの人工血液中の化学物質を利用して新しいセンサーを「成長」させる蛾型のロボットを開発しました。環境に応じて自律的に機能を追加できる画期的な技術です。",
+          "takeaway": "人工血液の化学反応で自らセンサーを生み出す画期的なロボットです。",
+          "keyPoints": [
+            "自己修復ならぬ自己成長メカニズム",
+            "蛾の構造を模したロボット",
+            "人工血液を活用したセンサー生成"
+          ],
+          "tags": [
+            "ロボット",
+            "メカニズム",
+            "先端技術"
+          ],
+          "url": "https://newatlas.com/robotics/tartu-iit-robot-moth-artificial-blood-uv-sensor/",
+          "image": "https://assets.newatlas.com/dims4/default/3c4528b/2147483647/strip/true/crop/2417x1269+231+0/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F4a%2F4acd235442af8a74baa0b5d94f47%2Frobot-moth-gained-an-e-2.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-24-tech-06",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "あらゆる地形を走破、ホッピングと飛行をこなす新型ロボット",
+          "summary": "人間がアクセス困難な場所への到達を目指し、研究者たちが新たな全地形対応型ロボットを開発しました。水泳や瓦礫のクロールに続き、ホッピング（跳躍）と飛行を組み合わせることで移動の限界を大きく押し広げています。",
+          "takeaway": "跳躍と飛行を融合し、過酷な地形の踏破性能を高めた最新ロボットです。",
+          "keyPoints": [
+            "全地形対応の優れた走破性",
+            "ホッピングと飛行のハイブリッド移動",
+            "アクセス困難な場所へのアプローチ"
+          ],
+          "tags": [
+            "ロボット",
+            "機構",
+            "ハードウェア"
+          ],
+          "url": "https://newatlas.com/robotics/hopcopter-hopping-robot-flexible-foot-pad/",
+          "image": "https://assets.newatlas.com/dims4/default/465906c/2147483647/strip/true/crop/1310x688+0+93/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2Fb2%2F83fdf180445aa8c1210047983576%2Fhopcopter-6-1500x1000.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-24-tech-07",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "オンボードカメラのみで卓球をプレイするヒューマノイドロボットが登場",
+          "summary": "内蔵されたカメラの映像データのみを頼りに卓球をプレイする、初のヒューマノイドロボットの実証実験が成功しました。高価な外部センサーを不要にすることで、ロボット導入の大幅なコスト削減と活動環境の拡大が期待されます。",
+          "takeaway": "内蔵カメラだけで卓球をこなす、ヒューマノイドロボットの大きなブレイクスルーです。",
+          "keyPoints": [
+            "外部センサーに頼らない視覚制御",
+            "ヒューマノイドロボットによる高度な動体追従",
+            "導入コストの大幅な削減への寄与"
+          ],
+          "tags": [
+            "ロボット",
+            "AI",
+            "先端技術"
+          ],
+          "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+          "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218"
+        },
+        {
+          "id": "2026-12-24-cars-08",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ブリヂストン、東京オートサロン2027でランボルギーニ「レヴエルト SV」を国内初公開へ",
+          "summary": "ブリヂストンは「東京オートサロン2027」の出展概要を発表し、ランボルギーニの限定生産モデル「レヴエルト SV」を国内で初めて一般公開すると明らかにしました。あわせて新世代のフォーミュラEマシンやSUPER GT向け新開発タイヤも展示されます。",
+          "takeaway": "ランボルギーニの限定車が国内初お披露目されるほか、最新モータースポーツ用タイヤも多数展示されます。",
+          "keyPoints": [
+            "「レヴエルト SV」を国内一般初公開",
+            "フォーミュラEの新世代マシン「GEN4」を出展",
+            "2027年SUPER GT用新開発タイヤを披露"
+          ],
+          "tags": [
+            "クルマ",
+            "イベント",
+            "タイヤ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167394.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/394/002.jpg"
+        },
+        {
+          "id": "2026-12-24-cars-09",
+          "category": "cars",
+          "featured": true,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "トヨタ、元町工場の量産ラインを全面改修へ 2029年に停止し2033年再開予定",
+          "summary": "トヨタ自動車は、愛知県の元町工場にある量産ラインの全面改修を正式に決定しました。2029年に生産を一旦停止し、大規模な改修を経て2033年に再開する予定です。停止期間中も国内他工場を活用して安定した供給体制を維持する方針です。",
+          "takeaway": "未来の生産体制構築に向け、元町工場が大規模な長期改修に入ります。",
+          "keyPoints": [
+            "元町工場量産ラインの全面改修を決定",
+            "2029年に生産停止、2033年に再開予定",
+            "国内他工場で供給体制をしっかりと維持"
+          ],
+          "tags": [
+            "トヨタ",
+            "工場",
+            "自動車産業"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167257.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/257/01.jpg"
+        },
+        {
+          "id": "2026-12-24-cars-10",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "トヨタ、次世代THSを搭載した新型直列4気筒1.5Lエンジンを技術IRで公開",
+          "summary": "トヨタ自動車は技術に関するInvestor Relations（投資家広報）の中で、次世代ハイブリッドシステム（THS）を組み込んだ新型の直列4気筒1.5リッターエンジンを公開しました。次期型カローラなど幅広いモデルへの搭載が期待されています。",
+          "takeaway": "次世代THSと組み合わされる新開発1.5Lエンジンが公開され、今後の展開に注目が集まっています。",
+          "keyPoints": [
+            "次世代THS向けの新エンジンを公開",
+            "効率的な直列4気筒1.5リッター仕様",
+            "次期型カローラなどへの採用に期待"
+          ],
+          "tags": [
+            "トヨタ",
+            "エンジン",
+            "環境技術"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167250.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/250/001.jpg"
+        },
+        {
+          "id": "2026-12-24-gadgets-11",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "遊舎工房とKeychronが共同開発したキーボード「Keychron Valkey Orb」がクラウドファンディングへ",
+          "summary": "自作キーボードショップ「遊舎工房」とKeychronが共同開発した注目のキーボード「Keychron Valkey Orb」のクラウドファンディングが1月27日から開始されます。こだわりのキーキャップデザインや優れたデフォルトキーマップが魅力です。",
+          "takeaway": "遊舎工房とKeychronがタッグを組んだ注目の新作キーボードが登場します。",
+          "keyPoints": [
+            "遊舎工房とKeychronの共同開発モデル",
+            "洗練された美しいキーキャップデザイン",
+            "1月27日よりクラファン開始予定"
+          ],
+          "tags": [
+            "ガジェット",
+            "キーボード",
+            "周辺機器"
+          ],
+          "url": "https://www.gizmodo.jp/article/fde1c19e-2d50-49e6-ae0a-fedafd6f5059/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/72bb7fe6-71a0-4da9-a275-36d2f358da44/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-24-gadgets-12",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "ゲームキューブをモチーフにした8BitDoのワイヤレスキーボードが登場",
+          "summary": "8BitDoから、名機「ゲームキューブ」のデザインをモチーフにした削り出しアルミボディのワイヤレスキーボード「Retro 68HE Gaming Keyboard」が発表されました。磁気式キースイッチとラピッドトリガーにも対応しています。",
+          "takeaway": "ゲームキューブ風デザインと最新の磁気スイッチを融合したゲーミングキーボードです。",
+          "keyPoints": [
+            "ゲームキューブを想起させるアルミボディ",
+            "高速入力可能な磁気式キースイッチ搭載",
+            "ラピッドトリガーに対応し2027年2月出荷予定"
+          ],
+          "tags": [
+            "ガジェット",
+            "キーボード",
+            "ゲーム"
+          ],
+          "url": "https://www.gizmodo.jp/article/8bitdo-gamecube-retro-68he-keyboard/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/f3d32df7-0563-4fda-967e-dac07143b732/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-24-gadgets-13",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "Google検索の「AIによる概要」をワンクリックで消せる拡張機能が登場",
+          "summary": "電子フロンティア財団が公開したブラウザ拡張機能「Just the Links」により、Google検索やBingの画面に表示されるAI要約をワンクリックで非表示にできるようになりました。シンプルな検索結果を好むユーザーの間で話題になっています。",
+          "takeaway": "検索結果のAI要約をすっきりと非表示にできる便利な拡張機能です。",
+          "keyPoints": [
+            "電子フロンティア財団が開発した拡張機能",
+            "Google検索などのAI要約をワンクリックで非表示",
+            "従来のシンプルなリンク表示を回復"
+          ],
+          "tags": [
+            "ガジェット",
+            "ブラウザ",
+            "検索"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-remove-google-ai-overview-just-the-links/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/28784992-b7af-4069-b944-6c1c59e7b2e3/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-24-travel-14",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "JAL、エアバスA350-900型機の19号機が羽田〜那覇線で運航開始",
+          "summary": "日本航空（JAL）は、最新鋭のエアバスA350-900型機の19号機となる機体記号「JA19XJ」の運航を12月24日より開始しました。初便は東京・羽田を午前8時に出発する沖縄・那覇行きのJL905便として運航されました。",
+          "takeaway": "JALの最新鋭エアバス機19号機がクリスマス・イブに合わせて就航しました。",
+          "keyPoints": [
+            "エアバスA350-900型機の19号機がデビュー",
+            "初便は羽田発那覇行きのJL905便",
+            "快適な最新機内環境を提供"
+          ],
+          "tags": [
+            "旅行",
+            "航空",
+            "JAL"
+          ],
+          "url": "https://www.traicy.com/posts/20261223401391/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/DSC_6739.jpeg"
+        },
+        {
+          "id": "2026-12-24-travel-15",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "羽田空港第3ターミナルにサントリーの大型販売店舗「THE HOUSE OF SUNTORY」が開業",
+          "summary": "日本空港ビルデングは、羽田空港第3ターミナル内にジャパニーズウイスキーの魅力を発信する「THE HOUSE OF SUNTORY」をオープンしました。「響」や「山崎」、「白州」をはじめとした人気銘柄を多数取り揃えています。",
+          "takeaway": "羽田空港第3ターミナルにジャパニーズウイスキーを堪能できる特設店舗がオープンしました。",
+          "keyPoints": [
+            "羽田空港第3ターミナル内に開業",
+            "「響」「山崎」「白州」などの人気銘柄を販売",
+            "国内外の旅行客に向けたジャパニーズウイスキーの発信拠点"
+          ],
+          "tags": [
+            "旅行",
+            "空港",
+            "ウイスキー"
+          ],
+          "url": "https://www.traicy.com/posts/20261223400049/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/67976-363-86eb9661f4697f2596cfce2932598d02-2494x1403-1.jpg"
+        },
+        {
+          "id": "2026-12-24-travel-16",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "大韓航空、北九州〜ソウル/仁川線を2027年2月に新設し1日1往復運航へ",
+          "summary": "大韓航空は、2027年2月1日より北九州〜ソウル/仁川線を新たに開設すると発表しました。ボーイング737-8型機を使用し、1日1往復のデイリー運航で両都市の利便性を高めます。",
+          "takeaway": "北九州空港とソウルを結ぶ新たな直行便が2027年2月に就航します。",
+          "keyPoints": [
+            "北九州〜ソウル/仁川線を2027年2月に開設",
+            "1日1往復の直行便を運航",
+            "機材はボーイング737-8型機を使用"
+          ],
+          "tags": [
+            "旅行",
+            "航空",
+            "韓国"
+          ],
+          "url": "https://www.traicy.com/posts/20261223400514/",
+          "image": "https://www.traicy.com/wp-content/uploads/2023/01/DSC_4709.jpeg"
+        },
+        {
+          "id": "2026-12-24-lifehack-17",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "電子レンジで土鍋ごはんとおかずを同時に作れる有田焼どんぶり「かとはん」",
+          "summary": "有田焼の土鍋どんぶり「かとはん」は、電子レンジだけで1合のごはんが手軽に炊ける便利な調理器具です。専用の中皿を使えばおかずの同時調理も可能で、直火調理や冷蔵保存にも対応し、毎日の自炊を強力にサポートします。",
+          "takeaway": "レンチンでごはんとおかずが同時に作れる有田焼の万能土鍋どんぶりです。",
+          "keyPoints": [
+            "電子レンジで1合の本格ごはんが炊ける",
+            "中皿を使っておかずの同時調理が可能",
+            "直火や冷蔵保存にも対応する有田焼"
+          ],
+          "tags": [
+            "ライフハック",
+            "料理",
+            "便利グッズ"
+          ],
+          "url": "https://www.lifehacker.jp/article/machi-ya-katohan-end-996804/",
+          "image": "https://media.loom-app.com/loom/2026/12/01/6fedcff6-6492-47cd-98fe-b59ac63fabf1/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-24-lifehack-18",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "古いAndroidタブレットをモバイルモニターや操作パネルとして再活用する3つのコツ",
+          "summary": "自宅に眠っている古いAndroidタブレットを、無料アプリを組み合わせてモバイルモニターやサブ機の操作パネル、フォトフレームの代用として蘇らせる活用術です。新たな出費を抑えながら手軽にガジェットの利便性を高められます。",
+          "takeaway": "眠っている古いタブレットを無料アプリで便利に再利用するアイデアです。",
+          "keyPoints": [
+            "GlideXなどでモバイルモニター化",
+            "Touch Portalで操作パネルとして活用",
+            "Fotooアプリでデジタルフォトフレームに"
+          ],
+          "tags": [
+            "ライフハック",
+            "タブレット",
+            "ガジェット"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-old-android-tablet-replaces-three-gadgets/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/c5c5106f-d8ec-46c2-9aef-b89133ee96c9/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-24-lifehack-19",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "吹き飛ばしたホコリをそのまま吸引、サンワダイレクトの1台2役ハンディクリーナー",
+          "summary": "エアダスターで吹き飛ばしたホコリを、そのまま掃除機機能でしっかりと吸引してくれるサンワダイレクトのコードレスハンディクリーナーです。デスク周りや車の車内などの細かな掃除を1台でスマートに完結させます。",
+          "takeaway": "「吹く」と「吸う」を1台でこなす、年末の大掃除にも大活躍のハンディクリーナーです。",
+          "keyPoints": [
+            "エアダスター機能と掃除機機能が一体化",
+            "コードレスで取り回しやすいハンディサイズ",
+            "デスク周りや車内の掃除に最適"
+          ],
+          "tags": [
+            "ライフハック",
+            "掃除",
+            "便利グッズ"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-sanwa-direct-air-duster-vacuum/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/6233ed17-18e0-4563-8b75-5c452c1a855a/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-24-lifehack-20",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "矢の代わりにレーザーで狙う新感覚の自宅用シューティングゲーム「DartShotCombo」",
+          "summary": "本物の矢を使わず、安全なレーザーで的に狙いを定める新感覚の自宅用ダーツ「DartShotCombo」が登場しました。4種類のゲームモードと最大4人の対戦に対応しており、室内で手軽にエキサイティングな遊びを楽しめます。",
+          "takeaway": "安全なレーザーで本格的な対戦が楽しめる次世代の自宅用ダーツです。",
+          "keyPoints": [
+            "矢を使わない安全なレーザー照射システム",
+            "4種類の多彩なゲームモードを搭載",
+            "最大4人までの対戦プレイに対応"
+          ],
+          "tags": [
+            "ライフハック",
+            "ゲーム",
+            "ホビー"
+          ],
+          "url": "https://www.lifehacker.jp/article/machi-ya-dartshotcombo-end-965756/",
+          "image": "https://media.loom-app.com/loom/2026/12/16/1bb2c265-4784-4631-b220-dad3cc4a518e/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-24-lifehack-21",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "スマートウォッチは「サイズ感」が肝、大きすぎる時計が計測に与える影響とは",
+          "summary": "スマートウォッチのサイズが大きすぎると、手首にしっかりフィットせず心拍数などの計測精度が下がってしまう原因になります。手首が細い人が抱えがちなサイズ選びの問題点と、正確なヘルスケアデータを取るためのコツを紹介します。",
+          "takeaway": "手首に合わないサイズを選ぶと健康データの精度に影響が出るため注意が必要です。",
+          "keyPoints": [
+            "本体サイズが大きすぎると心拍数計測に影響",
+            "手首の細い人が直面しやすいフィット感の問題",
+            "正確なデータを取得するための時計の選び方"
+          ],
+          "tags": [
+            "ライフハック",
+            "スマートウォッチ",
+            "健康管理"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-why-your-smartwatch-size-matters/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/568e05cb-7987-4535-adff-dc68c188e913/original.png?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23 11:16 JST",
       "overview": "2026-12-23の国内外7ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、ガジェット、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。",
