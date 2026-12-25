@@ -1,6 +1,519 @@
 {
   "digests": [
     {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25 11:31 JST",
+      "overview": "本日の朝刊では、最新の音楽機材やロボット機構、注目のガジェットからライフハックまで、厳選した24件のトピックをお届けします。",
+      "articles": [
+        {
+          "id": "2026-12-25-gear-01",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "ハードウェアには真似できない独自のサウンドを生み出すオーディオプラグイン",
+          "summary": "ハードウェアでは実現不可能な特殊な処理を行うユニークなオーディオプラグインを紹介。独自のサウンドメイクを可能にする注目のツール群です。",
+          "takeaway": "既存のハードウェアの限界を超えるユニークな処理特化型プラグインの魅力。",
+          "keyPoints": [
+            "ハードウェアでは実現困難な処理",
+            "特殊なサウンド特性を持つプラグイン",
+            "音楽制作の幅を広げるアプローチ"
+          ],
+          "tags": [
+            "Gear",
+            "Plugins",
+            "Music"
+          ],
+          "url": "https://www.gearnews.com/unique-audio-plugins-studio/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/soundtoys-crystallizer-ft.jpg"
+        },
+        {
+          "id": "2026-12-25-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "新グルーブボックス「Chromaphon X」やユーロラック用DVSが登場：シンセジャーナル",
+          "summary": "2027年登場予定のChromaphon Xをはじめ、ユーロラック向けのデジタル・ヴァイナル・システムや、ジェネラティブなグルーブボックスのアップデート情報を速報。",
+          "takeaway": "ユーロラックや最新グルーブボックスの最新ハードウェア動向が明らかに。",
+          "keyPoints": [
+            "Chromaphon Xの2027年登場",
+            "ユーロラック用DVSの導入",
+            " Kaleidoscopeのアップデート"
+          ],
+          "tags": [
+            "Gear",
+            "Synths",
+            "Eurorack"
+          ],
+          "url": "https://www.gearnews.com/chromaphon-x-kaleidoscope-synth-journal/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/chromaphon-x-synth-journal-12-24-26-1024x565.jpg"
+        },
+        {
+          "id": "2026-12-25-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "80年代のラック機材は現代のプラグインよりも音が良いのか？",
+          "summary": "数々の名盤を支えてきた1980年代の伝説的なラックエフェクトを振り返り、現代のプラグインとの音質の違いや代替選択肢を検証します。",
+          "takeaway": "名作を生んだ80年代ラック機材の魅力と現代プラグインの実力を比較。",
+          "keyPoints": [
+            "1980年代の定番ラック機材",
+            "名作を支えたエフェクトの検証",
+            "現代のプラグイン代替案"
+          ],
+          "tags": [
+            "Gear",
+            "Effects",
+            "Studio"
+          ],
+          "url": "https://www.gearnews.com/1980s-rack-gear-studio/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/1980s-rack-gear-ft.jpg"
+        },
+        {
+          "id": "2026-12-25-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "U-he Zebra向けにExpressive Eが贈るMPE対応の豪華プリセットバンドル",
+          "summary": "優れたエンジンを持つU-heの「Zebra」に対し、Expressive EがMPE（MIDI Polyphonic Expression）に特化した300種類もの新規プリセットを提供。",
+          "takeaway": "MPE演奏の表現力を最大限に引き出すZebra用の新プリセット集。",
+          "keyPoints": [
+            "U-he Zebraの強力なエンジン",
+            "Expressive Eによる300のMPEプリセット",
+            "表現豊かな演奏体験"
+          ],
+          "tags": [
+            "Gear",
+            "Presets",
+            "MPE"
+          ],
+          "url": "https://www.gearnews.com/dazzle-zebra-sounds-presets-synths/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/zebra3EE_3.jpg"
+        },
+        {
+          "id": "2026-12-25-gear-05",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "名機スタジオワークホースを再現した「Stam Audio SA-414」が予約受付開始",
+          "summary": "プロスタジオの定番である伝説のAKGコンデンサーマイクを忠実に再現した「Stam Audio SA-414」のプレオーダーがスタートしました。",
+          "takeaway": "伝説的スタジオマイクを再現したStam Audioの新モデルが登場。",
+          "keyPoints": [
+            "プロスタジオ定番マイクの復刻",
+            "Stam Audioによる高い再現性",
+            "プレオーダーの受付開始"
+          ],
+          "tags": [
+            "Gear",
+            "Microphone",
+            "Studio"
+          ],
+          "url": "https://www.gearnews.com/stam-audio-sa-414-studio/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/stam-audio-sa-414-ft.jpg"
+        },
+        {
+          "id": "2026-12-25-gear-06",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "今年のベストDTM機材を決める「Rock oN AWARD 2027」投票受付中",
+          "summary": "149製品の中から今年を代表するDTM機材を選ぶ恒例の投票イベントが開催中。レビュー投稿でポイントがもらえる特典も。",
+          "takeaway": "今年話題となったDTM機材のNo.1を決めるユーザー投票がスタート。",
+          "keyPoints": [
+            "149製品からの厳選",
+            "Rock oN AWARD 2027の開催",
+            "レビュー投稿でのポイント特典"
+          ],
+          "tags": [
+            "Gear",
+            "DTM",
+            "Awards"
+          ],
+          "url": "https://www.dtmstation.com/archives/83034.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/raon2027_01_top.png"
+        },
+        {
+          "id": "2026-12-25-tech-07",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "人型ロボットが「脚」から一歩引いた現実的なアプローチへ移行",
+          "summary": "人間の姿を模倣することであらゆる労働環境への適応を目指してきた人型ロボットですが、技術的ハードルから脚部以外の実用的な形態への模索が始まっています。",
+          "takeaway": "人型ロボットのトレンドが、より現実的な機構やアプローチへとシフト。",
+          "keyPoints": [
+            "ヒューマノイドロボットの実用化の壁",
+            "脚部駆動からの視点の転換",
+            "現場に合わせたメカニズムの模索"
+          ],
+          "tags": [
+            "Tech",
+            "Robotics",
+            "Mechanics"
+          ],
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256"
+        },
+        {
+          "id": "2026-12-25-tech-08",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "2026年のロボット工学を振り返る「トップ5ロボティクス・ストーリーズ」",
+          "summary": "過度な誇大広告から一歩落ち着きを見せた2026年のロボット業界。今年注目を集めた主要なロボティクス関連のニュースを総括します。",
+          "takeaway": "熱狂から実用化のフェーズへ進んだ2026年のロボット業界を総括。",
+          "keyPoints": [
+            "2026年のロボット業界の動向",
+            "現実的な課題解決へのシフト",
+            "主要なロボティクス成果"
+          ],
+          "tags": [
+            "Tech",
+            "Robotics",
+            "Review"
+          ],
+          "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+          "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68941855&width=1200&height=600&coordinates=0%2C199%2C0%2C69"
+        },
+        {
+          "id": "2026-12-25-tech-09",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "「TARSBOT」が体現する、デモから工場現場へと進む組み込みAIの現在地",
+          "summary": "これまでステージ上のデモやハンドリングの実験が中心だった「組み込みAI」が、いかにして実際の工場フロアでの実用段階へと移行しているのかを解説します。",
+          "takeaway": "組み込みAI技術は、デモの段階を超えて実際の製造現場へ本格導入へ。",
+          "keyPoints": [
+            "ステージデモから実環境への移行",
+            "工場フロアにおける組み込みAIの活用",
+            "TARSBOTがもたらす産業変革"
+          ],
+          "tags": [
+            "Tech",
+            "AI",
+            "Robotics"
+          ],
+          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "image": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107"
+        },
+        {
+          "id": "2026-12-25-tech-10",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "ロシア、ドローン攻撃からデータセンターを保護するための新たな防衛策に着手",
+          "summary": "ウクライナ軍のドローン攻撃によるデータセンター被害を受け、ロシアのインターネット大手ヤンデックスの施設などをドローンから守る新ルールや防衛策が始動。",
+          "takeaway": "重要インフラであるデータセンターをドローン攻撃から守る防衛策の強化。",
+          "keyPoints": [
+            "データセンターへのドローン攻撃の発生",
+            "Yandex施設などの運用停止への対応",
+            "ドローン防衛に向けた新ルールの策定"
+          ],
+          "tags": [
+            "Tech",
+            "Security",
+            "Infrastructure"
+          ],
+          "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+          "image": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=1200&height=600&coordinates=0%2C46%2C0%2C554"
+        },
+        {
+          "id": "2026-12-25-gadgets-11",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "牛の日よけにGPUを搭載？米国で持ち上がった異色のデータセンター構想",
+          "summary": "テキサス州の牧場で、牛の日よけ屋根にGPUサーバーを敷設するユニークな計画が進行中。再生可能エネルギーを活用し、農家の新たな収入源としても期待されています。",
+          "takeaway": "牧場の牛の日よけとGPUデータセンターを融合させた画期的なエコ構想。",
+          "keyPoints": [
+            "牧場の屋根を活用したGPU設置",
+            "太陽光・風力エネルギーの活用",
+            "農家の土地を活かした新たな収入源"
+          ],
+          "tags": [
+            "Gadgets",
+            "DataCenter",
+            "AI"
+          ],
+          "url": "https://www.gizmodo.jp/article/cow_shade_gpu_datacenter_texas/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/798eac12-185b-4672-acb8-8f6f042151f7/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-25-gadgets-12",
+          "category": "gadgets",
+          "featured": true,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "Apple公式が注意喚起、iPhone Duoの内側ディスプレイには保護フィルム不要",
+          "summary": "注目を集める折りたたみモデル「iPhone Duo」ですが、内側のディスプレイに保護フィルムを貼ることは推奨されないとApple公式がアナウンスしています。",
+          "takeaway": "iPhone Duoの内側ディスプレイには保護フィルムを貼らないよう公式が案内。",
+          "keyPoints": [
+            "iPhone Duoの内側ディスプレイの仕様",
+            "保護フィルムを貼らないべき理由",
+            "Apple公式によるアナウンス"
+          ],
+          "tags": [
+            "Gadgets",
+            "Apple",
+            "Smartphone"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-iphone-duo-screen-protector-warning/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/43d68ada-5658-4c2e-92db-fa398e18113a/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-25-gadgets-13",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "ゲーム機専用に設計された排熱対策バッチリのサンワサプライ製ラック",
+          "summary": "PS5やNintendo Switchなどのゲーム機をまとめて収納できるサンワサプライのラック。背面オープン構造で熱がこもりにくい設計が特徴です。",
+          "takeaway": "熱対策と収納力を両立したゲーマー向けの便利な専用ラック。",
+          "keyPoints": [
+            "PS5やSwitchをまとめて収納",
+            "背面のオープン構造による優れた排熱性",
+            "棚の高さや配置のカスタマイズ"
+          ],
+          "tags": [
+            "Gadgets",
+            "Gaming",
+            "Storage"
+          ],
+          "url": "https://www.gizmodo.jp/article/sanwa-game-console-storage-rack/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/6417ee9c-523d-4da5-bea7-8a3f40c15933/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-25-gadgets-14",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "8年ぶりの復活を遂げた「INFOBAR ZERO」でガラケー操作に挑戦",
+          "summary": "懐かしの物理キーを備えて約8年ぶりに登場したINFOBARシリーズ新作「INFOBAR ZERO」。現代のスマホユーザーには新鮮な操作感をレビュー。",
+          "takeaway": "長年愛されたINFOBARの新作「ZERO」でレトロなキー操作を体験。",
+          "keyPoints": [
+            "約8年ぶりのINFOBARシリーズ新作",
+            "懐かしい物理キー操作の復活",
+            "現代におけるガラケー回帰の使い心地"
+          ],
+          "tags": [
+            "Gadgets",
+            "Mobile",
+            "Design"
+          ],
+          "url": "https://www.gizmodo.jp/article/infobar-zero-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/756cd870-81e1-4f4e-8558-1d33bf9da010/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-25-gadgets-15",
+          "category": "gadgets",
+          "featured": true,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "免許不要・ペダルレスで走る特定小型原付モビリティ「Libymo」",
+          "summary": "ダイシャリンが開発した最高速度20km/hの特定小型原付「Libymo」。16歳以上なら免許不要で、シート下ボックスや室内充電対応バッテリーを搭載。",
+          "takeaway": "16歳以上で免許不要、日常の足として使いやすい特定小型原付モビリティ。",
+          "keyPoints": [
+            "16歳以上で運転免許不要",
+            "最高速度20km/hの安心設計",
+            "取り外し可能バッテリーと収納ボックス"
+          ],
+          "tags": [
+            "Gadgets",
+            "Mobility",
+            "EV"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-daisharin-libymo-electric-mobility/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/86b13932-1f21-4788-aa62-9bd006202205/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-25-travel-16",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "京成電鉄、脱線事故の影響を受けた押上線の運転再開を12月25日〜26日に目標設定",
+          "summary": "京成電鉄は、押上駅〜京成曳舟駅間で発生した脱線事故の影響による運転見合わせについて、12月25日または26日の運行再開を目指す方針を発表しました。",
+          "takeaway": "脱線事故で運休中の京成押上線、クリスマス頃の運転再開へ向け調整中。",
+          "keyPoints": [
+            "押上駅〜京成曳舟駅間の脱線事故",
+            "12月25日〜26日の再開目標",
+            "早期のダイヤ復旧に向けた作業"
+          ],
+          "tags": [
+            "Travel",
+            "Railway",
+            "News"
+          ],
+          "url": "https://www.traicy.com/posts/20261225401788/",
+          "image": "https://www.traicy.com/wp-content/uploads/2015/10/ks.png"
+        },
+        {
+          "id": "2026-12-25-travel-17",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ロンドン・ヒースロー空港、年末年始の工事とストライキでアクセス鉄道が運休",
+          "summary": "ロンドン・ヒースロー空港へ向かうヒースロー・エクスプレスとエリザベス線が工事のため運休。地下鉄ピカデリー線は通常運行するものの混雑が予想されます。",
+          "takeaway": "年末年始のヒースロー空港利用時は鉄道運休に注意が必要です。",
+          "keyPoints": [
+            "ヒースロー・エクスプレス等の運休期間",
+            "工事およびストライキの影響",
+            "ピカデリー線への混雑集中に警戒"
+          ],
+          "tags": [
+            "Travel",
+            "Airport",
+            "London"
+          ],
+          "url": "https://www.traicy.com/posts/20261224401710/",
+          "image": "https://www.traicy.com/wp-content/uploads/2022/09/elizabethline.jpg"
+        },
+        {
+          "id": "2026-12-25-travel-18",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "襄陽国際空港で約3年7ヶ月ぶりに国際線定期便が再開、パラタ航空が上海線を就航",
+          "summary": "韓国の襄陽国際空港にて、約3年7ヶ月ぶりとなる国際線定期便の運航が再開。パラタ航空が上海/浦東線を週2往復で運航をスタートしました。",
+          "takeaway": "襄陽国際空港で国際線定期便が約3年7ヶ月ぶりに復活。",
+          "keyPoints": [
+            "パラタ航空による上海/浦東線就航",
+            "週2往復の運航体制",
+            "地域空港の国際線再開のトピック"
+          ],
+          "tags": [
+            "Travel",
+            "Aviation",
+            "Korea"
+          ],
+          "url": "https://www.traicy.com/posts/20261224401744/",
+          "image": "https://www.traicy.com/wp-content/uploads/2016/06/mlitKR.jpg"
+        },
+        {
+          "id": "2026-12-25-travel-19",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ベルーナ、リゾートホテル「白浜古賀の井リゾート＆スパ」を取得へ",
+          "summary": "ベルーナがKarakami HOTELS＆RESORTSから「白浜古賀の井リゾート＆スパ」を取得する契約を締結。2027年3月末の取得を予定しています。",
+          "takeaway": "ベルーナが白浜のリゾートホテルを取得し、宿泊事業をさらに拡大。",
+          "keyPoints": [
+            "白浜古賀の井リゾート＆スパの事業譲受",
+            "2027年3月31日の取得予定",
+            "リゾートホテル運営の強化"
+          ],
+          "tags": [
+            "Travel",
+            "Hotel",
+            "Business"
+          ],
+          "url": "https://www.traicy.com/posts/20261224401727/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/koganoi.jpg"
+        },
+        {
+          "id": "2026-12-25-lifehack-20",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "押す深さで機能が変わるデュアルアクションキー搭載メカニカルキーボード",
+          "summary": "軽く押せば入力、深く押し込めばコピーなどのショートカットになる独自構造を持つ64キーメカニカルキーボード「Hesper64(100)」が登場。",
+          "takeaway": "キーストロークの深さで役割が変化する画期的なキーボード。",
+          "keyPoints": [
+            "デュアルアクションキー構造の採用",
+            "浅押しで文字入力、深押しでショートカット",
+            "QMK/VIA対応による高いカスタマイズ性"
+          ],
+          "tags": [
+            "Lifehack",
+            "Gadgets",
+            "Keyboard"
+          ],
+          "url": "https://www.lifehacker.jp/article/machi-ya-hesper64-start-949682/",
+          "image": "https://media.loom-app.com/loom/2026/08/27/0ec4dc91-2585-44d1-bf5a-179ae086fdd0/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-25-lifehack-21",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "無料アプリ「Alt-Tab Terminator」でWindowsのウィンドウ切り替えを快適に",
+          "summary": "Windowsの定番ショートカット「Alt＋Tab」を縦リスト表示やプレビュー、検索機能で圧倒的に使いやすくする便利アプリを紹介。",
+          "takeaway": "無料アプリでWindowsのウィンドウ切り替えとタスク管理を効率化。",
+          "keyPoints": [
+            "縦方向のリスト表示とリアルタイムプレビュー",
+            "目的のウィンドウを素早く探せる検索機能",
+            "マルチモニター対応やカスタマイズ機能"
+          ],
+          "tags": [
+            "Lifehack",
+            "Windows",
+            "Productivity"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-alt-tab-terminator-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/5259ade6-f4ea-4882-9e6c-14861f87c39e/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-25-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "コクヨの「貼るポーチ」でノートPCやiPad周辺の小物をスマートに持ち運び",
+          "summary": "モバイルバッテリーやケーブルなどのガジェット小物をPCやタブレットの背面に貼り付けて持ち運べる、コクヨの便利な収納ポーチ。",
+          "takeaway": "PCやタブレットに直接貼ってガジェット小物を忘れず持ち運べるポーチ。",
+          "keyPoints": [
+            "ノートPCやiPadへの貼り付け仕様",
+            "忘れ物や落下のリスクを軽減",
+            "移動時の荷物をスマートにひとまとめ"
+          ],
+          "tags": [
+            "Lifehack",
+            "Stationery",
+            "Gadgets"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-amazon-kokuyo-harupouch/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/3c5f5fe3-32ed-4670-85e5-414b4185ff0a/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-25-lifehack-23",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "山崎実業「テーブル下収納ラック」でデスク周りの小物を完全に隠す",
+          "summary": "リビングやワークスペースのテーブル下に設置することで、仕事道具や小物の定位置を決め、散らかりがちな机の上をすっきり保てる収納ラック。",
+          "takeaway": "テーブル下に設置してデスク周りの小物をきれいに隠せる収納ラック。",
+          "keyPoints": [
+            "テーブル下のデッドスペースを有効活用",
+            "仕事道具や小物の定位置を確保",
+            "家族が心地よく集まるすっきりした空間づくり"
+          ],
+          "tags": [
+            "Lifehack",
+            "Interior",
+            "Storage"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-yamazaki-under-table-storage-rack-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/18/e1f00ac8-d0aa-4079-8610-e6de967dc401/original.png?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "generatedAt": "2026-12-24 11:34 JST",
       "overview": "全7ジャンルから厳選した最新のテクノロジー、音楽機材、モビリティ、ガジェット、ライフハックのニュースをお届けします。",
