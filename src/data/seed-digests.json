@@ -1,6 +1,519 @@
 {
   "digests": [
     {
+      "date": "2026-12-26",
+      "generatedAt": "2026-12-26 11:18 JST",
+      "overview": "音楽機材や最新のメカニズム、注目のガジェットから生活を快適にするライフハックまで、厳選された24件の最新トピックをお届けします。",
+      "articles": [
+        {
+          "id": "2026-12-26-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "2026年のベストハードウェアシンセサイザー特集",
+          "summary": "2026年にリリースされた数々の素晴らしいハードウェアシンセサイザーの中から、今でも音楽制作シーンで話題になり続けている傑作モデルを総まとめ。今年を彩った最高のシンセサイザーたちの魅力を振り返ります。",
+          "takeaway": "2026年を代表する最高峰のハードウェアシンセサイザーを厳選して紹介。",
+          "keyPoints": [
+            "2026年の注目ハードウェアシンセを網羅",
+            "発売後も評価が高い傑作モデルをピックアップ",
+            "音楽制作のインスピレーションを高める機材選び"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "機材",
+            "音楽制作"
+          ],
+          "url": "https://www.gearnews.com/the-best-hardware-synths-of-2026-synth/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/best-hardware-synths-of-2026-T.jpg"
+        },
+        {
+          "id": "2026-12-26-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "ホリデーシーズンの軍資金で購入したいおすすめアイテム5選",
+          "summary": "年末年始の贈り物や自分へのご褒美として、まとまった予算の使い道に迷っている方必見の特集。音楽機材やガジェット愛好家が思わず買いたくなる、満足度の高い5つのアイテムを提案します。",
+          "takeaway": "ホリデーシーズンの予算で手に入れたいおすすめの買い物を紹介。",
+          "keyPoints": [
+            "予算内で満足できる厳選アイテム",
+            "物欲を満たす魅力的なプロダクト",
+            "自分へのご褒美に最適なチョイス"
+          ],
+          "tags": [
+            "買い物",
+            "ガジェット",
+            "ライフスタイル"
+          ],
+          "url": "https://www.gearnews.com/what-to-buy-with-your-christmas-money-5-additions/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/What-to-Buy-With-Your-Christmas-Money-.jpg"
+        },
+        {
+          "id": "2026-12-26-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "Acoustica 8が登場：AIノイズ除去からマスタリングまでこなす実力派",
+          "summary": "iZotope RXの強力な対抗馬として知られるAcon Digitalのオーディオエディタがメジャーバージョンアップ。AIを活用した高度なノイズ除去やステム分離機能を搭載し、マスタリングまでこれ一台でこなします。",
+          "takeaway": "AI機能が大幅に強化された次世代オーディオエディタの最新実力に迫る。",
+          "keyPoints": [
+            "Acoustica 8へのメジャーアップデート",
+            "高度なAIノイズ除去とステム分離機能",
+            "マスタリングまで対応する総合力"
+          ],
+          "tags": [
+            "DTM",
+            "オーディオ",
+            "ソフトウェア"
+          ],
+          "url": "https://www.dtmstation.com/archives/82805.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/acoustica8_main_l.jpg"
+        },
+        {
+          "id": "2026-12-26-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "Addictive Drums 2がv2.10へアップデート：新マスターバス搭載",
+          "summary": "世界中のトッププロデューサーに愛用されるXLN Audioのドラム音源がv2.10に進化。新しいCoreキットや250以上のプリセットに加え、名機譲りのMaster Busが新たに搭載され音作りがさらに強化されました。",
+          "takeaway": "新キットやマスターバス追加でさらにパワフルになったドラム音源のアップデート。",
+          "keyPoints": [
+            "Addictive Drums 2.10への進化",
+            "新Coreキットと250以上の多彩なプリセット",
+            "DB-30譲りのMaster Busによる音質強化"
+          ],
+          "tags": [
+            "DTM",
+            "ドラム音源",
+            "音楽制作"
+          ],
+          "url": "https://www.dtmstation.com/archives/82886.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/ad210_01_explore.jpg"
+        },
+        {
+          "id": "2026-12-26-gear-05",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "グラミー賞エンジニア共同開発の平面磁界型ヘッドホン「Audeze MM-520」",
+          "summary": "高級ヘッドホンブランドAudezeと、18度のグラミー賞受賞歴を持つマニー・マロクィンが共同開発した開放型モニターヘッドホン。先進の技術を投入し、プロの現場の要求に応える高い精度を実現しています。",
+          "takeaway": "グラミー賞エンジニアとAudezeがタッグを組んだ高精度モニターヘッドホン。",
+          "keyPoints": [
+            "平面磁界型ヘッドホンの最新モデル",
+            "グラミー賞エンジニアによる監修",
+            "プロのスタジオワークに最適な開放型設計"
+          ],
+          "tags": [
+            "ヘッドホン",
+            "オーディオ",
+            "機材"
+          ],
+          "url": "https://www.dtmstation.com/archives/82664.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/DSC_0011.jpg"
+        },
+        {
+          "id": "2026-12-26-cars-06",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "テイン、東京オートサロン2027でシビック TYPE R向け新型ダンパーを初公開",
+          "summary": "テインが東京オートサロン2027への出展概要を発表。ホンダのシビック TYPE R（FL5）に装着された新型ダンパーが会場で初めてお披露目され、その詳細なスペックや性能が明らかになります。",
+          "takeaway": "テインが東京オートサロン2027にて新型ダンパーをシビック TYPE R向けに初公開。",
+          "keyPoints": [
+            "東京オートサロン2027での注目出展",
+            "シビック TYPE R（FL5）用新型ダンパー",
+            "会場で詳細が明かされる最新パーツ"
+          ],
+          "tags": [
+            "自動車",
+            "カスタム",
+            "イベント"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168288.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/288/001.jpg"
+        },
+        {
+          "id": "2026-12-26-cars-07",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "HKS、GRヤリス向け新製品「Body Kit TYPE-S Rear Wing」を発売",
+          "summary": "エッチ・ケー・エスがトヨタのGRヤリス（GEN1およびGEN2）に向けた専用エアロパーツをリリース。空力性能とスタイリングを向上させる「Body Kit TYPE-S Rear Wing」が展開されます。",
+          "takeaway": "HKSからトヨタGRヤリス専用のスタイリッシュなリアウイングが登場。",
+          "keyPoints": [
+            "GRヤリス（GEN1/GEN2）対応",
+            "空力とデザインを追求したリアウイング",
+            "HKSによる本格的なボディキット展開"
+          ],
+          "tags": [
+            "自動車",
+            "HKS",
+            "パーツ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168192.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/192/004.jpg"
+        },
+        {
+          "id": "2026-12-26-cars-08",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "パイオニアとCarUX、CES 2027で最新車室内ソリューションを共同出展",
+          "summary": "パイオニアがCarUXグループ加入後初となる共同出展を米国の「CES 2027」で実施。両社の最先端技術を融合させた革新的な車室内ソリューションが一般向けに初めて公開されます。",
+          "takeaway": "パイオニアがCarUXとの初共同出展で次世代車室内ソリューションを公開。",
+          "keyPoints": [
+            "CES 2027での大規模な共同出展",
+            "両社の技術を融合した初のソリューション",
+            "次世代の車内空間を提案する意欲作"
+          ],
+          "tags": [
+            "自動車",
+            "CES",
+            "テクノロジー"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168165.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/165/001.jpg"
+        },
+        {
+          "id": "2026-12-26-cars-09",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "HKS、ホンダ新型「プレリュード」用エアロパーツを発表",
+          "summary": "ホンダの新型プレリュード（BF1）に向けて、HKSが専用のボディキットパーツを設定。フロントバンパースポイラーとダックテールスポイラーがラインナップされ、よりスポーティなカスタマイズが可能に。",
+          "takeaway": "HKSがホンダ新型プレリュード用のスポーティなエアロパーツを発売。",
+          "keyPoints": [
+            "新型プレリュード（BF1）専用設計",
+            "フロントバンパースポイラーとダックテールを設定",
+            "洗練されたエクステリアカスタム"
+          ],
+          "tags": [
+            "自動車",
+            "エアロパーツ",
+            "ホンダ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168129.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/129/001.jpg"
+        },
+        {
+          "id": "2026-12-26-tech-10",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "ESP8266を活用したDNSブロッカーで広告をスマートに遮断",
+          "summary": "手頃な価格のモダンなマイクロコントローラーを活用し、Raspberry Piでお馴染みだったピホールスタイルの広告ブロック環境を構築するプロジェクト。省電力かつコンパクトにネットワーク全体の広告を管理できます。",
+          "takeaway": "小型マイコンESP8266を使って手軽に広告ブロック環境を構築する技術。",
+          "keyPoints": [
+            "ESP8266を活用した広告遮断システム",
+            "小型マイコンで高度なネットワーク制御を実現",
+            "低コストで導入できるDIYプロジェクト"
+          ],
+          "tags": [
+            "テクノロジー",
+            "DIY",
+            "ネットワーク"
+          ],
+          "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg"
+        },
+        {
+          "id": "2026-12-26-tech-11",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "電子ペーパーを搭載したクリスマスオーナメントの制作秘話",
+          "summary": "熱心なオーナメント収集家である妻のために、電子ペーパーディスプレイを活用した独自のクリスマスオーナメントを自作した話題。技術の粋を集めたユニークで温かみのあるガジェット製作の旅が紹介されています。",
+          "takeaway": "電子ペーパーディスプレイを活用した愛情あふれる手作りオーナメント。",
+          "keyPoints": [
+            "電子ペーパー技術を応用したインテリア",
+            "細部までこだわったユニークな製作プロセス",
+            "テクノロジーと手作りの温かみが融合"
+          ],
+          "tags": [
+            "テクノロジー",
+            "電子工作",
+            "デザイン"
+          ],
+          "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg"
+        },
+        {
+          "id": "2026-12-26-tech-12",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "電子と光の量子もつれを観測：透過型電子顕微鏡による実験的デモ",
+          "summary": "極薄サンプルを観察するために電子線を用いる透過型電子顕微鏡（TEM）の分野で、電子と光子の間に生じる量子もつれを実験的に実証。微細構造の解析における新たな扉を開く最先端の研究成果です。",
+          "takeaway": "透過型電子顕微鏡を用いた電子と光子の量子もつれ観測に成功。",
+          "keyPoints": [
+            "電子と光子の量子もつれに関する実験デモ",
+            "透過型電子顕微鏡の新たな可能性",
+            "超微細構造解析の最先端科学"
+          ],
+          "tags": [
+            "科学",
+            "量子力学",
+            "研究"
+          ],
+          "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+          "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ"
+        },
+        {
+          "id": "2026-12-26-tech-13",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "MONOist",
+          "title": "NTTデータザム、出雲市に金属3Dプリンタを活用した新工場を建設へ",
+          "summary": "島根県出雲市に金属3Dプリンティング技術を用いた先端技術部品の量産拠点となる新工場を建設することを発表。航空宇宙分野を中心に、2028年度中の本格稼働を目指して製造体制を強化します。",
+          "takeaway": "航空宇宙分野の量産を見据えた金属3Dプリンタの新工場が島根に誕生。",
+          "keyPoints": [
+            "島根県出雲市に先端技術の新工場を建設",
+            "金属3Dプリンティングによる部品量産",
+            "航空宇宙分野を支える一大拠点へ"
+          ],
+          "tags": [
+            "製造業",
+            "3Dプリンタ",
+            "テクノロジー"
+          ],
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news082.html",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news082.jpg"
+        },
+        {
+          "id": "2026-12-26-gadgets-14",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "NVIDIAのジェンスン・フアンCEOそっくりさんコンテストが開催",
+          "summary": "サンフランシスコの公園にて、NVIDIAのカリスマCEOであるジェンスン・フアン氏のそっくりさんを集めたユニークな大会が開催。大盛況となったイベントで68歳の参加者が栄えある優勝を飾りました。",
+          "takeaway": "NVIDIAのCEOに扮したそっくりさんたちが集まるユニークな大会を開催。",
+          "keyPoints": [
+            "サンフランシスコで開催されたそっくりさんコンテスト",
+            "ジェンスン・フアン氏のスタイルを忠実に再現",
+            "会場を大いに沸かせたユニークなイベント"
+          ],
+          "tags": [
+            "ガジェット",
+            "NVIDIA",
+            "話題"
+          ],
+          "url": "https://www.gizmodo.jp/article/jensen-huang_lookalike-contest/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/aa64f206-6046-4bdc-9ab6-0a47ddb150bb/original.png?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-26-gadgets-15",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "宇宙と深海の最先端技術が私たちの暮らしを支える理由",
+          "summary": "「TechGALA Japan 2026」にて行われた、宇宙と深海という極限環境の開発技術に関するセッションをレポート。一見遠い世界の話に見えて、実は身近な水道管などのインフラ技術にどう活かされているのかを専門家が語ります。",
+          "takeaway": "極限環境である宇宙や深海で培われた技術が日常生活にどう活きるのかを解説。",
+          "keyPoints": [
+            "宇宙と深海の最前線技術にスポットライト",
+            "インフラや生活に溶け込む先端テクノロジー",
+            "専門家4人が語る技術応用の現在地"
+          ],
+          "tags": [
+            "ガジェット",
+            "宇宙",
+            "テクノロジー"
+          ],
+          "url": "https://www.gizmodo.jp/article/space-and-deep-sea-technology-techgala2026/",
+          "image": "https://media.loom-app.com/loom/2026/12/22/4a635b68-f1d9-4248-93b8-dc2d7124aeb9/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-26-gadgets-16",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "乾燥する季節に最適：ひと晩中使えるお手入れ簡単なスチーム加湿器",
+          "summary": "就寝中の喉の乾燥を防ぐために、お手入れの手間が少なく衛生的に使えるスチーム加湿器のレビュー。暖房運転と組み合わせることで快適な湿度を保ち、毎日の睡眠環境を快適に整えてくれます。",
+          "takeaway": "お手入れ簡単でしっかり潤う、冬の睡眠に最適なスチーム加湿器。",
+          "keyPoints": [
+            "寝室の乾燥対策にぴったりな加湿方式",
+            "メンテナンスの手間を軽減する設計",
+            "暖房との併用で快適な湿度をキープ"
+          ],
+          "tags": [
+            "ガジェット",
+            "家電",
+            "ライフハック"
+          ],
+          "url": "https://www.gizmodo.jp/article/lavino-hotmoist/",
+          "image": "https://media.loom-app.com/loom/2026/12/20/9f307829-dbbf-46cc-8caa-c63edf7b7714/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-26-travel-17",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "欧州航空4団体、新しい出入国管理システムEESに起因する混雑に懸念",
+          "summary": "シェンゲン圏の新たな出入国システム「EES」の構造的な未解決問題により、年末年始の旅行シーズンにおける国境審査の大幅な遅延が懸念されています。欧州の航空業界団体が早急な改善を強く求めています。",
+          "takeaway": "新システムEESの導入に伴う欧州の空港での混雑・遅延に航空業界が懸念。",
+          "keyPoints": [
+            "シェンゲン圏の新システムEESの課題",
+            "年末年始の旅行シーズンにおける審査遅延",
+            "航空業界団体による迅速な対応の要求"
+          ],
+          "tags": [
+            "旅行",
+            "航空",
+            "海外ニュース"
+          ],
+          "url": "https://www.traicy.com/posts/20261225397859/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/IATA-4.jpg"
+        },
+        {
+          "id": "2026-12-26-travel-18",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "JR西日本、引退間近のドクターイエロー「T5編成」をトレインパーク白山で展示",
+          "summary": "2027年1月に検測運転を終了し惜しまれつつ引退する新幹線電気軌道総合試験車「ドクターイエロー」のT5編成が、トレインパーク白山にて特別展示されることが決定。T3編成との並びも見逃せません。",
+          "takeaway": "まもなく引退を迎えるドクターイエローT5編成がトレインパーク白山で展示。",
+          "keyPoints": [
+            "2027年1月に引退するドクターイエローT5編成",
+            "トレインパーク白山での特別展示",
+            "T3編成と並んで見られる貴重な機会"
+          ],
+          "tags": [
+            "旅行",
+            "鉄道",
+            "イベント"
+          ],
+          "url": "https://www.traicy.com/posts/20261225401881/",
+          "image": "https://www.traicy.com/wp-content/uploads/2024/06/DSC_6915.jpeg"
+        },
+        {
+          "id": "2026-12-26-travel-19",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "崎陽軒、2027年2月より「シウマイ弁当」などの値上げを発表",
+          "summary": "人気の駅弁やシウマイを手がける崎陽軒が、原材料費の高騰などを受け2027年2月1日より各種商品の価格改定を実施することを発表。定番の「シウマイ弁当」は1,210円に改定されます。",
+          "takeaway": "崎陽軒がシウマイ弁当などの定番商品を2027年2月から値上げへ。",
+          "keyPoints": [
+            "2027年2月1日からの価格改定",
+            "代表的な「シウマイ弁当」は1,210円に",
+            "特製シウマイや真空パック製品も対象"
+          ],
+          "tags": [
+            "旅行",
+            "グルメ",
+            "ニュース"
+          ],
+          "url": "https://www.traicy.com/posts/20261225401872/",
+          "image": "https://www.traicy.com/wp-content/uploads/2022/09/siumai.jpg"
+        },
+        {
+          "id": "2026-12-26-lifehack-20",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "たった93gなのに抜群の強度：モンベルのポケッタブルリュック",
+          "summary": "モンベル独自の軽量かつ強靭なナイロン素材を採用した「バーサライトパック 15」のレビュー。わずか93gという驚異的な軽さでありながら、普段使いから旅行まで頼りになる実用性を備えています。",
+          "takeaway": "軽さと強さを両立したモンベルのポケッタブル仕様の万能リュック。",
+          "keyPoints": [
+            "わずか93gの超軽量設計",
+            "オリジナル素材による優れた耐久性",
+            "普段使いや旅行のサブバッグに最適"
+          ],
+          "tags": [
+            "ライフハック",
+            "アウトドア",
+            "便利グッズ"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612_roomie_mont-bell-versalite-pack-15/",
+          "image": "https://media.loom-app.com/loom/2026/12/10/4da962d1-0521-4a70-b6bf-70d65fbe5871/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-26-lifehack-21",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "横向き寝派の強い味方：Ankerの睡眠用ワイヤレスイヤホン最新作",
+          "summary": "睡眠中の耳への負担を軽減するため、従来モデルから接触面積を20%削減したAnkerの「Sleep Earbuds 4」が登場。小型軽量を維持しながらノイズ低減性能を高め、ワイヤレス充電にも新たに対応しました。",
+          "takeaway": "横向き寝でも快適に使える、ノイズ低減性能が向上したAnkerの最新寝ホン。",
+          "keyPoints": [
+            "耳へのあたりを20%減らした快適な装着感",
+            "低中音域のノイズ低減性能を大幅に強化",
+            "ワイヤレス充電ケースへの対応で利便性が向上"
+          ],
+          "tags": [
+            "ライフハック",
+            "ガジェット",
+            "睡眠"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-amazon-anker-sleepearbuds4/",
+          "image": "https://media.loom-app.com/loom/2026/12/16/d065292b-e6ca-46a3-b69a-812ad334cd93/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-26-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "宇宙服素材採用のエアロゲル中綿ベストでスマートな防寒対策",
+          "summary": "微細な球状構造で空気をたっぷりと抱え込む宇宙服素材（エアロゲル中綿）を採用した極暖ベスト。厚着をせずに抜群の保温性を発揮し、防風・撥水加工も施されているため通勤からアウトドアまで大活躍します。",
+          "takeaway": "薄手でも抜群の暖かさを誇る、宇宙服素材を採用した高機能ベスト。",
+          "keyPoints": [
+            "最先端のエアロゲル中綿による高い保温性",
+            "着ぶくれしないスマートなシルエット",
+            "優れた撥水性と防風加工でシーンを選ばない"
+          ],
+          "tags": [
+            "ライフハック",
+            "ファッション",
+            "防寒"
+          ],
+          "url": "https://www.lifehacker.jp/article/machi-ya-aerogelbest-start-994817/",
+          "image": "https://media.loom-app.com/loom/2026/12/16/66fe5ae0-ed17-4624-b1c4-ec583e5ae33e/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-26-lifehack-23",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "お皿感覚で丸洗いできる燕生まれの極薄チタンまな板",
+          "summary": "金属加工の街として知られる新潟県燕市で作られた、厚さ約0.6mm・重さ約146gの純製チタン製まな板。包丁の刃当たりが良いだけでなく、日常のちょっとした食材のカットやお皿としての活用にも便利です。",
+          "takeaway": "軽量で衛生的な純チタン製、お皿としても使える極薄ミニまな板。",
+          "keyPoints": [
+            "厚さ約0.6mm、重さ約146gの超軽量ボディ",
+            "金属加工で名高い燕市製の確かな品質",
+            "食器感覚で手軽に洗えて衛生的"
+          ],
+          "tags": [
+            "ライフハック",
+            "キッチン",
+            "便利グッズ"
+          ],
+          "url": "https://www.lifehacker.jp/article/machi-ya-nomati-review-974971/",
+          "image": "https://media.loom-app.com/loom/2026/12/22/3c4b97c8-0ccb-4be5-a3af-307277d0c9e5/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "generatedAt": "2026-12-25 11:31 JST",
       "overview": "本日の朝刊では、最新の音楽機材やロボット機構、注目のガジェットからライフハックまで、厳選した24件のトピックをお届けします。",
