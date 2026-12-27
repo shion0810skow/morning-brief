@@ -1,6 +1,497 @@
 {
   "digests": [
     {
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27 10:28 JST",
+      "overview": "本日の朝刊では、最新の音楽機材やロボット機構、注目のガジェットからライフハックまで、各ジャンルの厳選ニュースをお届けします。充実したアップデート情報や新しいモノづくりのトレンドをチェックしましょう。",
+      "articles": [
+        {
+          "id": "2026-12-27-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Faderfox Christa：82個のノブを完全カスタマイズできるフラグシップMIDIコントローラー",
+          "summary": "ドイツのFaderfoxから、82個ものポテンショメーターノブを自由にアサイン・カスタマイズ可能なフラグシップMIDIコントローラー「Christa」が登場しました。ライブパフォーマンスを行うミュージシャンに向けて、高品質で柔軟性の高い操作性を提供します。",
+          "takeaway": "82個のカスタムノブを備えたプロ向けフラグシップMIDIコントローラーです。",
+          "keyPoints": [
+            "82個のノブをフルカスタマイズ可能",
+            "ライブミュージシャン向けの高品質設計",
+            "ドイツのハンドメイド的こだわり"
+          ],
+          "tags": [
+            "gear",
+            "MIDIコントローラー",
+            "新製品"
+          ],
+          "url": "https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Faderfox-Christa-midi-controller.jpg"
+        },
+        {
+          "id": "2026-12-27-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Behringer Pro-VS Mini 3.0アップデート：4オペレータFM音源やエフェクトを追加",
+          "summary": "Behringerはハイブリッド・ベクターシンセ「Pro-VS Mini」のバージョン3.0アップデートをリリースしました。新たに4オペレータのFM音源合成機能や多彩なエフェクトが追加され、小型ながら強力な音作りが可能になっています。",
+          "takeaway": "大型アップデートにより4OP FM音源と新エフェクトが追加されました。",
+          "keyPoints": [
+            "4オペレータFM合成の追加",
+            "新エフェクトの実装",
+            "ハイブリッドベクターシンセの強化"
+          ],
+          "tags": [
+            "gear",
+            "シンセサイザー",
+            "アップデート"
+          ],
+          "url": "https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Behringer-Pro-VS-Mini-3.0-update.jpg"
+        },
+        {
+          "id": "2026-12-27-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Xfer Records Shrub：名作Serumの小型版ウェーブテーブル音源が無料プラグインとして復活",
+          "summary": "Xfer Recordsの人気ウェーブテーブルシンセ「Serum」を小型化した「Shrub」が、Mac、Linux、Windows、そしてiOS向けにも無料で配信開始されました。手軽に高品質なウェーブテーブル音源を楽しめます。",
+          "takeaway": "名作Serumのミニ版無料プラグインが各プラットフォームで復活しました。",
+          "keyPoints": [
+            "無料のウェーブテーブルシンセ",
+            "主要OSおよびiOSに対応予定",
+            "スティーブ・デュダ氏による開発"
+          ],
+          "tags": [
+            "gear",
+            "プラグイン",
+            "DTM"
+          ],
+          "url": "https://synthanatomy.com/2026/12/xfer-record-shrub-little-serum-as-a-free-plugin-for-mac-linux-and-windows.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/11/Xfer-Records-Shrub-vst.jpg"
+        },
+        {
+          "id": "2026-12-27-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "14種の木管楽器を物理モデリングで再現「KQ Phonelle Woods」が登場",
+          "summary": "物理モデリングによってリアルな木管楽器の響きを再現する、iOSおよびmacOS対応の画期的な音源アプリです。",
+          "takeaway": "物理モデリングによる木管楽器音源が手軽にMacやiOSで利用可能です。",
+          "keyPoints": [
+            "14種類の木管楽器を物理モデリングで再現",
+            "MacおよびiOSに対応した音源アプリ",
+            "手軽に導入できる高コストパフォーマンス"
+          ],
+          "tags": [
+            "gear",
+            "iOS音楽アプリ",
+            "物理モデリング"
+          ],
+          "url": "https://www.dtmstation.com/archives/83017.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/IMG_0193.png"
+        },
+        {
+          "id": "2026-12-27-tech-05",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "MONOist",
+          "title": "人より安価なロボットによる月の砂での家づくりなど、注目のモノづくり動向",
+          "summary": "2026年12月後半に公開されたニュースの中から、MONOist編集部が次世代のモノづくりに関する話題を厳選。人手不足を解消する安価なロボットの活用や、宇宙開発を見据えた月面での建築技術などが注目を集めています。",
+          "takeaway": "ロボットや宇宙建築など、次世代のモノづくり技術が続々と進展しています。",
+          "keyPoints": [
+            "低コストロボットの活用が進展",
+            "月の砂を用いた宇宙建築の話題",
+            "MONOist編集部による厳選ニュース"
+          ],
+          "tags": [
+            "tech",
+            "ロボット",
+            "宇宙開発"
+          ],
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/26/news005.html",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/26/cover_news005.jpg"
+        },
+        {
+          "id": "2026-12-27-tech-06",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "MONOist",
+          "title": "アプリクラフト買収で「Rhinoceros」の国内普及とAI支援がさらに強化へ",
+          "summary": "マイクロニティが3D CAD「Rhinoceros」の国内販売や技術支援を手掛けるアプリクラフトの全株式を取得しました。今後はAIを活用したサービスの高度化や、受託開発・導入支援体制の強化を推進します。",
+          "takeaway": "マイクロニティによるアプリクラフト買収でRhinocerosの支援体制が強化されます。",
+          "keyPoints": [
+            "アプリクラフトの事業承継が完了",
+            "AI活用のサービス高度化を計画",
+            "3D CADの国内サポート強化"
+          ],
+          "tags": [
+            "tech",
+            "3DCAD",
+            "AI"
+          ],
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news089.html",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/25/cover_news089.jpg"
+        },
+        {
+          "id": "2026-12-27-tech-07",
+          "category": "tech",
+          "featured": false,
+          "lang": "ja",
+          "source": "MONOist",
+          "title": "川崎重工、ミスミ、ugoがNEDO事業でロボットソフトウェア流通基盤を構築へ",
+          "summary": "川崎重工業、ミスミグループ本社、ugoの3社がNEDOの公募事業に採択され、ロボットソフトウェアの流通基盤技術の開発に着手しました。選定から運用までの一気通貫支援を目指し、2028年3月の一般公開を予定しています。",
+          "takeaway": "ロボットソフトの流通基盤構築に向け、3社がNEDO事業で共同開発を開始します。",
+          "keyPoints": [
+            "NEDOの公募事業に採択",
+            "選定から運用までを一気通貫でサポート",
+            "2028年3月の一般公開を目指す"
+          ],
+          "tags": [
+            "tech",
+            "ロボット",
+            "ソフトウェア"
+          ],
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news077.html",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/25/l_rt_20261225_1_w590.jpg"
+        },
+        {
+          "id": "2026-12-27-tech-08",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "ロボットたちのホリデー！IEEE Spectrumが選ぶ今週の注目ロボティクス動画",
+          "summary": "IEEE Spectrumのロボティクスチームが毎週お届けする「Video Friday」の特別編。ホリデーシーズンにふさわしいユーモア溢れるロボットの動きや、最新の技術デモ映像が多数紹介されています。",
+          "takeaway": "IEEE Spectrumがユニークな最新ロボット動画を厳選して紹介しています。",
+          "keyPoints": [
+            "ホリデーシーズンに合わせたロボット動画",
+            "最新のロボティクス技術を視覚的に紹介",
+            "国際学会「ICRA 2027」の最新情報も掲載"
+          ],
+          "tags": [
+            "tech",
+            "ロボティクス",
+            "動画"
+          ],
+          "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+          "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177"
+        },
+        {
+          "id": "2026-12-27-gadgets-09",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "iPhone 18・18e・Air 2のダミーモデルがリーク、違いが分かるクイズが登場",
+          "summary": "著名リーカーのSonny Dickson氏がXに投稿した、2027年春に発表が噂されるiPhoneの次期モデル群のダミー画像が話題です。iPhone 18、18e、Air 2のモックアップから、それぞれのデザインの違いが議論されています。",
+          "takeaway": "2027年春登場とされる次期iPhoneのダミーモデル画像が公開されました。",
+          "keyPoints": [
+            "iPhone 18シリーズのモック画像がリーク",
+            "デザインの細かな違いが注目の的に",
+            "今後のAppleのラインナップを予想する素材に"
+          ],
+          "tags": [
+            "gadgets",
+            "iPhone",
+            "リーク情報"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-iphone-18-dummy-models-quiz/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/86bbf0d4-3431-47fd-9ca6-f9e7282725ab/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-27-gadgets-10",
+          "category": "gadgets",
+          "featured": true,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "バッテリー寿命を約1.4倍に延ばす！Ankerの新型100W充電器",
+          "summary": "Ankerが発売した「Anker Laptop Charger Pro」は、専用アプリと連携して充電をあえて80%でストップさせる機能を搭載した100W出力の充電器です。バッテリーの劣化を抑え、製品寿命を約1.4倍に延ばします。",
+          "takeaway": "アプリ連携で充電を80%に抑えバッテリー寿命を延ばす100W充電器です。",
+          "keyPoints": [
+            "専用アプリで80%充電に制限可能",
+            "バッテリー寿命を約1.4倍に延長",
+            "最大100Wのパワフルな高出力"
+          ],
+          "tags": [
+            "gadgets",
+            "Anker",
+            "充電器"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-anker-laptop-charger-pro-battery-life/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/67dcf234-2a00-49c7-8d1e-815b17f7b1c5/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-27-gadgets-11",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "デロリアンの実車パーツを内蔵！映画の世界観を宿す限定機械式腕時計",
+          "summary": "デンマークのREC Watchesが、映画『バック・トゥ・ザ・フューチャー』の撮影に使われたデロリアンの実機パーツを組み込んだ世界限定1688本の機械式腕時計を発表しました。ファン垂涎のこだわりが詰まっています。",
+          "takeaway": "映画の撮影実機パーツを使用したデロリアンモチーフの限定腕時計です。",
+          "keyPoints": [
+            "デロリアンの実車パーツを使用",
+            "世界限定1688本の機械式モデル",
+            "映画ファンの心をくすぐるデザイン"
+          ],
+          "tags": [
+            "gadgets",
+            "腕時計",
+            "映画グッズ"
+          ],
+          "url": "https://www.gizmodo.jp/article/delorean-watch-back-to-the-future/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/7a4d4b4f-0b9c-4231-a1cd-a310a7907b1c/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-27-gadgets-12",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "厚さわずか449g未満・5G対応の折りたたみ式Windows PCコンセプトが浮上",
+          "summary": "Lenovoが開発中とされる、11.6インチの大画面を備えた折りたたみ式Windowsパソコンのコンセプトモデルがリークされました。449g未満の軽量ボディに5G通信機能を搭載し、新たなモバイルPCの形として注目を集めています。",
+          "takeaway": "Lenovoが開発中とされる超軽量・5G対応の折りたたみPCコンセプトです。",
+          "keyPoints": [
+            "449g未満の軽量な折りたたみボディ",
+            "11.6インチの大画面ディスプレイ",
+            "Windows 11と5G通信に対応"
+          ],
+          "tags": [
+            "gadgets",
+            "PC",
+            "コンセプトモデル"
+          ],
+          "url": "https://www.gizmodo.jp/article/lenovo-yoga-foldable-concept-windows-pc/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/55df93b1-82a3-41f6-9736-8fffbc641a5e/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-27-cars-13",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "名作警察ドラマ「西部警察 PART-I」が約40年ぶりに地上波全話連続放送へ",
+          "summary": "テレビ神奈川は、開局55周年記念企画として、テレビ映画「西部警察 PART-I」を2027年1月17日より放送すると発表しました。地上波での全話連続放送はおよそ40年ぶりとなり、往年のファン必見の企画です。",
+          "takeaway": "名作ドラマ「西部警察」がtvk開局55周年企画で約40年ぶりに地上波全話放送されます。",
+          "keyPoints": [
+            "2027年1月17日より放送開始",
+            "地上波での全話連続放送は約40年ぶり",
+            "テレビ神奈川の開局55周年記念企画"
+          ],
+          "tags": [
+            "cars",
+            "テレビ",
+            "懐かしのコンテンツ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168331.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/331/01.jpg"
+        },
+        {
+          "id": "2026-12-27-cars-14",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "カワサキのデュアルパーパス「KLX230 DF」2027年モデルが発表",
+          "summary": "カワサキモータースジャパンは、オフロードからオンロードまで楽しめるデュアルパーパスモデル「KLX230 DF」の2027年モデルを2027年2月27日に発売します。価格は68万2000円です。",
+          "takeaway": "カワサキの人気デュアルパーパス「KLX230 DF」の2027年モデルが発売されます。",
+          "keyPoints": [
+            "発売日は2027年2月27日",
+            "価格は68万2000円",
+            "優れた走破性を持つデュアルパーパス"
+          ],
+          "tags": [
+            "cars",
+            "バイク",
+            "カワサキ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168235.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/235/02.jpg"
+        },
+        {
+          "id": "2026-12-27-cars-15",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "いすゞA&S、大型トラック「クオン」ベースのカスタム車などを東京オートサロン2027で初公開",
+          "summary": "いすゞ自動車グループのいすゞA&Sは、「東京オートサロン2027」の出展概要を発表しました。UDトラックスの大型トラック「クオン」のトラクタをベースにしたカスタム仕様など、計4台の注目車両が初披露されます。",
+          "takeaway": "東京オートサロン2027にて「クオン」ベースのトラクタカスタムなどが初公開されます。",
+          "keyPoints": [
+            "UDトラックス「クオン」のカスタム車を出展",
+            "会場で合計4台の車両を初公開",
+            "東京オートサロン2027は幕張メッセで開催"
+          ],
+          "tags": [
+            "cars",
+            "トラック",
+            "東京オートサロン"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168201.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/201/05.jpg"
+        },
+        {
+          "id": "2026-12-27-cars-16",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ダムド、スズキ「スペーシア」向け新作ボディキット「SPACIA PAL」を東京オートサロンで披露",
+          "summary": "カスタムパーツブランドのダムドは、「東京オートサロン2027」の出展概要を公開しました。スズキの人気軽自動車「スペーシア」に向けた新しいボディキット「SPACIA PAL」がブースにて初披露されます。",
+          "takeaway": "ダムドがスズキのスペーシア用新作ボディキットを東京オートサロンで発表します。",
+          "keyPoints": [
+            "新作ボディキット「SPACIA PAL」を発表",
+            "ベース車両はスズキのスペーシア",
+            "北ホールNo.940に出展予定"
+          ],
+          "tags": [
+            "cars",
+            "カスタムカー",
+            "スズキ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168082.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/082/007.jpg"
+        },
+        {
+          "id": "2026-12-27-travel-17",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ルートインジャパン、天然温泉大浴場を備えた「ホテルルートイン十日町」を開業",
+          "summary": "ルートインジャパンは、新潟県に全194室の「ホテルルートイン十日町」を12月24日に開業しました。館内には近隣の「千手温泉」の源泉を使用した天然温泉大浴場「旅人の湯」が完備され、旅の疲れを癒やします。",
+          "takeaway": "天然温泉大浴場付きの「ホテルルートイン十日町」が新たにオープンしました。",
+          "keyPoints": [
+            "2026年12月24日に開業",
+            "全194室の地上8階建て",
+            "源泉を使用した天然温泉大浴場を完備"
+          ],
+          "tags": [
+            "travel",
+            "ホテル",
+            "開業情報"
+          ],
+          "url": "https://www.traicy.com/posts/20261226401846/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/5ae7a96dfd390194dd6336090aac97e4.jpg"
+        },
+        {
+          "id": "2026-12-27-travel-18",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "京成電鉄、脱線事故の影響で運転見合わせだった押上線が全線で運行再開",
+          "summary": "京成電鉄は12月26日、脱線事故の影響により一部区間で運転を見合わせていた京成押上線について、午後3時ごろに全線での運行再開を発表しました。関係事業者との連携により復旧と安全確認が完了しています。",
+          "takeaway": "運転見合わせとなっていた京成押上線の全線で運行が再開されました。",
+          "keyPoints": [
+            "12月26日の午後に全線再開",
+            "復旧および安全確認作業が完了",
+            "関係鉄道会社との連携による迅速な対応"
+          ],
+          "tags": [
+            "travel",
+            "鉄道",
+            "運行情報"
+          ],
+          "url": "https://www.traicy.com/posts/20261226402011/",
+          "image": "https://www.traicy.com/wp-content/uploads/2015/10/ks.png"
+        },
+        {
+          "id": "2026-12-27-travel-19",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "スカイマーク、羽田発着の札幌・神戸・福岡・鹿児島・沖縄線で1・2月に臨時便を運航",
+          "summary": "スカイマークは、2027年1月と2月に東京/羽田発着の札幌/千歳、神戸、福岡、鹿児島、沖縄/那覇線において合計28便の臨時便を運航すると発表しました。冬の旅行や帰省の利便性が高まります。",
+          "takeaway": "スカイマークが羽田発着の主要路線で1・2月に計28便の臨時便を運航します。",
+          "keyPoints": [
+            "2027年1月・2月に計28便を運航",
+            "羽田と札幌・神戸・福岡・鹿児島・沖縄を結ぶ",
+            "冬期の移動需要に対応"
+          ],
+          "tags": [
+            "travel",
+            "航空",
+            "臨時便"
+          ],
+          "url": "https://www.traicy.com/posts/20261226402015/",
+          "image": "https://www.traicy.com/wp-content/uploads/2025/09/BC_737-800_JA73AC.jpg"
+        },
+        {
+          "id": "2026-12-27-lifehack-20",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "スマホブラウザの直接起動をやめてショートカット活用で「33%の時短」に",
+          "summary": "よく使うお気に入りのウェブサイトへアクセスする際、ブラウザを直接開くのではなくホーム画面のショートカットやフォルダ経由に変更するだけで、操作にかかる手間と時間を最大33%削減できるというライフハックです。",
+          "takeaway": "ブラウザアクセスの動線を見直すだけで、スマホ操作の時間を大幅に短縮できます。",
+          "keyPoints": [
+            "ホーム画面のショートカットを活用",
+            "ブラウザを開く手馬を削減",
+            "スマホの操作時間を33%時短化"
+          ],
+          "tags": [
+            "lifehack",
+            "スマートフォン",
+            "時短"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612i-dont-open-my-phones-browser-anymore-thanks-to-shortcut-trick-wkn/",
+          "image": "https://media.loom-app.com/loom/2025/12/27/f0c74271-3d67-4d51-ae91-920363bda25f/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-27-lifehack-21",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "車内ケーブルがすっきり！愛車の位置も探せるCIOの巻き取り式カーチャージャー",
+          "summary": "CIOから発売された税込6,480円の巻き取り式カーチャージャーは、最大65Wの出力でノートPCも急速充電できる優れものです。さらにAppleやGoogleの位置情報サービスに対応しており、駐車位置の確認にも役立ちます。",
+          "takeaway": "巻き取り式で最大65W出力、車両の位置探しにも対応する便利なカーチャージャーです。",
+          "keyPoints": [
+            "ケーブルがすっきり片付く巻き取り式",
+            "ノートPCも充電可能な最大65W出力",
+            "位置情報サービスで駐車位置を把握可能"
+          ],
+          "tags": [
+            "lifehack",
+            "CIO",
+            "カー用品"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612_gizmodo_cio-car-charger-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/7015dab9-c293-40a1-8cfd-656bc1f410f8/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-27-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "Windowsのコピペ履歴をフル活用！「作業ボード」にするおすすめ初期設定",
+          "summary": "Windows 11の標準機能であるクリップボード履歴は、有効にすることで最大25個のデータを記憶できるようになります。画面の往復を減らし、日々のコピー＆ペースト作業を劇的にスムーズにする便利な機能です。",
+          "takeaway": "Windowsのクリップボード履歴を有効にしてコピー作業を効率化しましょう。",
+          "keyPoints": [
+            "最大25個のデータを自動記憶",
+            "画面間の往復や手戻りを軽減",
+            "初期設定のままだと勿体ない便利機能"
+          ],
+          "tags": [
+            "lifehack",
+            "Windows",
+            "作業効率化"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-windows-clipboard-history-changes-how-you-work-jbz/",
+          "image": "https://media.loom-app.com/loom/2026/08/26/69b8da3d-b3e3-4347-a586-d7797b98a11c/original.png?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "generatedAt": "2026-12-26 11:18 JST",
       "overview": "音楽機材や最新のメカニズム、注目のガジェットから生活を快適にするライフハックまで、厳選された24件の最新トピックをお届けします。",
