@@ -1,6 +1,519 @@
 {
   "digests": [
     {
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28 11:06 JST",
+      "overview": "音楽機材から最新メカトロニクス、話題のガジェットまで幅広い最新トピックをお届けします。年末年始を彩る充実のラインナップで、知的好奇心を刺激する情報が満載です。",
+      "articles": [
+        {
+          "id": "2026-12-28-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Behringer Pro-800がオープンソース化、MPE対応のカスタムファームウェアが登場",
+          "summary": "Behringerのポリフォニックアナログシンセサイザー「Pro-800」がオープンソース化されました。新しいカスタムファームウェアにより、マルチティンバーおよびMPE（MIDI Polyphonic Expression）への対応が実現し、表現力が大幅に向上しています。",
+          "takeaway": "Pro-800がオープンソース化され、ファームウェアのアップデートでMPEやマルチティンバーに対応。",
+          "keyPoints": [
+            "Pro-800がオープンソース化",
+            "Klaineによるカスタムファームウェアが登場",
+            "マルチティンバーとMPE演奏に対応"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "音楽機材",
+            "Behringer",
+            "MPE"
+          ],
+          "url": "https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html",
+          "image": null
+        },
+        {
+          "id": "2026-12-28-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Befaco ARKが大型アプデでオープンソース化、新エンジンも追加",
+          "summary": "ユーロラック向けグルーブボックス「Befaco ARK」がメジャーアップデートを実施し、オープンソース化されました。新エンジンの追加により、サンプリングやシンセシス機能がさらに強化されています。",
+          "takeaway": "ユーロラックグルーブボックスのBefaco ARKがアップデートされ、オープンソース化と新エンジン搭載を実現。",
+          "keyPoints": [
+            "バージョン1.1へのメジャーアップデート",
+            "Eurorack向けグルーブボックスの新エンジン搭載",
+            "ファームウェアのオープンソース化"
+          ],
+          "tags": [
+            "モジュラー",
+            "Eurorack",
+            "音楽機材",
+            "グルーブボックス"
+          ],
+          "url": "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html",
+          "image": null
+        },
+        {
+          "id": "2026-12-28-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "名機ポリフォニックシンセ「Polivoks」のエミュレーションプラグインが期間限定無料に",
+          "summary": "Formanta Polivoksのサウンドを再現した「Morphoice Polymorph」が、各OS向けにリリースされました。今なら期間限定で無料でダウンロード可能です。",
+          "takeaway": "名機Polivoksのエミュレータープラグインが期間限定で無料配布中。",
+          "keyPoints": [
+            "Formanta Polivoksのエミュレーション",
+            "macOS、Linux、Windowsに対応",
+            "期間限定の無料配布を実施"
+          ],
+          "tags": [
+            "プラグイン",
+            "DTM",
+            "シンセサイザー",
+            "無料"
+          ],
+          "url": "https://synthanatomy.com/2026/12/morphoice-polymorph-a-formanta-polivoks-emulation-free-for-a-limited-time.html",
+          "image": null
+        },
+        {
+          "id": "2026-12-28-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "無料のオープンソースOB-Xエミュレータ「OB-Xf」がアップデートでMPEをサポート",
+          "summary": "Oberheim OB-Xの名サウンドを無料で再現するオープンソースプロジェクト「OB-Xf」のアップデートが配信されました。バージョン1.1にて新たにMPEサポートが追加されています。",
+          "takeaway": "無料のOB-Xエミュレータ「OB-Xf」がアップデートされ、MPE演奏に対応。",
+          "keyPoints": [
+            "オープンソースのOB-Xエミュレーション",
+            "バージョン1.1でMPEに対応",
+            "優れたコストパフォーマンスと高い再現性"
+          ],
+          "tags": [
+            "プラグイン",
+            "シンセサイザー",
+            "DTM",
+            "オープンソース"
+          ],
+          "url": "https://synthanatomy.com/2026/12/surge-synth-team-ob-xf.html",
+          "image": null
+        },
+        {
+          "id": "2026-12-28-gear-05",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "アシッドトランスの巨匠カイ・トラシッドのTB-303が無料プラグイン化",
+          "summary": "名機Roland TB-303のエミュレーションプラグインに、アシッドトランスのアーティストであるカイ・トラシッドのサウンドをモデルにしたバージョンが登場しました。",
+          "takeaway": "カイ・トラシッドの音色を再現したTB-303の無料プラグインが話題に。",
+          "keyPoints": [
+            "Roland TB-303のエミュレーション",
+            "カイ・トラシッドのサウンドをモデル化",
+            "嬉しい無料プラグインとして公開"
+          ],
+          "tags": [
+            "TB-303",
+            "エフェクター",
+            "プラグイン",
+            "DTM"
+          ],
+          "url": "https://www.gearnews.com/kai-tracids-tb-303-synth/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/kai-tracid-tb-303-T.jpg"
+        },
+        {
+          "id": "2026-12-28-tech-06",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "ロボットに人間らしい優しいタッチを与える最新の「人工筋肉」が開発される",
+          "summary": "これまでのロボットの動きを大きく変える可能性を秘めた、新しい人工筋肉が科学者たちによって開発されました。これにより、ロボットがより滑らかで人間らしい繊細な動作を行えるようになります。",
+          "takeaway": "新開発の人工筋肉により、ロボットが人間のような繊細なタッチを実現可能に。",
+          "keyPoints": [
+            "ロボット向けの新しい人工筋肉を開発",
+            "より滑らかで人間らしい動作を実現",
+            "精密な作業やインタラクションへの応用期待"
+          ],
+          "tags": [
+            "ロボット",
+            "メカ",
+            "人工筋肉",
+            "最新技術"
+          ],
+          "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+          "image": "https://assets.newatlas.com/dims4/default/061e08c/2147483647/strip/true/crop/6000x3150+0+425/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Ff1%2F6b%2F449746ab49a581c96cc797e191ec%2Fimg-3574.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-28-tech-07",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "モンスタートラック級の巨大さでありながら髪の毛の端数まで正確な中国の巨大メカ",
+          "summary": "中国の企業が、モンスタートラック並みに巨大な油圧・電動式のヒューマノイドロボットを発表しました。危険な重労働をこなすパワーを持ちながら、髪の毛の数分の一という極めて高い精密作業もこなします。",
+          "takeaway": "モンスタートラック級の巨大さと極上の精密さを両立した新型人型ロボットが登場。",
+          "keyPoints": [
+            "高さ約13フィートの巨大な油圧・電動メカ",
+            "危険な重労働の代替を目的として開発",
+            "髪の毛の数分の一の精密な制御を実現"
+          ],
+          "tags": [
+            "ロボット",
+            "メカ",
+            "重機",
+            "中国"
+          ],
+          "url": "https://newatlas.com/robotics/neodradynamics-neo1-giant-hydraulic-humanoid-robot/",
+          "image": "https://assets.newatlas.com/dims4/default/c147c68/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F7a%2F67%2Fbbe11c8b47b39b998f1ff9581cf2%2Fneodradynamics-robot.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-28-tech-08",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "触れた瞬間に光で場所を可視化する超薄型の「電子皮膚」",
+          "summary": "シンガポール国立大学（NUS）の研究チームが、触れられた位置を正確に光で発光させて示す、超薄型かつ柔軟な電子皮膚を開発しました。触覚の視覚化において画期的な成果です。",
+          "takeaway": "触れた場所が光る、超薄型で柔軟な電子皮膚がシンガポール国立大学で開発される。",
+          "keyPoints": [
+            "超薄型かつフレキシブルな構造",
+            "触れられた圧力をリアルタイムで光として表示",
+            "次世代のヒューマンマシンインターフェースに応用可能"
+          ],
+          "tags": [
+            "電子皮膚",
+            "センサー",
+            "先端技術",
+            "ガジェット"
+          ],
+          "url": "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
+          "image": "https://assets.newatlas.com/dims4/default/2c194da/2147483647/strip/true/crop/4274x2244+0+303/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F69%2Fd2%2Fa2f6fbed46e08c884f1b7cad5665%2F1021249.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-28-tech-09",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "人工筋肉と双方向フィードバックを搭載した指先制御の「ロボット甲虫」",
+          "summary": "昆虫の優れた機動性を模した、指先でコントロールできる小型ロボットが開発されました。人工筋肉の搭載や双方向フィードバックにより、狭い隙間での探査や災害救助での活躍が期待されます。",
+          "takeaway": "人工筋肉とフィードバックを備えた昆虫型ロボットが、狭所探査や救助活動で活躍へ。",
+          "keyPoints": [
+            "昆虫にインスピレーションを得た小型設計",
+            "人工筋肉による俊敏な動作と双方向フィードバック",
+            "宇宙探査や災害救助への活用を想定"
+          ],
+          "tags": [
+            "ロボット",
+            "昆虫型",
+            "メカ",
+            "レスキュー"
+          ],
+          "url": "https://newatlas.com/robotics/beetlebot-robotic-beetle/",
+          "image": "https://assets.newatlas.com/dims4/default/95e692e/2147483647/strip/true/crop/2484x1304+0+176/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fec%2Fb1%2Fbb235e3247b0bc75532eed511057%2Ffigure2.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-28-gadgets-10",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "雨の日の車載荷物積込に便利、3COINSのシリコンマグネット傘ホルダー",
+          "summary": "雨天時に車のボディへ傘をピタッと固定し、両手を自由にしてくれる3COINSの「シリコーンマグネット傘ホルダー」。荷物の積み込みや子供の乗せ降ろしが劇的に楽になるアイディアグッズです。",
+          "takeaway": "雨の日の車の乗り降りを快適にする、3COINSのマグネット式傘ホルダー。",
+          "keyPoints": [
+            "車のボディにマグネットでしっかり固定",
+            "両手が自由に使えるため荷物の積み込みがスムーズ",
+            "プチプラで手に入る便利なカーライフグッズ"
+          ],
+          "tags": [
+            "3COINS",
+            "ガジェット",
+            "便利グッズ",
+            "ライフハック"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-3coins-silicone-umbrella-holder/",
+          "image": "https://media.loom-app.com/loom/2026/06/24/028f5182-9cd3-4428-b166-12afa722caf0/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-28-gadgets-11",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "ChatGPTの音声生成機能で効果音やBGMのプロンプト作成が可能に",
+          "summary": "OpenAIが追加したChatGPTの音声生成機能により、テキストのプロンプト入力だけで効果音やBGMが作成できるようになりました。動画制作の効率化が期待される一方、クリエイターの著作権や専門職への影響も議論されています。",
+          "takeaway": "ChatGPTの新機能により、テキストプロンプトで効果音やBGMの作成が可能に。",
+          "keyPoints": [
+            "AIによる音声・効果音・BGMの自動生成",
+            "動画制作者のワークフローを大幅に軽減",
+            "ライセンスや著作権などの課題も浮上"
+          ],
+          "tags": [
+            "ChatGPT",
+            "AI",
+            "ガジェット",
+            "音楽生成"
+          ],
+          "url": "https://www.gizmodo.jp/article/chatgpt_sound_generation/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/d2c35870-5df6-49f2-b73d-4e44a2a9f812/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-28-gadgets-12",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "ミニチュアなのに実際に曲が聴けるZURUの「レトロレコードプレイヤー」",
+          "summary": "幅約12.5cmのコンパクトなミニチュアサイズながら、実際にノイズ混じりのローファイな再生音で音楽が楽しめるZURUのトイ製レコードプレイヤーが人気を集めています。",
+          "takeaway": "ミニサイズで実際にレコードが聴ける、ローファイな魅力満載のトイプレイヤー。",
+          "keyPoints": [
+            "税込4,950円の手頃な価格設定",
+            "幅約12.5cmのミニチュアサイズ",
+            "ノイズ混じりの味わい深いローファイサウンド"
+          ],
+          "tags": [
+            "ミニチュア",
+            "レコード",
+            "ガジェット",
+            "おもちゃ"
+          ],
+          "url": "https://www.gizmodo.jp/article/miniature_vinyl-player_review/",
+          "image": "https://media.loom-app.com/loom/2026/12/20/54fafa87-8c68-480f-90f0-54d30b7f1bdc/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-28-gadgets-13",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "水を一切使わない次世代データセンター冷却装置、大手ITが出資し量産へ",
+          "summary": "米カーマン・インダストリーズが、冷却に水を一滴も使用しない革新的なデータセンター用冷却装置の量産を開始すると発表しました。GoogleやMicrosoftなども出資しており、2027年夏の出荷が予定されています。",
+          "takeaway": "水を消費しない環境に優しいデータセンター冷却技術が、大手テック出資のもと量産へ。",
+          "keyPoints": [
+            "水を一滴も使わない画期的な冷却システム",
+            "GoogleやMicrosoftが出資を表明",
+            "2027年夏の初出荷に向けて量産を開始"
+          ],
+          "tags": [
+            "テクノロジー",
+            "データセンター",
+            "環境",
+            "ガジェット"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-waterless-datacenter-cooling-co2/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/dd2483a8-0033-4425-929b-e55286ebe3e2/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-28-travel-14",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "チョイスホテルズジャパン、会員制度を2027年1月にリニューアルして3段階に拡充",
+          "summary": "チョイスホテルズジャパンは、公式サイトの会員制度「チョイスゲストクラブ」を2027年1月に刷新します。これまでの2段階から「ブルー」「シルバー」「ゴールド」の3段階にグレードが拡充されます。",
+          "takeaway": "チョイスゲストクラブが2027年1月に刷新され、3段階の会員ランクに拡充。",
+          "keyPoints": [
+            "公式サイトの会員制度をリニューアル",
+            "従来の2段階から3段階のランクへ移行",
+            "公式予約での特典がより充実"
+          ],
+          "tags": [
+            "ホテル",
+            "旅行",
+            "トラベル",
+            "会員制度"
+          ],
+          "url": "https://www.traicy.com/posts/20261228386547/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/10/d76433837feea238aea41ce57b14b7a8.jpg"
+        },
+        {
+          "id": "2026-12-28-travel-15",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "旧「界 阿蘇」が新ブランド「CURENE ASO KUJU」として2027年3月にリブランドオープン",
+          "summary": "コアグローバルマネジメントが新ホテルブランド「CURENE」を立ち上げ、その第1弾として旧「星野リゾート 界 阿蘇」を「CURENE ASO KUJU」として2027年3月1日にリブランドオープンします。",
+          "takeaway": "旧「界 阿蘇」が新たなホテルブランド「CURENE ASO KUJU」として2027年3月に生まれ変わり。",
+          "keyPoints": [
+            "新ホテルブランド「CURENE」の第1弾",
+            "旧星野リゾート 界 阿蘇の敷地を活用",
+            "2027年3月1日のリブランドオープンを予定"
+          ],
+          "tags": [
+            "ホテル",
+            "旅行",
+            "リゾート",
+            "阿蘇"
+          ],
+          "url": "https://www.traicy.com/posts/20261227384530/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/10/s-main-19.jpg"
+        },
+        {
+          "id": "2026-12-28-travel-16",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "エアソウルがソウル/仁川行き片道13,590円からの年末感謝特価セールを実施中",
+          "summary": "エアソウルは日本各地からソウル/仁川行きを対象とした「年末感謝特価イベント！」を期間限定で開催しています。燃油サーチャージや諸税込みで片道13,590円からとお得に渡航可能です。",
+          "takeaway": "エアソウルがソウル行き片道13,590円からの特価セールを年末まで実施。",
+          "keyPoints": [
+            "日本発ソウル/仁川行きが対象",
+            "燃油・諸税込みで片道13,590円から",
+            "搭乗期間は2027年3月16日まで"
+          ],
+          "tags": [
+            "航空",
+            "セール",
+            "旅行",
+            "韓国"
+          ],
+          "url": "https://www.traicy.com/posts/20261227402306/",
+          "image": "https://www.traicy.com/wp-content/uploads/2017/10/RS-1.jpg"
+        },
+        {
+          "id": "2026-12-28-travel-17",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "JAL、JALカード会員向けの初回搭乗で5,000FLY ON ポイント付与を2027年も継続実施",
+          "summary": "日本航空（JAL）は、JALカード本会員および家族会員を対象とした「FLY ON ポイントボーナスキャンペーン」を2027年も継続することを発表しました。対象運賃での初回搭乗時に5,000ポイントが付与されます。",
+          "takeaway": "JALカード会員限定の初回搭乗5,000FLY ONポイント付与キャンペーンが2027年も継続。",
+          "keyPoints": [
+            "JALカード本・家族会員が対象",
+            "マイル積算対象運賃の初回搭乗時に適用",
+            "上級会員を目指す人に嬉しい5,000ポイント付与"
+          ],
+          "tags": [
+            "JAL",
+            "航空",
+            "マイル",
+            "旅行"
+          ],
+          "url": "https://www.traicy.com/posts/20261227401366/",
+          "image": "https://www.traicy.com/wp-content/uploads/2025/07/JL_JA10WJ-5.jpg"
+        },
+        {
+          "id": "2026-12-28-lifehack-18",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "「ゴアテックス」搭載のニューバランススニーカーが雨天や旅行で大活躍",
+          "summary": "2026年にプライベートで愛用者が続出した、GORE-TEXを搭載したニューバランスのスニーカー。雨の日の歩行や島旅・海外旅行でも靴下が濡れず、ジャケットスタイルにも合わせやすい万能な1足です。",
+          "takeaway": "雨や旅行に強いニューバランスのGORE-TEXスニーカーが、あらゆるシーンで大活躍。",
+          "keyPoints": [
+            "GORE-TEXによる高い防水性能",
+            "雨の日や長時間の旅行でも靴下が濡れない",
+            "カジュアルからジャケットスタイルまで対応"
+          ],
+          "tags": [
+            "スニーカー",
+            "ライフハック",
+            "ニューバランス",
+            "旅行"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-new-balance-996-gore-tex/",
+          "image": "https://media.loom-app.com/loom/2026/12/16/b2296687-02b6-4ee4-93fd-92544b1ea53e/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-28-lifehack-19",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "忙しい年末こそ最適、SNS発の習慣化トレンド「ウィンターアーク」とは",
+          "summary": "SNSで話題となっている自己改善トレンド「ウィンターアーク」。忙しい年末だからこそ、早起きや運動、読書といった無理のない小さなルールを取り入れて習慣化を図るコツを紹介します。",
+          "takeaway": "年末の自己改善トレンド「ウィンターアーク」で、忙しい時期でも無理なく習慣化。",
+          "keyPoints": [
+            "SNSで人気の自己改善・習慣化トレンド",
+            "早起きや運動など小さなルールを設定",
+            "忙しい年末だからこそ心身を整えるチャンス"
+          ],
+          "tags": [
+            "ライフハック",
+            "習慣化",
+            "自己改善",
+            "トレンド"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-best-winter-arc-rules-that-will-deliver-results-rru/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/6146544f-94ce-45a7-8591-04ea83e118dd/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-28-lifehack-20",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "スマホがすぐ取り出せて財布にもなる、収納力抜群の帆布ショルダーバッグ",
+          "summary": "スマホ専用ポケットを2つ備え、財布代わりとしても使えるWOODYBELLYの「軽量帆布ショルダーバッグ」。合計9つの豊富なポケットで高い収納力と抜群の使い勝手を実現しています。",
+          "takeaway": "財布機能とスマホ専用ポケットを備えた、収納上手な帆布ショルダーバッグ。",
+          "keyPoints": [
+            "スマホ専用のポケットを2つ装備",
+            "財布代わりにもなる優れた機能性",
+            "合計9つのポケットで抜群の収納力を誇る"
+          ],
+          "tags": [
+            "バッグ",
+            "ライフハック",
+            "収納",
+            "お出かけ"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-costorypo-woodybelly9-review1-1917711550/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/d2ca4394-aa1c-425d-9528-6ed3cfa0a2cc/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-28-lifehack-21",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "新年へ向けて心身をリセット、疲れを癒すおすすめリラックスグッズ4選",
+          "summary": "年末年始の慌ただしさや疲れを癒すための、こだわりの入浴剤やマッサージ器具をご紹介。青森ヒバの香るバスエッセンスや小型のマッサージガンなど、心身を落ち着かせるアイテムが揃っています。",
+          "takeaway": "年末年始の身体の疲れを優しく癒す、おすすめのリラックスアイテム4選。",
+          "keyPoints": [
+            "青森ヒバの香りが楽しめるバスエッセンス",
+            "コンパクトで使いやすいマッサージ器具",
+            "新年を爽やかに迎えるための心身リセット術"
+          ],
+          "tags": [
+            "リラックス",
+            "ライフハック",
+            "健康",
+            "セルフケア"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-lht-refresh-tools-matome/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/62ba9002-c09c-4faf-8ba5-16e6b3c88ab7/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-28-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "Androidスマホはアニメーション設定を変えるとたった1分で動作が軽快に",
+          "summary": "Androidスマートフォンで3つのアニメーション設定を0.5倍速に変更することで、操作レスポンスを劇的に軽快にするテクニック。Galaxy端末で設定が戻ってしまう場合の対策も解説します。",
+          "takeaway": "アニメーション設定の変更だけで、Androidスマホの動作がサクサク軽快に。",
+          "keyPoints": [
+            "開発者向けオプション等でアニメーションを0.5倍に",
+            "たった1分の設定で操作感をスピードアップ",
+            "Galaxyなど端末ごとの注意点もカバー"
+          ],
+          "tags": [
+            "Android",
+            "スマホ",
+            "ライフハック",
+            "設定"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-galaxy-animation-settings-fix/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/09989607-1bd9-4771-94c7-5a31fadbd2f6/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "generatedAt": "2026-12-27 10:28 JST",
       "overview": "本日の朝刊では、最新の音楽機材やロボット機構、注目のガジェットからライフハックまで、各ジャンルの厳選ニュースをお届けします。充実したアップデート情報や新しいモノづくりのトレンドをチェックしましょう。",
