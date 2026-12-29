@@ -1,6 +1,497 @@
 {
   "digests": [
     {
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29 13:12 JST",
+      "overview": "テクノロジーや音楽機材、最新ガジェットからライフハックまで、毎日の生活を豊かにする注目ニュースをバランスよくお届けします。",
+      "articles": [
+        {
+          "id": "2026-12-29-techno-01",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "デトロイト・テクノ・フェスティバルの歴史を振り返る",
+          "summary": "独立系プロモーターのパクサハウがデトロイトのフラッグシップフェスティバルを引き継いでから20年。フェスを立ち上げ、救い、形作ってきた関係者たちが「テクノ・クリスマス」と呼ばれる20年の歩みを振り返ります。",
+          "takeaway": "デトロイト・テクノ・フェスティバルの20年の歴史と関係者の軌跡を辿るオーラルヒストリー。",
+          "keyPoints": [
+            "パクサハウによる運営20周年",
+            "関係者の証言で綴る歴史",
+            "「テクノ・クリスマス」の由来"
+          ],
+          "tags": [
+            "テクノ",
+            "音楽フェス",
+            "歴史"
+          ],
+          "url": "https://mixmag.net/feature/movement-detroit-oral-history-music-festival-techno-interview-paxahau",
+          "image": null
+        },
+        {
+          "id": "2026-12-29-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "2026年を彩ったベストDJミックス",
+          "summary": "音楽メディアMixmagが選ぶ、2026年の年間ベストDJミックスガイド。今年を代表する卓越したDJプレイやサウンドのトレンドを総括します。",
+          "takeaway": "2026年の音楽シーンを象徴する最高のDJミックスを網羅したガイド。",
+          "keyPoints": [
+            "Mixmagによる年間ベスト選出",
+            "2026年のトレンドを反映",
+            "注目DJのプレイを網羅"
+          ],
+          "tags": [
+            "DJ",
+            "mix",
+            "音楽"
+          ],
+          "url": "https://mixmag.net/feature/best-dj-mixes-dance-electronic-club-radio-stream-2026",
+          "image": null
+        },
+        {
+          "id": "2026-12-29-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "音楽への愛が深まるウズベキスタンのサブリメイション・フェスティバル",
+          "summary": "ウズベキスタンのタシケントで開催されたサブリメイション・フェスティバルの第3回目をレポート。国内外の多様な音楽が融合し、音楽愛好家にとって理想的な雰囲気を創り出しています。",
+          "takeaway": "ウズベキスタンで開催された独自の音楽フェスが音楽ファンの心を魅了。",
+          "keyPoints": [
+            "国際色豊かなアーティストが出演",
+            "音楽愛好家が集う idyllic な空間",
+            "現地シーンの盛り上がり"
+          ],
+          "tags": [
+            "フェス",
+            "ウズベキスタン",
+            "ワールドミュージック"
+          ],
+          "url": "https://mixmag.net/feature/sublimation-festival-tashkent-uzbekistan-central-asia-electronic-music",
+          "image": null
+        },
+        {
+          "id": "2026-12-29-gear-04",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "Behringer Pro-800の可能性を広げる代替ファームウェアが登場",
+          "summary": "BehringerのPro-800ユーザー向けに、Klaine氏による強力な代替ファームウェアがリリースされました。MPE（多次元ポリフォニック表現）やレイヤー機能に対応し、シンセサイザーのポテンシャルをさらに引き出します。",
+          "takeaway": "Pro-800の機能を劇的に拡張する非公式ファームウェアでシンセがさらにパワフルに。",
+          "keyPoints": [
+            "MPE対応による表現力の向上",
+            "レイヤー機能の追加",
+            "既存ハードのパワーアップ"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "ファームウェア",
+            "音楽機材"
+          ],
+          "url": "https://www.gearnews.com/behringer-pro-800-synth/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2023/04/klaine-pro-8000-T.jpg"
+        },
+        {
+          "id": "2026-12-29-gear-05",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "Behringer Pro VS Miniがv3.0ファームウェアへアップデート",
+          "summary": "Behringerのコンパクトシンセ「Pro VS Mini」がバージョン3.0にアップデート。FM音源機能の追加や新しいエフェクト、オーディオ・オーバー・USBへの対応など、多彩な新機能が盛り込まれています。",
+          "takeaway": "人気コンパクトシンセのPro VS Miniが、FMや新エフェクトを追加する大型アップデートを実施。",
+          "keyPoints": [
+            "FM音源機能の追加",
+            "新規エフェクトの実装",
+            "Audio over USBのサポート"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "アップデート",
+            "機材"
+          ],
+          "url": "https://www.gearnews.com/behringer-pro-vs-mini-update/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2024/12/ProVS3.jpg"
+        },
+        {
+          "id": "2026-12-29-gear-06",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "地図なぞるだけでドラム音生成「Neutone Terra」の魅力",
+          "summary": "東京・中目黒のNeutoneから発売された「Neutone Terra」は、画面上のマップをなぞるだけで直感的にリアルタイムなドラム音を生み出す新感覚のニューラル・ドラム音源です。",
+          "takeaway": "地図のようなマップを直感的に操作して無限のドラムサウンドを作り出す東京発の革新的な音源。",
+          "keyPoints": [
+            "ニューラルネットワークを活用した音源",
+            "マップのクリック・トレース操作",
+            "東京発の注目スタートアップ"
+          ],
+          "tags": [
+            "DTM",
+            "プラグイン",
+            "AI音楽"
+          ],
+          "url": "https://www.dtmstation.com/archives/82986.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/Snap1-4.jpg"
+        },
+        {
+          "id": "2026-12-29-gear-07",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "自分の声から6声コーラスを生み出す「bs-v」",
+          "summary": "人気ソフトシンセ「bs-16i」の開発者が、2年以上の構想を形にした新たなAUv3プラグイン「bs-v」をリリース。鍵盤を弾きながら歌うことで、自分の声をリアルタイムに6声コーラスへと変換します。",
+          "takeaway": "歌声をリアルタイムで多重コーラスに変える、待望の新型プラグインが登場。",
+          "keyPoints": [
+            "自身の声を6声コーラスに変換",
+            "鍵盤演奏と連動したリアルタイム処理",
+            "人気開発者による待望の新作"
+          ],
+          "tags": [
+            "DTM",
+            "ボーカルエフェクト",
+            "プラグイン"
+          ],
+          "url": "https://www.dtmstation.com/archives/82785.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/e035defa8c68f2e3c86ae7ee9db6af21.png"
+        },
+        {
+          "id": "2026-12-29-cars-08",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "新型「エルグランド」で500kmロングドライブ検証",
+          "summary": "プロパイロット2.0や充実した先進装備を搭載した新型「エルグランド」で約500kmのロングドライブを実施。ハンズオフ走行時の快適性や静粛性の高さを徹底チェックしました。",
+          "takeaway": "先進のプロパイロット2.0を備えた新型エルグランドの長距離走行性能と快適性をレポート。",
+          "keyPoints": [
+            "プロパイロット2.0によるハンズオフ走行",
+            "優れた静粛性と乗り心地",
+            "500kmの長距離ドライブテスト"
+          ],
+          "tags": [
+            "自動車",
+            "日産",
+            "試乗記"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2168414.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/414/016.jpg"
+        },
+        {
+          "id": "2026-12-29-cars-09",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "アウディ初の高性能PHEV「RS 5」サーキット試乗",
+          "summary": "アウディ・スポーツ初のプラグインハイブリッドモデルとして投入された新型「RS 5」を、富士スピードウェイのクローズドコースでテスト。そのハイパフォーマンスな実力を余すところなく試しました。",
+          "takeaway": "アウディスポーツ初のPHEV「RS 5」がサーキットで見せた卓越した走行性能。",
+          "keyPoints": [
+            "ブランド初のプラグインハイブリッド",
+            "富士スピードウェイでの限界走行",
+            "ハイパフォーマンスと環境性能の両立"
+          ],
+          "tags": [
+            "アウディ",
+            "PHEV",
+            "スポーツカー"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2166848.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2166/848/024.jpg"
+        },
+        {
+          "id": "2026-12-29-cars-10",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "ヤリス4WD用リフトアップスプリング「マルチロード」",
+          "summary": "SPKのチューハツプラスシリーズから、トヨタ「ヤリス」の4WDモデルの車高をアップし、走行性能と乗り心地を同時に高める新製品スプリング「マルチロード」が発売されました。",
+          "takeaway": "ヤリス4WDの車高を上げて走破性と快適性を高める専用スプリングが登場。",
+          "keyPoints": [
+            "ヤリス4WD専用の車高アップ設計",
+            "走行性能と乗り心地の向上",
+            "手軽な足回りカスタマイズ"
+          ],
+          "tags": [
+            "カスタム",
+            "トヨタ",
+            "パーツ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168559.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/559/001.jpg"
+        },
+        {
+          "id": "2026-12-29-tech-11",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "人間の脳は簡単に拡張できる？「サードサム」の実験結果",
+          "summary": "ロボットのパーツを制御するには通常センサーや脳内チップが必要ですが、ケンブリッジ大学の最新研究により、追加の「第三の親指」を装着した人々が容易に身体の一部として適応できることが判明しました。",
+          "takeaway": "人間はロボットの追加パーツを驚くほど素早く身体の一部として認識できることが研究で判明。",
+          "keyPoints": [
+            "追加の「第三の親指」を使った実験",
+            "脳の柔軟な身体認識能力",
+            "サイボーグ的拡張の可能性"
+          ],
+          "tags": [
+            "ロボット",
+            "脳科学",
+            "先端研究"
+          ],
+          "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+          "image": "https://assets.newatlas.com/dims4/default/12cd228/2147483647/strip/true/crop/9629x5055+0+677/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F61%2Ffa%2Fc2685d6a4ffea226dc225a65abae%2Fthird-thumb-2024-2.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-29-tech-12",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "オプト・インタラプタを用いた20ナノメートル変位の測定",
+          "summary": "高精度な変位センサー開発の難しさは生データの精度ではなく誤差の排除にあります。オプト・インタラプタを活用して驚異的な20ナノメートル単位の微小変位を測定する手法に迫ります。",
+          "takeaway": "",
+          "keyPoints": [
+            "オプト・インタラプタを活用した精密測定",
+            "誤差排除による高精度化の工夫",
+            "メカニカルな変位センサーの仕組み"
+          ],
+          "tags": [
+            "メカニズム",
+            "精密機械",
+            "ハードウェア"
+          ],
+          "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png"
+        },
+        {
+          "id": "2026-12-29-tech-13",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "クアッドコプターとRC飛行機を融合した変形型VTOL機",
+          "summary": "クアッドコプターの垂直離着陸性能と、RC飛行機の効率的な前進飛行を1台に統合した、形状可変型のVTOL（垂直離着陸）機を自作するプロジェクト。それぞれのメリットを犠牲にしない仕組みを実現しています。",
+          "takeaway": "垂直離着陸と効率的な巡航を両立する、変形機構を備えたオープンソースのドローン開発。",
+          "keyPoints": [
+            "クアッドコプターと飛行機のハイブリッド",
+            "飛行中の形状変化メカニズム",
+            "効率的なVTOL飛行の実現"
+          ],
+          "tags": [
+            "ロボット",
+            "メカ",
+            "ドローン"
+          ],
+          "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/shape-changing_quadcopter_ieatgrass_rc_youtube.jpg"
+        },
+        {
+          "id": "2026-12-29-tech-14",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "全地形対応四足歩行ロボットの腕付き最新動画",
+          "summary": "IEEE Spectrumが毎週お届けするロボット動画コーナー。今回は、さまざまな悪路を踏破する全地形対応の四足歩行ロボットにマニピュレーター（腕）が備わった最新のデモ映像を紹介しています。",
+          "takeaway": "悪路走破性に優れた四足歩行ロボットが腕を駆使して作業する最新のロボティクス映像。",
+          "keyPoints": [
+            "全地形対応の四足歩行メカニズム",
+            "アーム（腕）による作業能力の追加",
+            "IEEE Spectrum注目のロボット映像"
+          ],
+          "tags": [
+            "ロボット",
+            "アクチュエータ",
+            "動画"
+          ],
+          "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+          "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68955293&width=1200&height=600&coordinates=0%2C416%2C0%2C417"
+        },
+        {
+          "id": "2026-12-29-gadgets-15",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "バイブコーディングで自分好みのアプリを作れるAI端末「Violet Phone」",
+          "summary": "99ドルのAI端末「Violet Phone」は、独自のVioletOSを搭載し、PC上のAIモデルと連携して自分だけのアプリをバイブコーディングで作成できるデバイスです。通話やSNSはできませんが、無限にアプリを作って楽しめます。",
+          "takeaway": "コーディング不要で好きなアプリを作れる、99ドルのユニークなAI専用端末。",
+          "keyPoints": [
+            "バイブコーディングでアプリを自作",
+            "手頃な99ドルの価格設定",
+            "通話機能等をあえて排した特化型"
+          ],
+          "tags": [
+            "ガジェット",
+            "AI",
+            "スマホ"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-violet-phone-vibe-coding-ai-smartphone/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/5af4047b-76c9-407a-8109-0bbbc97904c3/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-29-gadgets-16",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "カラフルすぎるファーウェイのイヤーカフ型イヤホン新色",
+          "summary": "ファーウェイの人気イヤーカフ型イヤホン「HUAWEI FreeClip 2」に、鮮やかで個性的な新色カラープレイが登場。コーディネートを考えるのが楽しくなるようなポップなデザインが魅力です。",
+          "takeaway": "ファッションに合わせて選べる、カラフルでポップな新型イヤーカフ型イヤホン。",
+          "keyPoints": [
+            "HUAWEI FreeClip 2の新色展開",
+            "ファッション性の高いポップなカラー",
+            "快適なイヤーカフ型デザイン"
+          ],
+          "tags": [
+            "イヤホン",
+            "ガジェット",
+            "ファッション"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-huawei-freeclip-2-color-play/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/330ae4a2-1783-4013-8430-792191b7fc62/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-29-gadgets-17",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "物理ダイヤル付きでMacにもおすすめな薄型キーボード「Keychron B1 Max」",
+          "summary": "Keychron B1 Maxは、薄型軽量デザインに便利な物理ダイヤルを搭載した外付けキーボード。Macユーザーのデスクトップ環境を快適にする優れた機能性とデザイン性を備えています。",
+          "takeaway": "Macユーザーに最適な、薄型軽量ボディと物理ダイヤルを備えた高機能キーボード。",
+          "keyPoints": [
+            "薄型軽量のポータブル設計",
+            "便利な物理ダイヤルを搭載",
+            "Macとの高い親和性"
+          ],
+          "tags": [
+            "キーボード",
+            "Mac",
+            "ガジェット"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-keychron-b1-max-mac-keyboard/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/9d6e9e0a-5bab-4c6f-8cde-0fc42938f044/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-29-gadgets-18",
+          "category": "gadgets",
+          "featured": true,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "クラウドファンディング残りわずか！左右分割キーボード「Keychron Orca echo」",
+          "summary": "7億円以上の資金を集める話題のオールインワン左右分割キーボード「Keychron Orca echo」の通常プロファイル版クラウドファンディングが、いよいよ終了間近。購入を迷っている人は要チェックです。",
+          "takeaway": "7億円超の支援を集める話題の分割キーボードのクラファン終了が間近に迫る。",
+          "keyPoints": [
+            "大ヒットを記録中の左右分割キーボード",
+            "通常プロファイル版のクラファンがまもなく終了",
+            "オールインワンの快適な打鍵環境"
+          ],
+          "tags": [
+            "キーボード",
+            "ガジェット",
+            "クラウドファンディング"
+          ],
+          "url": "https://www.gizmodo.jp/article/3days-left-orca-echo-normal-profile/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/39cb64dc-eeb7-4c16-85fd-052012dc36d0/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-29-travel-19",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "熊本空港の「ラウンジ G」がプライオリティ・パスに対応",
+          "summary": "熊本空港の「ラウンジ G」がコリンソン・グループのプライオリティ・パスに対応しました。当日出発の搭乗券とパスを提示することで、対象者がスムーズに利用できるようになります。",
+          "takeaway": "熊本空港のラウンジGがプライオリティ・パスで利用可能に。",
+          "keyPoints": [
+            "プライオリティ・パスの利用範囲が拡大",
+            "当日出発の搭乗券と提示で利用可能",
+            "熊本空港での待ち時間がより快適に"
+          ],
+          "tags": [
+            "旅行",
+            "空港ラウンジ",
+            "プライオリティパス"
+          ],
+          "url": "https://www.traicy.com/posts/20261229401698/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/KMJ2_01.jpg"
+        },
+        {
+          "id": "2026-12-29-travel-20",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "楽天トラベル「新春SALE」開催、国内ホテル最大30％オフ",
+          "summary": "楽天グループが旅行予約サイト「楽天トラベル」にて「新春SALE」を開催中。国内ホテルが最大30％オフになる割引クーポンなどを多数配布しており、1月20日まで利用可能です。",
+          "takeaway": "国内ホテル最大30％オフなどのお得なクーポンが手に入る楽天トラベルの新春セール。",
+          "keyPoints": [
+            "国内ホテルが最大30％割引",
+            "1月20日までの期間限定開催",
+            "各種お得なクーポンを配布"
+          ],
+          "tags": [
+            "旅行",
+            "ホテル",
+            "セール"
+          ],
+          "url": "https://www.traicy.com/posts/20261229402504/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/rakutentravel-1.jpg"
+        },
+        {
+          "id": "2026-12-29-lifehack-21",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "パナソニックの全自動コーヒーメーカーで叶える二刀流の朝",
+          "summary": "平日はパナソニックの全自動コーヒーメーカーで効率よく淹れ、休日はハンドドリップでじっくり楽しむ。コーヒーメーカーの導入によって朝のルーティンが豊かに広がったライフスタイル術。",
+          "takeaway": "全自動マシンとハンドドリップを使い分けることで朝のコーヒー生活がより豊かに。",
+          "keyPoints": [
+            "平日は全自動マシンで時短と効率化",
+            "休日はこだわりのハンドドリップ",
+            "毎日のコーヒー習慣を充実させるコツ"
+          ],
+          "tags": [
+            "ライフハック",
+            "コーヒー",
+            "暮らし"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-panasonic-automatic-coffee-maker-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/06/f9725cea-6a6c-4790-b979-b176f44d3c15/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-29-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "水もオイル補充も不要なパワフルアロマディフューザー",
+          "summary": "「The Shine Mist」は、水を使わずにアロマオイルをミスト化して空間に届けるスマートディフューザー。独自の真空ミスト方式により、最大約132平方メートルの広範囲に対応します。",
+          "takeaway": "水や頻繁な補充がいらず、広い空間に香りを届ける画期的なスマートアロマディフューザー。",
+          "keyPoints": [
+            "水を使わない独自の真空ミスト方式",
+            "最大約132㎡の広範囲に対応",
+            "メンテナンスの手間を大幅軽減"
+          ],
+          "tags": [
+            "ライフハック",
+            "インテリア",
+            "ガジェット"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-costorypo-shinemist-review1-1016336738/",
+          "image": "https://media.loom-app.com/loom/2026/12/24/46e01912-c952-4fa0-91c7-b02938d2190c/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "generatedAt": "2026-12-28 11:06 JST",
       "overview": "音楽機材から最新メカトロニクス、話題のガジェットまで幅広い最新トピックをお届けします。年末年始を彩る充実のラインナップで、知的好奇心を刺激する情報が満載です。",
