@@ -1,6 +1,421 @@
 {
   "digests": [
     {
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30 11:40 JST",
+      "overview": "2026-12-30の国内外7ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、ガジェット、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。",
+      "articles": [
+        {
+          "id": "2026-12-30-techno-01",
+          "category": "techno",
+          "featured": true,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "ペドロ・サンパイオはブラジルの混乱を世界にもたらしている",
+          "summary": "歴史的な NFL ハーフタイム ショーの後、リオの DJ 兼プロデューサーが、バイレ ファンクの「デスパシート」を作るためにメインストリームを受け入れる理由を説明",
+          "takeaway": "歴史的な NFL ハーフタイム ショーの後、リオの DJ 兼プロデューサーが、バイレ ファンクの「デスパシート」を作るためにメインストリームを受け入れる理由を説明。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/feature/pedro-sampaio-interview-brazilian-baile-funk-chaos",
+          "image": null
+        },
+        {
+          "id": "2026-12-30-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "DJ Mag",
+          "title": "トゥモローランド・タイランドは2027年に2週間にわたって開催される可能性があると報告書が発表",
+          "summary": "<div class=\"clearfix text-formatted field field--name-field-standfirst field--type-text-long field--label-hidden field__item\"><p>政府関係者は観光を促進し、国内での長期滞在を生み出すためにイベントの延長を奨励しています</p> </div>",
+          "takeaway": "DJ Mag 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "DJ",
+            "ダンスミュージック"
+          ],
+          "url": "https://djmag.com/news/tomorrowland-thailand-could-take-place-across-two-weeks-2027-report-says",
+          "image": null
+        },
+        {
+          "id": "2026-12-30-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "ジル・スコットは生々しい、対決的な復帰を果たした",
+          "summary": "ジル・スコットは、自分の新しい時代は「個人的な革命」であると宣言しましたが、彼女はそれをすぐに理解できるとは期待していません",
+          "takeaway": "ジル・スコットは、自分の新しい時代は「個人的な革命」であると宣言しましたが、彼女はそれをすぐに理解できるとは期待していません。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/feature/jill-scott-interview-to-whom-this-may-concern",
+          "image": null
+        },
+        {
+          "id": "2026-12-30-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "AudioKit Pro Super 808 Drums: iOS および macOS 用の TR-808 エミュレーション",
+          "summary": "AudioKit Pro Super 808 Drums は、iPhone や iPad に楽しく高品質な TR-808 エミュレーションを提供し、外出先でも使用できるようにします。ボーナスとして macOS バージョンも含まれています。 Matthew Fecher 氏、優れた AudioKit の開発者",
+          "takeaway": "Synth Anatomy 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "シンセ",
+            "電子楽器"
+          ],
+          "url": "https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/AudioKit-Pro-Super-808-Drums.jpg"
+        },
+        {
+          "id": "2026-12-30-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "スペック表だけではわからない、オーディオインターフェイス選びの新常識",
+          "summary": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。ただ、いざ選ぼうとすると、1万円台のエントリー機から10万円を超えるプロ向け機まで、さまざまな製品が並んでいて、何を基準に選べばいいのか迷っ [&#8230;]",
+          "takeaway": "DTMを始めるとき、最初に手に入れる機材の代表がオーディオインターフェイスです。",
+          "keyPoints": [],
+          "tags": [
+            "DTM",
+            "制作機材"
+          ],
+          "url": "https://www.dtmstation.com/archives/82957.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/DSC_9104.jpg"
+        },
+        {
+          "id": "2026-12-30-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "AV Watch",
+          "title": "【年末特別企画】2026年AV Watchニュース記事 年間アクセスランキング",
+          "summary": "2026年1月1日から12月27日までの期間を対象に、アクセスを多く集めたニュース記事ランキングを掲載する。",
+          "takeaway": "2026年1月1日から12月27日までの期間を対象に、アクセスを多く集めたニュース記事ランキングを掲載する。",
+          "keyPoints": [],
+          "tags": [
+            "オーディオ",
+            "音響機材"
+          ],
+          "url": "https://av.watch.impress.co.jp/docs/topic/nenmatu/2168524.html",
+          "image": "https://av.watch.impress.co.jp/img/avw/list/2168/524/best.jpg"
+        },
+        {
+          "id": "2026-12-30-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "TAL サンプラー v5: マルチサンプラー プラグインが無料のメジャー アップデートを取得",
+          "summary": "Togu Audio Line は、macOS、Linux、Windows 用のマルチサンプラー プラグインの無料メジャー アップデートである TAL Sampler v5 をリリースしました。 Kontakt は、市場で最も広く使用されているサンプラー プラグインの 1 つです。",
+          "takeaway": "Synth Anatomy 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "シンセ",
+            "電子楽器"
+          ],
+          "url": "https://synthanatomy.com/2026/12/tal-sampler-v5-multi-sampler-plugin-gets-free-major-update.html",
+          "image": null
+        },
+        {
+          "id": "2026-12-30-cars-01",
+          "category": "cars",
+          "featured": true,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "海の上でもレクサスらしさ全開！ 進化した12億円のラグジュアリーヨット「LY680」は何がすごい？",
+          "summary": "レクサスのラグジュアリーヨット「LY680」をご存じだろうか？ LY680は単なる高級な船ではない。クルマづくりで培ってきたデザインや品質へのこだわりを、海の上で過ごす時間へと広げた、レクサスの新しい挑戦だ。",
+          "takeaway": "レクサスのラグジュアリーヨット「LY680」をご存じだろうか？ LY680は単なる高級な船ではない。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2167092.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/092/001.jpg"
+        },
+        {
+          "id": "2026-12-30-cars-02",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Response",
+          "title": "高音を担当する「ツイーター」はどこに付けるのが正解？［カーオーディオ・今さら聞けない素朴な疑問］ Part1「スピーカー編」",
+          "summary": "Response が報じた最新ニュースです。詳しい内容は元記事から確認できます。",
+          "takeaway": "Response が報じた最新ニュースです。",
+          "keyPoints": [],
+          "tags": [
+            "自動車",
+            "モビリティ"
+          ],
+          "url": "http://response.jp/article/2026/12/30/420870.html",
+          "image": "https://response.jp/imgs/ogp_f/2274892.jpg"
+        },
+        {
+          "id": "2026-12-30-cars-03",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "「ロードスター」新グレード「PS」初試乗 マツダがコツコツと磨き上げてきたピュアスポーツの進化とは？",
+          "summary": "登場からおよそ11年。マツダのロードスターがまたしても改良を行なった。スポーツカーが時代に取り残されないように走りを磨き続ける姿は度々見ているが、今回のロードスターは法規対応が主な目的だ。けれども、法規対応するのであれば走りも磨いてしまおうというのがロードスター流だ。",
+          "takeaway": "Car Watch 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2168450.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/450/012.jpg"
+        },
+        {
+          "id": "2026-12-30-tech-01",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "ロボットは、GPS を使用せずに周囲を見回すだけで自分の位置を正確に特定できるようになりました",
+          "summary": "航空地図だけを持って見知らぬ街の真ん中に落ちたとしても、多くの人は数分以内に自分がどこにいるのかを把握できます。科学者たちは現在、ロボットにこの能力を与えています。",
+          "takeaway": "航空地図だけを持って見知らぬ街の真ん中に落ちたとしても、多くの人は数分以内に自分がどこにいるのかを把握できます。",
+          "keyPoints": [],
+          "tags": [
+            "ロボティクス",
+            "メカ・機構"
+          ],
+          "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
+          "image": "https://assets.newatlas.com/dims4/default/3562c0c/2147483647/strip/true/crop/3000x1575+0+213/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F30%2F349df9ca418ea57fb887abeb69f8%2Fmit-meridian-01-press.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-30-tech-02",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "40c3: 鍵開けにおける重要な知識",
+          "summary": "[キャメロン]、[mh]、[レイ] が私たちを 3 か所の鍵開けの最新技術を紹介するツアーに連れて行ってくれました。もし興味があるなら、ぜひこの講演を聞いてみてください。",
+          "takeaway": "[キャメロン]、[mh]、[レイ] が私たちを 3 か所の鍵開けの最新技術を紹介するツアーに連れて行ってくれました。",
+          "keyPoints": [],
+          "tags": [
+            "DIYメカ",
+            "機構設計"
+          ],
+          "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png"
+        },
+        {
+          "id": "2026-12-30-tech-03",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "ロボット宅配業者が街頭に登場し、手数料無料で配達可能に",
+          "summary": "モビリティ関連のスタートアップ企業が、これまで街路を転がっていたどのフォームファクターとも異なるロボットを使って、ラストワンマイルの配送に取り組もうとしている。また、テイクアウトの注文を安くすることも約束されています。",
+          "takeaway": "モビリティ関連のスタートアップ企業が、これまで街路を転がっていたどのフォームファクターとも異なるロボットを使って、ラストワンマイルの配送に取り組もうとしている。",
+          "keyPoints": [],
+          "tags": [
+            "ロボティクス",
+            "メカ・機構"
+          ],
+          "url": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
+          "image": "https://assets.newatlas.com/dims4/default/7112631/2147483647/strip/true/crop/1200x630+0+85/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F8d%2F21%2Fdafc7b4f4fc2941a2e95b2e2c9e5%2Fthese-shrunken-segways-are-actually-delivery-robots-from-sf-based-hyprlabs.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-30-tech-04",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "電子レンジのポップコーンの破裂を確実に検出する方法",
+          "summary": "電子レンジ用ポップコーンを理想的に作る鍵は、いつやめるかを知ることです。過熱の危険を冒さずにプロセスを可能な限り完了させることが目的です。 …",
+          "takeaway": "電子レンジ用ポップコーンを理想的に作る鍵は、いつやめるかを知ることです。",
+          "keyPoints": [],
+          "tags": [
+            "DIYメカ",
+            "機構設計"
+          ],
+          "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png"
+        },
+        {
+          "id": "2026-12-30-gadgets-01",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "厨二心くすぐる「装備品」。腕時計が見えるリストウォーマーが都会の冬に重宝した",
+          "summary": "ウォッチウィンドウ付き指先を自由にしたまま手首を温めるアイテム、Teton Bros.のOCTA Fleece Wrist Gaiterをレビュー。",
+          "takeaway": "ウォッチウィンドウ付き指先を自由にしたまま手首を温めるアイテム、Teton Bros.のOCTA Fleece Wrist Gaiterをレビュー。",
+          "keyPoints": [],
+          "tags": [
+            "ガジェット",
+            "最新ギア"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-octa-fleece-wrist-gaiter-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/29/2f806d88-99e5-4740-a91d-ab35cdff17af/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-30-gadgets-02",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "2万円以上の割引で3万円台！RyzenとN150のミニPC、Amazonでセール中 [Sponsored]",
+          "summary": "Amazonにおいて、NiPoGiのミニPC 2機種が大きな値引きとなっている。Intel N150を搭載するNiPoGi「E2」は、 直近価格からの値引きとクーポンコード「2FCKWK60」の適用で、計2万6,000円引きの3万2,998円 にて購入できる。コードは決済時に使用可能。期限は2027年1月6日まで。",
+          "takeaway": "Amazonにおいて、NiPoGiのミニPC 2機種が大きな値引きとなっている。",
+          "keyPoints": [],
+          "tags": [
+            "PC周辺機器",
+            "ガジェット"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/topic/special/2167938.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2167/938/01.jpg"
+        },
+        {
+          "id": "2026-12-30-gadgets-03",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "えっ、来年のiPhoneはさらにデカくなるかもって…マジ？",
+          "summary": "リーカーのFixed Focus Digitalによると、来年登場するiPhone 20 Proシリーズはバッテリー容量の増加に伴い端末の横幅が広がる可能性があるとのこと。これ以上大きくなったら、片手で持てるかな？",
+          "takeaway": "リーカーのFixed Focus Digitalによると、来年登場するiPhone 20 Proシリーズはバッテリー容量の増加に伴い端末の横幅が広がる可能性があるとのこと。",
+          "keyPoints": [],
+          "tags": [
+            "ガジェット",
+            "最新ギア"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
+          "image": "https://media.loom-app.com/loom/2026/12/29/756a4e8e-9989-4872-b533-84c8114f2b73/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-30-gadgets-04",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点",
+          "summary": "さまざまな意味でAIが社会に大きな影響を与え、話題を振りまいた2026年だが、そうした中で注目されたものの1つに、AIが自律的に行動してユーザーが指示した目的を達成してくれる、「AIエージェント」がある。以前より注目が高まっていたAIエージェントだが、その注目と人気を一気に高めたのは、やはりMetaの「Muse」ではないだろうか。",
+          "takeaway": "PC Watch 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "PC周辺機器",
+            "ガジェット"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2168/735/pcw20261224_1.jpg"
+        },
+        {
+          "id": "2026-12-30-travel-01",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "JTA、沖縄/那覇〜台北/桃園線の軽食を一新 スーパー「ユニオン」とコラボ",
+          "summary": "日本トランスオーシャン航空（JTA）は2027年1月1日から、沖縄/那覇〜台北/桃園線の軽食メニューを一新する。沖縄県内の食品メーカーと連携したメニューを提供する取り組みの第4弾となる。 プレミアムエコノミークラスでは「 投稿 JTA、沖縄/那覇〜台北/桃園線の軽食を一新 スーパー「ユニオン」とコラボ は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "日本トランスオーシャン航空（JTA）は2027年1月1日から、沖縄/那覇〜台北/桃園線の軽食メニューを一新する。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20261230402590/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/NU_imflightmeal.jpg"
+        },
+        {
+          "id": "2026-12-30-travel-02",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "「THE ALPS HOTEL HAKUBA」、12月15日開業 白馬乗鞍温泉スキー場直結",
+          "summary": "Plan・Do・Seeは、「THE ALPS HOTEL HAKUBA」を12月15日に開業した。 客室はツイン、ダブル、バンクベッドを備えた客室、和洋室など10タイプ全159室を設けた。100平米の「アルプススイート」 投稿 「THE ALPS HOTEL HAKUBA」、12月15日開業 白馬乗鞍温泉スキー場直結 は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "Plan・Do・Seeは、「THE ALPS HOTEL HAKUBA」を12月15日に開業した。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20261230401758/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/s-main-15.jpg"
+        },
+        {
+          "id": "2026-12-30-travel-03",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "「スマイルホテル千葉勝田台」、12月15日リブランドオープン 千葉県初出店",
+          "summary": "ホスピタリティオペレーションズは、「スマイルホテル千葉勝田台」を12月15日にリブランドオープンした。 旧ホテル ドエル。建物は地上8階建て。客室はシングルルーム83室、ダブルルーム2室、スタンダードツインルーム7室、ビ 投稿 「スマイルホテル千葉勝田台」、12月15日リブランドオープン 千葉県初出店 は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "ホスピタリティオペレーションズは、「スマイルホテル千葉勝田台」を12月15日にリブランドオープンした。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20261230388881/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/11/uu.jpg"
+        },
+        {
+          "id": "2026-12-30-lifehack-01",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "2027年は頑張りすぎない。行動科学に学ぶ、無理なく続ける5つの習慣術",
+          "summary": "三日坊主は意志の弱さではなく「戦略不足」が原因。行動科学者ケイティ・ミルクマン氏が解説する、フレッシュ・スタート効果やテンプテーション・バンドリングなど、脳のクセを味方につけて無理なく良い習慣を身につける5つの科学的アプローチを紹介します。",
+          "takeaway": "三日坊主は意志の弱さではなく「戦略不足」が原因。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-steps-to-finally-making-changes-in-your-life/",
+          "image": "https://media.loom-app.com/loom/2025/01/10/aa041000-75ec-4ac7-b99d-bd98985f6bee/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-30-lifehack-02",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "音もデザインもよくて、充電はたまにでいい。そんな欲張りな願いを叶えてくれたのは、HUAWEIでした",
+          "summary": "HUAWEIの完全ワイヤレスイヤホン「FreeBuds SE 5 MAX」は1万円以下でありながら最大80時間の長時間再生や最大52dBのノイズキャンセリングを備え、日常の充電の手間や妥協を解消する。",
+          "takeaway": "Lifehacker Japan 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-huawei-freebuds-se-5-max-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/100799f1-d123-45dd-bc0f-49024b0d7657/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-30-lifehack-03",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "親はiPhone、子はAndroid。3年間使ってわかった「OSが違っても案外困らない」理由",
+          "summary": "親はiPhone、長男はAndroid、次男はiPhone。子どものスマホ選びでOSを統一しなかった理由とは？ Googleの「ファミリー リンク」を使った見守りや、3年間使って感じたメリット、気になったことを紹介します。",
+          "takeaway": "親はiPhone、長男はAndroid、次男はiPhone。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-kids-android-iphone-family-link/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/58e26f16-0f03-4802-b8fa-2b01dbabe0fa/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "generatedAt": "2026-12-29 13:12 JST",
       "overview": "テクノロジーや音楽機材、最新ガジェットからライフハックまで、毎日の生活を豊かにする注目ニュースをバランスよくお届けします。",
