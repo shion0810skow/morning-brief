@@ -1,6 +1,475 @@
 {
   "digests": [
     {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31 11:37 JST",
+      "overview": "本日の朝刊では、最新の音楽機材やメカ・機構系ロボット技術、注目のガジェットからライフハックまで、厳選した22件のトピックをお届けします。",
+      "articles": [
+        {
+          "id": "2026-12-31-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "あらゆる予算に最適なベストコンボアンプ：オレンジやマーシャルなど8選",
+          "summary": "自宅練習からリハーサル、ライブまで幅広く対応する2027年おすすめのコンボアンプを厳選紹介。定番ブランドの人気モデルの特徴を分かりやすく解説します。",
+          "takeaway": "自宅からステージまでマルチに活躍するコンボアンプの最新おすすめモデル8選。",
+          "keyPoints": [
+            "自宅練習とライブの両方に対応",
+            "OrangeやMarshallなどの人気モデルを網羅"
+          ],
+          "tags": [
+            "ギター",
+            "アンプ",
+            "機材"
+          ],
+          "url": "https://www.gearnews.com/best-combo-amp-for-every-budget-guitar-1/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2025/05/BestComboAmp.jpg"
+        },
+        {
+          "id": "2026-12-31-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "2026年ベストセラー・シンセサイザー特集！",
+          "summary": "2026年に最も売れたシンセサイザーのランキングを公開。定番モデルから意外なヒット作まで、今年の音楽シーンを賑わえた機材を振り返ります。",
+          "takeaway": "2026年の音楽制作シーンを彩ったベストセラーシンセを一挙紹介。",
+          "keyPoints": [
+            "2026年の売れ筋シンセを分析",
+            "意外なモデルのランクインにも注目"
+          ],
+          "tags": [
+            "シンセサイザー",
+            "DTM",
+            "機材"
+          ],
+          "url": "https://www.gearnews.com/the-best-selling-synths-of-2026/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/best_selling_2026.jpg"
+        },
+        {
+          "id": "2026-12-31-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "今年のベストDTM機材はどれだ!? Rock oN AWARD 2027投票受付中",
+          "summary": "149製品の中から1年を代表するDTM・レコーディング機材を決める恒例の投票イベントが開催中。レビュー投稿でポイントがもらえるキャンペーンも実施されています。",
+          "takeaway": "149製品から今年のNo.1DTM機材を選ぶ投票企画がスタート。",
+          "keyPoints": [
+            "今年注目のDTM機材が出揃う",
+            "レビュー投稿で最大1500円分のポイントを獲得可能"
+          ],
+          "tags": [
+            "DTM",
+            "音楽制作",
+            "オーディオ"
+          ],
+          "url": "https://www.dtmstation.com/archives/83034.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/raon2027_01_top.png"
+        },
+        {
+          "id": "2026-12-31-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "10万円台の手のひらサイズPCでソフトシンセ200基が稼働！GEEKOM IT13 Max検証",
+          "summary": "Intel Core Ultra 9を搭載したGEEKOMのミニPC「IT13 Max」の実力をCubaseで検証。大量のソフトシンセを同時に鳴らせる高い処理能力を解説します。",
+          "takeaway": "コンパクトながら圧倒的なパワーを持つIntel搭載ミニPCの実力を検証。",
+          "keyPoints": [
+            "Core Ultra 9搭載のパワフルなミニPC",
+            "Cubaseでソフトシンセ200基の同時駆動を確認"
+          ],
+          "tags": [
+            "PC",
+            "DTM",
+            "ガジェット"
+          ],
+          "url": "https://www.dtmstation.com/archives/82923.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/DSC_9079.jpg"
+        },
+        {
+          "id": "2026-12-31-tech-05",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "家事をサポートする2万ドルの家庭用ロボット執事",
+          "summary": "産業用が中心だったロボット市場において、家庭での日常的な家事を手伝う新型ロボットが登場。未来のスマートホームを担う注目の存在です。",
+          "takeaway": "2万ドルで家庭の雑務をこなす新しいロボット執事の登場。",
+          "keyPoints": [
+            "家庭用ロボットの市場参入が進展",
+            "日常の雑務を自動でサポート"
+          ],
+          "tags": [
+            "ロボット",
+            "AI",
+            "テクノロジー"
+          ],
+          "url": "https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/",
+          "image": "https://assets.newatlas.com/dims4/default/cfbd328/2147483647/strip/true/crop/2160x1134+0+153/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F22%2Ff3%2F993d00754338970baedd7f559378%2Fhero-kitchen.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-31-tech-06",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "自己治癒ならぬ自己成長？人工の血を使って新しいセンサーを「成長」させる蛾型ロボット",
+          "summary": "工場出荷時のパーツに依存せず、必要なセンサーを自分で追加できる蛾型のロボットが開発されました。人工血液中の化学物質を利用してセンサーを生成します。",
+          "takeaway": "人工の血を使い、自ら新しいセンサーを成長させる画期的な蛾型ロボット。",
+          "keyPoints": [
+            "人工血液の化学反応を利用してセンサーを拡張",
+            "ロボットの自己適応能力における新たなアプローチ"
+          ],
+          "tags": [
+            "ロボット",
+            "メカ",
+            "先端研究"
+          ],
+          "url": "https://newatlas.com/robotics/tartu-iit-robot-moth-artificial-blood-uv-sensor/",
+          "image": "https://assets.newatlas.com/dims4/default/3c4528b/2147483647/strip/true/crop/2417x1269+231+0/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2Fcc%2F4a%2F4acd235442af8a74baa0b5d94f47%2Frobot-moth-gained-an-e-2.jpg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-31-tech-07",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "New Atlas Robotics",
+          "title": "跳躍と飛行をこなす、全地形対応型ロボットがさらに進化",
+          "summary": "人間がアクセス困難な場所へ到達するため、水中移動や狭い隙間のクロールなど多彩な移動手段を持つロボットがアップデート。さらなる全地形対応力を獲得しました。",
+          "takeaway": "あらゆる地形への適応力を高めた、跳躍・飛行可能な最新ロボット。",
+          "keyPoints": [
+            "難所にアクセスするための高度な移動機構",
+            "跳躍と飛行を組み合わせた柔軟な運用"
+          ],
+          "tags": [
+            "ロボット",
+            "メカ",
+            "テクノロジー"
+          ],
+          "url": "https://newatlas.com/robotics/hopcopter-hopping-robot-flexible-foot-pad/",
+          "image": "https://assets.newatlas.com/dims4/default/465906c/2147483647/strip/true/crop/1310x688+0+93/resize/1200x630!/quality/85/?url=https%3A%2F%2Fnewatlas-brightspot.s3.ap-southeast-2.amazonaws.com%2F77%2Fb2%2F83fdf180445aa8c1210047983576%2Fhopcopter-6-1500x1000.jpeg&na.image_optimisation=0"
+        },
+        {
+          "id": "2026-12-31-gadgets-08",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "シースルーでも光らない？Nothingの低価格スマホ「Phone (4c)」が登場",
+          "summary": "Nothingがインドで発売する新モデル「Phone (4c)」は、お馴染みのシースルーデザインやGlyphライトを非搭載に変更。6.7インチ画面を備えた手頃な価格帯のモデルです。",
+          "takeaway": "デザインを一新し、コストパフォーマンスを追求したNothingの新型スマホ。",
+          "keyPoints": [
+            "シースルーデザインやGlyphライトをあえて非採用",
+            "Dimensity 6300を搭載したエントリー向けモデル"
+          ],
+          "tags": [
+            "スマートフォン",
+            "ガジェット",
+            "Nothing"
+          ],
+          "url": "https://www.gizmodo.jp/article/nothing-phone-4c/",
+          "image": "https://media.loom-app.com/loom/2026/12/30/f0558dc9-0154-493e-b0ee-d7b36466fe6a/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-31-gadgets-09",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "アプリも登録も不要、ブラウザで国産ヒューマノイドロボットを動かせるデモが公開",
+          "summary": "東京大学発のスタートアップによる国産ヒューマノイド「N」の動作を、ブラウザ上で直接体験できるデモが公開。2027年夏の量産化に向けた動きが進んでいます。",
+          "takeaway": "ブラウザから手軽に操作を試せる、東大発の国産ヒューマノイドロボットデモ。",
+          "keyPoints": [
+            "専用アプリやアカウント登録なしでブラウザから操作可能",
+            "2027年夏の量産化と国内工場での製造に向け協議中"
+          ],
+          "tags": [
+            "ロボット",
+            "ガジェット",
+            "AI"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-highlanders-humanoid-browser-demo/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/3696505a-834d-4188-8406-1060b9883903/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-31-gadgets-10",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "オープンイヤー型なのに優れた低音を実現、Nothing「Ear (open)」の魅力",
+          "summary": "耳をふさがないオープンイヤー型のワイヤレスイヤホンでありながら、豊かな低音と優れたデザイン性を両立しているNothing「Ear (open)」のレビュー。",
+          "takeaway": "音質とデザインを高いレベルで両立したNothingのオープンイヤー型イヤホン。",
+          "keyPoints": [
+            "耳を圧迫しない快適な装着感",
+            "オープンイヤー型としては十分な低音再生能力"
+          ],
+          "tags": [
+            "イヤホン",
+            "ガジェット",
+            "オーディオ"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-nothing-ear-open-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/30/7d514821-72b8-40a6-a0d6-8003cdd0d546/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-31-gadgets-11",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "約40gの超軽量設計、レトロなルックスが魅力のワイヤレスヘッドホン「final PORTA」",
+          "summary": "80年代風のデザインと約40gという驚異的な軽さが特徴のfinal製ワイヤレスヘッドホン。自宅でのBGM鑑賞やデザイン重視のユーザーに最適な一台です。",
+          "takeaway": "つけていることを忘れるほどの軽さとレトロデザインが魅力のヘッドホン。",
+          "keyPoints": [
+            "約40gの圧倒的な軽さとレトロな外観",
+            "自宅でのカジュアルな音楽リスニングに最適"
+          ],
+          "tags": [
+            "ヘッドホン",
+            "ガジェット",
+            "final"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-final-porta-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/f5daa8e2-4953-4c32-9d9c-0990ddb063e3/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2026-12-31-cars-12",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "フロント周りを30kg軽量化！日産「フェアレディZ」マイナーチェンジモデルの進化点",
+          "summary": "27モデルイヤーで大幅な改良が施されたフェアレディZ。ニスモ仕様への6速MT追加やGT-R譲りのローター採用により、大幅な軽量化と対話性の高い走りを実現しています。",
+          "takeaway": "徹底的な軽量化と足まわりの見直しで走行性能と対話性を高めたフェアレディZ。",
+          "keyPoints": [
+            "ニスモ仕様に待望の6速MTモデルを追加",
+            "フロント周りの30kg軽量化と専用セッティング"
+          ],
+          "tags": [
+            "クルマ",
+            "日産",
+            "スポーツカー"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2167688.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/688/022.jpg"
+        },
+        {
+          "id": "2026-12-31-cars-13",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "最新シビックTYPE Rのカスタムトレンドが終結、Honda All Type R World Meetingレポート",
+          "summary": "歴代TYPE Rのオーナーが集うイベントにて、多数のパーツメーカーやチューニングショップが出展。シビックTYPE Rの最新カスタマイズ動向をチェック。",
+          "takeaway": "ファン待望のイベントで公開された最新のシビックTYPE Rカスタム事情。",
+          "keyPoints": [
+            "多数のショップによる最新パーツの出展",
+            "オーナー同士の交流とカスタム情報の共有"
+          ],
+          "tags": [
+            "クルマ",
+            "ホンダ",
+            "チューニング"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2150902.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2150/902/097.jpg"
+        },
+        {
+          "id": "2026-12-31-cars-14",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "小林可夢偉が熱烈プレゼン、パイオニアの空間オーディオ対応ディスプレイオーディオ",
+          "summary": "レーシングドライバーの小林可夢偉さんと松田次生さんが、パイオニアのフラグシップ・ディスプレイオーディオ「DMH-SF1000」の魅力を紹介する動画が公開中。",
+          "takeaway": "プロドライバーがカロッツェリアの最新オーディオシステムを徹底解説。",
+          "keyPoints": [
+            "空間オーディオ技術を搭載した「DMH-SF1000」",
+            "話題の光るスピーカー「TS-X40」も合わせて紹介"
+          ],
+          "tags": [
+            "カー用品",
+            "オーディオ",
+            "クルマ"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2168368.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/368/001.jpg"
+        },
+        {
+          "id": "2026-12-31-travel-15",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "LOTポーランド航空、ボーイング737-800型機が約10年の歴史に幕を下ろし退役",
+          "summary": "LOTポーランド航空が運航してきたボーイング737-800型機がラストフライトを終え、約10年の歴史と732万人の輸送実績を残して引退しました。",
+          "takeaway": "LOTポーランド航空のB737-800型機が運航終了、多くの乗客を乗せ退役へ。",
+          "keyPoints": [
+            "12月27日のフライトをもって全機退役",
+            "約10年間で730万人以上を安全に輸送"
+          ],
+          "tags": [
+            "航空",
+            "旅行",
+            "飛行機"
+          ],
+          "url": "https://www.traicy.com/posts/20261231402718/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/LO_737-800_official.jpg"
+        },
+        {
+          "id": "2026-12-31-travel-16",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "エアキャップとエア・ヨーロッパ、A350-900を最大17機調達する合弁会社を設立",
+          "summary": "航空機リース大手のエアキャップとエア・ヨーロッパが手を組み、エアバスA350-900型機を最大17機調達する新会社を立ち上げます。",
+          "takeaway": "エアバスA350-900の調達・運用に向けた新たな合弁会社が誕生。",
+          "keyPoints": [
+            "最大17機のA350-900型機を確保",
+            "2026年から順次機材が引き渡し予定"
+          ],
+          "tags": [
+            "航空",
+            "旅行",
+            "ビジネス"
+          ],
+          "url": "https://www.traicy.com/posts/20261231402734/",
+          "image": "https://www.traicy.com/wp-content/uploads/2025/11/air_europa_a350-900.jpg"
+        },
+        {
+          "id": "2026-12-31-travel-17",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "「雅叙園東京 LXRホテルズ＆リゾーツ」が12月3日に堂々開業",
+          "summary": "伝統ある雅叙園東京が、ヒルトンのラグジュアリーブランド「LXRホテルズ＆リゾーツ」としてリニューアル開業。こだわりの改装を経た上質な客室を提供します。",
+          "takeaway": "雅叙園東京がLXRブランドとして新たに生まれ変わり、開業を迎える。",
+          "keyPoints": [
+            "全60室のうち主要ルームをリフレッシュ",
+            "ラグジュアリーな宿泊体験を提供"
+          ],
+          "tags": [
+            "ホテル",
+            "旅行",
+            "ライフスタイル"
+          ],
+          "url": "https://www.traicy.com/posts/20261231387965/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/11/s-main-13.jpg"
+        },
+        {
+          "id": "2026-12-31-lifehack-18",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "バケツ1杯の水で軽自動車を洗車！パワフルなコードレス高圧洗浄機レビュー",
+          "summary": "準備や片付けが簡単で、バケツ1杯の水だけで軽自動車1台を丸洗いできるコードレスミニ高圧洗浄機「ECX」の使用感をレビュー。面倒だった掃除が手軽に。",
+          "takeaway": "水と準備のハードルを下げ、手軽に洗車できるコードレス高圧洗浄機。",
+          "keyPoints": [
+            "バケツ1杯の水だけで車1台を洗浄可能",
+            "コードレス設計でどこでも手軽に使える"
+          ],
+          "tags": [
+            "ライフハック",
+            "掃除",
+            "便利グッズ"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-costorypo-ecx-review1-1231238920/",
+          "image": "https://media.loom-app.com/loom/2026/12/17/c42648aa-3050-4542-9467-5216df541f99/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-31-lifehack-19",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "毎日使うイヤホンの汚れをごっそり落とす、ペン型お掃除キットの大掃除活用法",
+          "summary": "イヤホンや充電ケースの細かな隙間に溜まった汚れを綺麗に掃除できる、ペン型クリーニングツールを使った簡単メンテナンス術。",
+          "takeaway": "ペン型ツールを活用して、毎日使うイヤホンを隅々まで清潔に保つ方法。",
+          "keyPoints": [
+            "108×12mmのコンパクトなペン型デザイン",
+            "充電ケースやイヤホンの微細な汚れを簡単除去"
+          ],
+          "tags": [
+            "ライフハック",
+            "ガジェット",
+            "メンテナンス"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-amazon-ugreen-earphonecleaningkit/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/d5baa425-a79e-4dcd-bb95-58da237f2f6a/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-31-lifehack-20",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "ケーブルをつないで1時間放置で完了、iPhoneからAndroidへの乗り換え手順",
+          "summary": "実際にiPhoneからAndroid端末へとデータを移行した経験をもとに、気になるデータ移行や初期設定の手順を分かりやすくQ&A形式で解説します。",
+          "takeaway": "ケーブル接続でスムーズに完了する、最新のスマホ乗り換え手順とコツ。",
+          "keyPoints": [
+            "データ移行はケーブルをつないで放置するだけ",
+            "SIM設定や移行時のポイントをFAQ形式で紹介"
+          ],
+          "tags": [
+            "ライフハック",
+            "スマートフォン",
+            "ガジェット"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-how-to-switch-to-android/",
+          "image": "https://media.loom-app.com/loom/2026/12/21/de177db4-2fda-4852-b301-763238eb5536/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-31-lifehack-21",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "山崎実業の収納アイテムを1年間導入し続けたら、家事と育児の環境が劇的に変わった話",
+          "summary": "調味料ラックや伸縮レンジラックなど、1年間で取り入れた山崎実業の人気アイテム6点が、日々の暮らしや仕事スペースに与えた便利な変化をレビュー。",
+          "takeaway": "山崎実業の便利アイテムで家事や仕事の空間を快適にアップデート。",
+          "keyPoints": [
+            "隠せる収納や伸縮ラックでスペースを有効活用",
+            "日々の家事や育児の効率がアップ"
+          ],
+          "tags": [
+            "ライフハック",
+            "収納",
+            "インテリア"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-yamazakijitsugyou-lifestyle-items/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/bc63d9ca-3e8d-477a-a737-59864572454e/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2026-12-31-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "圧迫感を抑えたセミインイヤー型、ハイレゾ対応のXiaomiワイヤレスイヤホンがセール中",
+          "summary": "片耳約4.4gの軽さと快適な装着感に加え、ハイレゾ音源や360度空間オーディオに対応したXiaomi「Buds 6」がお得に購入できるセール情報を紹介。",
+          "takeaway": "軽やかな装着感と高音質を両立したXiaomiのワイヤレスイヤホンがお買い得。",
+          "keyPoints": [
+            "耳を密閉しない快適なセミインイヤー設計",
+            "ハイレゾ対応と空間オーディオ機能を搭載"
+          ],
+          "tags": [
+            "イヤホン",
+            "ガジェット",
+            "セール"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-amazon-xiaomi-buds-6/",
+          "image": "https://media.loom-app.com/loom/2026/12/30/214499e6-6b0b-463e-a6dd-129948f2cdb9/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "generatedAt": "2026-12-30 11:40 JST",
       "overview": "2026-12-30の国内外7ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、ガジェット、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。",
