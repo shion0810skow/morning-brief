@@ -1,6 +1,496 @@
 {
   "digests": [
     {
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01 11:42 JST",
+      "overview": "全7ジャンルから厳選した最新のテクノロジー、音楽機材、ガジェットなどの注目ニュースをお届けします。今日の朝刊では、特にメカ・機構系ロボットの進化や最新の電子楽器情報にスポットライトを当てています。",
+      "articles": [
+        {
+          "id": "2027-01-01-techno-01",
+          "category": "techno",
+          "featured": true,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "2026年のベストトラックを発表（Mixmag）",
+          "summary": "音楽メディアMixmagが選ぶ、2026年を代表する最高のトラック群を紹介する総括ガイド。シーンを賑わせた数々の名曲を振り返ります。",
+          "takeaway": "2026年の音楽シーンを彩ったベストトラックが決定。",
+          "keyPoints": [
+            "Mixmagによる年間ベストトラックの総括",
+            "今年のクラブシーンを象徴する楽曲群"
+          ],
+          "tags": [
+            "techno",
+            "music",
+            "2026"
+          ],
+          "url": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
+          "image": null
+        },
+        {
+          "id": "2027-01-01-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "DJ Mag",
+          "title": "「Nibirii Festival 2027」第1弾ラインナップ発表",
+          "summary": "ドイツで開催される大型フェスティバル「Nibirii Festival 2027」の出演アーティスト第1弾が発表されました。デボラ・デ・ルカやコボシルらの出演が決定しています。",
+          "takeaway": "ドイツの人気フェスが来年へ向け豪華出演陣を解禁。",
+          "keyPoints": [
+            "Deborah De LucaやKobosilが出演予定",
+            "ドイツの大型フェスティバル"
+          ],
+          "tags": [
+            "techno",
+            "festival",
+            "dj"
+          ],
+          "url": "https://djmag.com/news/nibirii-festival-2027-line-first-names-announced",
+          "image": null
+        },
+        {
+          "id": "2027-01-01-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "DJ Mag",
+          "title": "フランク・オーシャン、6年ぶりとなる新曲をリリース",
+          "summary": "長らく新譜の噂が飛び交っていたフランク・オーシャンが、ついにインスタグラムの投稿を通じて約6年ぶりとなる新曲を初披露しました。",
+          "takeaway": "ファン待望のフランク・オーシャンによる新曲がSNSで突如公開。",
+          "keyPoints": [
+            "6年ぶりの新曲リリース",
+            "Instagram投稿で発表"
+          ],
+          "tags": [
+            "techno",
+            "artist",
+            "release"
+          ],
+          "url": "https://djmag.com/news/frank-ocean-debuts-first-new-song-six-years",
+          "image": null
+        },
+        {
+          "id": "2027-01-01-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "2026年ベスト・ハードウェア実験音楽シンセサイザー特集",
+          "summary": "ドローンマシンや魅惑的なノイズボックスなど、2026年に登場した革新的なハードウェア実験音楽シンセサイザーの傑作群を一挙に紹介します。",
+          "takeaway": "2026年の実験的ハードウェアシンセの名機を振り返る。",
+          "keyPoints": [
+            "ドローンマシンやノイズボックスを網羅",
+            "ハードウェアシンセの年間ベスト"
+          ],
+          "tags": [
+            "gear",
+            "synth",
+            "hardware"
+          ],
+          "url": "https://synthanatomy.com/2026/12/best-hardware-experimental-synthesizer-releases-2026.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Best-Hardware-experimental-synthesizer-releases-2026.jpg"
+        },
+        {
+          "id": "2027-01-01-gear-05",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Arturia、モジュラー心臓部を持つドラムマシン最終アプデ「Spark 2.5」リリース",
+          "summary": "Arturiaがプラグイン・ドラムマシンの最終アップデートとなる「Spark 2.5」をサプライズリリース。ネイティブApple Silicon対応やVST3サポートが追加されました。",
+          "takeaway": "人気ドラムマシン・プラグインの最終版がApple Siliconに対応。",
+          "keyPoints": [
+            "Spark 2.5のサプライズリリース",
+            "Apple SiliconおよびVST3をネイティブサポート"
+          ],
+          "tags": [
+            "gear",
+            "plugin",
+            "drummachine"
+          ],
+          "url": "https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Arturia-Spark-2.5.jpg"
+        },
+        {
+          "id": "2027-01-01-gear-06",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Eowave「Redondances」発売：アナログフィルター搭載ステレオディレイ",
+          "summary": "Superboothで発表されていたEowaveのクアッドヘッド・ステレオディレイ「Redondances」が遂に発売開始。内蔵アナログフィルターとフィードバック制御を備えています。",
+          "takeaway": "アナログフィルターを備えた注目のクアッドヘッド・ステレオディレイが登場。",
+          "keyPoints": [
+            "クアッドヘッドのステレオディレイ",
+            "アナログフィルターとフィードバック機能を搭載"
+          ],
+          "tags": [
+            "gear",
+            "delay",
+            "eurorack"
+          ],
+          "url": "https://synthanatomy.com/2026/12/eowave-redondances-a-quad-head-stereo-delay-with-analog-filtering-and-feedback.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Eowave-Redondances.jpg"
+        },
+        {
+          "id": "2027-01-01-gear-07",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "2026年ベスト・ギターギア：今年のお気に入りモデル",
+          "summary": "2026年にリリースされたギターやアンプの中から、実際に所有したくなるほど魅力的だった筆者イチオシの製品群をピックアップして紹介します。",
+          "takeaway": "2026年に登場した数あるギターギアの中から特に優れた名機を厳選。",
+          "keyPoints": [
+            "今年リリースされた注目のギター＆アンプ",
+            "執筆者が選ぶリアルに欲しい機材"
+          ],
+          "tags": [
+            "gear",
+            "guitar",
+            "amplifier"
+          ],
+          "url": "https://www.gearnews.com/best-guitar-gear-2026-favourites-from-this-year/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/12/Personal-Highlights-2026-.jpg"
+        },
+        {
+          "id": "2027-01-01-cars-08",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "マツダの新型「CX-5」の乗り味は“Zoom Zoom”なのか？ロングドライブで再確認",
+          "summary": "マツダのCX-5純正エアロパッケージ「シグネチャースタイル」を装着したモデルに試乗。エアロパーツのトータルコーディネートと走りの質感を探ります。",
+          "takeaway": "純正エアロを備えたマツダCX-5のロングドライブ試乗インプレッション。",
+          "keyPoints": [
+            "シグネチャースタイル（エアロパッケージ）を試乗",
+            "マツダらしい走りの魅力を再確認"
+          ],
+          "tags": [
+            "cars",
+            "mazda",
+            "suv"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2167866.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/866/010.jpg"
+        },
+        {
+          "id": "2027-01-01-cars-09",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "スバル、「インプレッサ」日本仕様車の生産を2027年夏ごろに終了へ",
+          "summary": "スバルは1月1日、日本国内向け「インプレッサ」の生産を2027年夏季頃に終了することを明らかにしました。",
+          "takeaway": "スバルの主力車種インプレッサの日本向け生産が2027年夏で終了へ。",
+          "keyPoints": [
+            "2027年夏ごろに日本仕様の生産終了",
+            "スバルからの公式発表"
+          ],
+          "tags": [
+            "cars",
+            "subaru",
+            "impreza"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/2167800.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2167/800/001.jpg"
+        },
+        {
+          "id": "2027-01-01-cars-10",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Response",
+          "title": "トーヨータイヤ、ニュルで鍛えた『スポーツ R』など2つの“プロクセス”を発表",
+          "summary": "トーヨータイヤが2027年の新体制方針を掲げ、ニュルブルクリンクで開発された『スポーツ R』とSUV向けの『ST III ラギッド』の2つのプロクセス新モデルを発表しました。",
+          "takeaway": "ニュルブルクリンクで鍛え上げられた新型プロクセスシリーズが登場。",
+          "keyPoints": [
+            "スポーツ RとST III ラギッドを新展開",
+            "過酷な環境で鍛えられたタイヤ技術"
+          ],
+          "tags": [
+            "cars",
+            "toyotires",
+            "tires"
+          ],
+          "url": "https://response.jp/article/2027/01/01/420902.html",
+          "image": "https://response.jp/imgs/ogp_f/2275615.jpg"
+        },
+        {
+          "id": "2027-01-01-tech-11",
+          "category": "tech",
+          "featured": true,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "ESP32-S3のマルチダイ・パッケージ内部構造を徹底解剖",
+          "summary": "高いコストパフォーマンスでWi-FiやBLE機能を追加できるEspressifのMCU「ESP32-S3」。その内部パッケージ構造の秘密と魅力を詳しく紐解きます。",
+          "takeaway": "人気マイコンESP32-S3のマルチダイ構造の内部を詳細に解説。",
+          "keyPoints": [
+            "EspressifのESP32-S3 MCUをピックアップ",
+            "優れたコストパフォーマンスと無線機能を両立"
+          ],
+          "tags": [
+            "tech",
+            "mcu",
+            "hardware"
+          ],
+          "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg"
+        },
+        {
+          "id": "2027-01-01-tech-12",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "猫の攻撃をかわす！モーター走行で移動する自走式クリスマスツリー",
+          "summary": "猫にツリーを破壊される悩みを解決するため、開発者がクリスマスツリーを自走式ロボット化。自己位置推定機能を備えて部屋中を移動します。",
+          "takeaway": "猫の猛攻から逃れるため、クリスマスツリーが自走ロボットに進化。",
+          "keyPoints": [
+            "猫による被害を防ぐための自走式ツリー",
+            "モーター駆動とロケーション機能を搭載"
+          ],
+          "tags": [
+            "tech",
+            "robotics",
+            "diy"
+          ],
+          "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg"
+        },
+        {
+          "id": "2027-01-01-tech-13",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "卓球をマスターしたヒューマノイドロボット、ロボット工学の大きな突破口に",
+          "summary": "内蔵カメラの映像のみを頼りに人間のヒューマノイドロボットが卓球をプレイすることに成功。ロボット導入コストの大幅削減や活動環境の拡大につながる大きな成果です。",
+          "takeaway": "カメラ映像のみで卓球を行うヒューマノイドロボットのブレイクスルー。",
+          "keyPoints": [
+            "完全オンボードカメラのみで卓球を実現",
+            "ロボットの低コスト化と適応力拡大への道を開く"
+          ],
+          "tags": [
+            "tech",
+            "robotics",
+            "ai"
+          ],
+          "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+          "image": "https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1200&height=600&coordinates=0%2C1032%2C0%2C218"
+        },
+        {
+          "id": "2027-01-01-tech-14",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "TARSBOT、実世界AIをデモから実際の工場フロアへ展開",
+          "summary": "これまでステージ上のデモやデクステラスハンドの実験が中心だった「身を宿したAI（Embodied AI）」を、実際の製造現場で実用化するためのアプローチに迫ります。",
+          "takeaway": "実世界AIロボットの技術がデモ段階から工場現場での実用化へ移行。",
+          "keyPoints": [
+            "TARSBOTによる実証から現場へのシフト",
+            "産業用としてのロボットAIの進化"
+          ],
+          "tags": [
+            "tech",
+            "ai",
+            "robotics"
+          ],
+          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "image": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107"
+        },
+        {
+          "id": "2027-01-01-gadgets-15",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "災害時の備えに：月額不要で5年使える防災用モバイルWi-Fiルーター",
+          "summary": "慶洋エンジニアリングが発売した防災用モバイルWi-Fiルーター「AN-S117+」。バッテリーレス設計と耐熱耐寒仕様により、災害時でも安全に通信環境を確保できます。",
+          "takeaway": "5年間のデータ備蓄が可能なバッテリーレス防災Wi-Fiルーターが登場。",
+          "keyPoints": [
+            "月額料金不要で5年間データを保持",
+            "バッテリーレス設計と優れた耐候性"
+          ],
+          "tags": [
+            "gadgets",
+            "wifi",
+            "disaster-prevention"
+          ],
+          "url": "https://www.gizmodo.jp/article/bosaiyo-mobile-wifi-ans117/",
+          "image": "https://media.loom-app.com/loom/2026/12/29/8eee015c-8bbf-477d-99aa-4e6d70d3809b/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2027-01-01-gadgets-16",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "土を掘り進み地盤を理解する『Dune』のサンドワーム型自律プローブ",
+          "summary": "チューリッヒ工科大学が開発した自律型自己掘削プローブ。2つのアンカーで地中を進みながら土の力学的挙動を測定し、重機の入れない場所の地盤調査を効率化します。",
+          "takeaway": "地中を自律的に掘り進み地盤を調査するユニークな試作プローブ。",
+          "keyPoints": [
+            "チューリッヒ工科大学による自律掘削ロボット",
+            "狭小地や洋上の地盤調査を効率化"
+          ],
+          "tags": [
+            "gadgets",
+            "robotics",
+            "research"
+          ],
+          "url": "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/",
+          "image": "https://media.loom-app.com/loom/2026/12/31/b6536baa-65ae-45ec-8671-e0fef328f925/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2027-01-01-gadgets-17",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "AI時代に大活躍！指輪型超小型ボイスレコーダー「Pebble Index 01」",
+          "summary": "AI時代に非常にマッチする指輪型の超小型ボイスレコーダー「Pebble Index 01」。日常のアイデアやメモを逃さず記録できる、今年手に入れたいマストバイガジェットです。",
+          "takeaway": "AI時代に最適な指輪型デザインの超小型ボイスレコーダー。",
+          "keyPoints": [
+            "リング型の極小ボイスレコーダー",
+            "AI時代の記録・メモツールとして高評価"
+          ],
+          "tags": [
+            "gadgets",
+            "wearable",
+            "ai"
+          ],
+          "url": "https://www.gizmodo.jp/article/2612-pebble-index-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/68eefb0c-a10d-40be-8477-f6fd8aeeebd6/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2027-01-01-travel-18",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "チャイナエアライン、最大18％オフの「HOLIDAY SUPER SALE」を開催中",
+          "summary": "チャイナエアラインは日本発の台湾・アジア・オセアニア・ヨーロッパ・アメリカ行きの全路線を対象としたセールを実施中。台湾行きは最大12％割引となります。",
+          "takeaway": "",
+          "keyPoints": [
+            "海外旅行がお得になるホリデーセール",
+            "台湾行き路線が最大12％オフ"
+          ],
+          "tags": [
+            "travel",
+            "airline",
+            "sale"
+          ],
+          "url": "https://www.traicy.com/posts/20270101402609/",
+          "image": "https://www.traicy.com/wp-content/uploads/2023/09/DSC_4821.jpeg"
+        },
+        {
+          "id": "2027-01-01-travel-19",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ヒルトン横浜、「ルージュをまとった苺のアフタヌーンティー」を1月4日より開催",
+          "summary": "ヒルトン横浜にて、甘酸っぱい苺をふんだんに使った「ルージュをまとった苺のアフタヌーンティー Winter / Spring」が1月4日から期間限定で提供されます。",
+          "takeaway": "ヒルトン横浜で真っ赤な苺を主役にした華やかなアフタヌーンティーが開始。",
+          "keyPoints": [
+            "1月4日から5月5日までの長期開催",
+            "苺をテーマにした多彩なスイーツを提供"
+          ],
+          "tags": [
+            "travel",
+            "hotel",
+            "gourmet"
+          ],
+          "url": "https://www.traicy.com/posts/20270101395057/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/12/55555.jpg"
+        },
+        {
+          "id": "2027-01-01-travel-20",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ANA、降雪による影響で札幌/千歳など全国の空港発着便に特別対応を実施",
+          "summary": "強い冬型の気圧配置による降雪予報を受け、全日本空輸（ANA）は札幌/千歳や名古屋/中部などをはじめとする全国の対象空港発着便で航空券の特別対応を実施します。",
+          "takeaway": "大雪の影響に伴い、ANAが対象便の変更・払い戻し等の特別対応を実施。",
+          "keyPoints": [
+            "降雪予報に伴う運航への影響に対応",
+            "全国の多数の空港発着便が対象に"
+          ],
+          "tags": [
+            "travel",
+            "ana",
+            "flight"
+          ],
+          "url": "https://www.traicy.com/posts/20261231402775/",
+          "image": "https://www.traicy.com/wp-content/uploads/2020/12/NH-3.jpg"
+        },
+        {
+          "id": "2027-01-01-lifehack-21",
+          "category": "lifehack",
+          "featured": true,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "底を押すだけで水だけ抜けるパール金属の「米とぎボウル」が便利",
+          "summary": "お米を研ぐ際にお米がこぼれてしまう悩みを解消。底面を一押しするだけで簡単に水だけを排出できる軽量な米とぎボウルが日々の調理を快適にします。",
+          "takeaway": "底面のプッシュで水切りが簡単にできる便利な米とぎ用ボウル。",
+          "keyPoints": [
+            "パール金属の使い勝手の良い軽量設計ボウル",
+            "お米をこぼさずにスムーズな水切りが可能"
+          ],
+          "tags": [
+            "lifehack",
+            "kitchen",
+            "cooking"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-pearl-metal-kometogi-bowl/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/dd9c129d-1d9c-4a90-88ac-ac4ec5c9f48d/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2027-01-01-lifehack-22",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "デスクに置きたくなるデザイン！Qi2対応3in1ワイヤレス充電器「WILL」",
+          "summary": "インテリアに馴染む洗練されたカラー展開が魅力の3in1ワイヤレス充電器「WILL」。Qi2規格に対応し、スマホやイヤホン、スマートウォッチを同時に充電できます。",
+          "takeaway": "デザイン性と機能性を両立したデスクに馴染む3in1ワイヤレス充電器。",
+          "keyPoints": [
+            "インテリア性の高いモスグリーンとバニラの2色展開",
+            "Qi2規格対応で複数デバイスを同時にワイヤレス充電"
+          ],
+          "tags": [
+            "lifehack",
+            "charger",
+            "interior"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-amazon-unleasy-will/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/81b2a261-886b-411e-8427-cc134543b9b5/original.jpg?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2027-01-01-lifehack-23",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "「パン専用」をやめたら大活躍！ホームベーカリーでお餅作りに挑戦",
+          "summary": "パン作り以外の使い道に悩んでいたホームベーカリーですが、「お餅が作れる」機能をきっかけに出番が急増。多彩なアレンジで食卓の定番家電として復活を遂げました。",
+          "takeaway": "お餅作りをきっかけにホームベーカリーの活用法が大きく拡大。",
+          "keyPoints": [
+            "もち米と水だけで手軽にできるお餅づくり",
+            "調理の幅が広がり眠っていた家電が復活"
+          ],
+          "tags": [
+            "lifehack",
+            "home-appliances",
+            "recipe"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-home-bakery-revival/",
+          "image": "https://media.loom-app.com/loom/2026/12/22/0d71d301-a1a3-4a0d-a6e9-e4d876ee04bc/original.png?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "generatedAt": "2026-12-31 11:37 JST",
       "overview": "本日の朝刊では、最新の音楽機材やメカ・機構系ロボット技術、注目のガジェットからライフハックまで、厳選した22件のトピックをお届けします。",
