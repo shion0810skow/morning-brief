@@ -1,6 +1,421 @@
 {
   "digests": [
     {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02 11:40 JST",
+      "overview": "2027-01-02の国内外7ジャンル（テクノ・音楽、音楽機材、クルマ、最新技術・メカ、ガジェット、旅行、ライフハック）の最新ニュースを自動収集・日本語化しました。",
+      "articles": [
+        {
+          "id": "2027-01-02-techno-01",
+          "category": "techno",
+          "featured": true,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "ラゴスのレイヴスは、クラブ カルチャーからの逃避として設立されました。今、彼らはそれのように見え始めています。",
+          "summary": "ラゴスのレイブ シーンは、都市の従来のナイトライフの階層に代わる解放的な選択肢として、目立たない場所で誕生しました。現在、急騰するステージングコスト、主流の観客、そして忍び寄るVIP文化が、それでも構築されているアンダーグラウンドを守れるかどうかを試している。",
+          "takeaway": "ラゴスのレイブ シーンは、都市の従来のナイトライフの階層に代わる解放的な選択肢として、目立たない場所で誕生しました。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/feature/lagos-nigeria-rave-scene-club-culture-queer-underground-report",
+          "image": null
+        },
+        {
+          "id": "2027-01-02-techno-02",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "DJ Mag",
+          "title": "Big Audio DynamiteおよびDreadzone創設メンバーのグレッグ・ロバーツが70歳で死去",
+          "summary": "<div class=\"clearfix text-formatted field field--name-field-standfirst field--type-text-long field--label-hidden field__item\"><p>彼は短い闘病生活の後、クリスマスイブに亡くなりました</p> </div>",
+          "takeaway": "DJ Mag 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "DJ",
+            "ダンスミュージック"
+          ],
+          "url": "https://djmag.com/news/greg-roberts-big-audio-dynamite-and-dreadzone-founding-member-dies-aged-70",
+          "image": null
+        },
+        {
+          "id": "2027-01-02-techno-03",
+          "category": "techno",
+          "featured": false,
+          "lang": "en",
+          "source": "Mixmag",
+          "title": "パチャ・ニューヨーク（旧ブルックリン・ミラージュ）を出たまま行方不明になった男性死亡",
+          "summary": "同氏の失踪は、以前にクラブ参加者2人が失踪後に死亡しているのが発見された近くの地域の安全性を巡るさらなる不安を引き起こした",
+          "takeaway": "同氏の失踪は、以前にクラブ参加者2人が失踪後に死亡しているのが発見された近くの地域の安全性を巡るさらなる不安を引き起こした。",
+          "keyPoints": [],
+          "tags": [
+            "テクノ",
+            "クラブ"
+          ],
+          "url": "https://mixmag.net/read/man-reported-missing-after-leaving-pacha-new-york-formerly-brooklyn-mirage-news",
+          "image": null
+        },
+        {
+          "id": "2027-01-02-gear-01",
+          "category": "gear",
+          "featured": true,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "2027 年新年明けましておめでとうございます: プラグインを構築しなかった総括と将来の展望",
+          "summary": "2027 年の新年が明けましておめでとうございます。私はプラグインを構築しなかったということの要約と、Synth Anatomy の将来についての考察です。 2026 年はもはや歴史です。 2027年の初日が明けました。",
+          "takeaway": "2027 年の新年が明けましておめでとうございます。",
+          "keyPoints": [],
+          "tags": [
+            "シンセ",
+            "電子楽器"
+          ],
+          "url": "https://synthanatomy.com/2027/01/happy-new-year-2027-a-recap-i-didnt-build-a-plugin-and-a-look-into-the-future.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2027/01/2027-Synth-Anatomy.jpg"
+        },
+        {
+          "id": "2027-01-02-gear-02",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Gearnews",
+          "title": "2027 年にギターをより効果的に学ぶ方法",
+          "summary": "ギターをより効果的に学ぶ方法を理解することは、上達するために不可欠です。ここでは初心者の壁を突破する方法を紹介します。",
+          "takeaway": "ギターをより効果的に学ぶ方法を理解することは、上達するために不可欠です。",
+          "keyPoints": [],
+          "tags": [
+            "音楽機材",
+            "シンセ"
+          ],
+          "url": "https://www.gearnews.com/how-to-learn-guitar-more-effectively-in-2027/",
+          "image": "https://cdn-uploads.gearnews.com/uploads/2026/01/2027-Guitar-Practice-.jpg"
+        },
+        {
+          "id": "2027-01-02-gear-03",
+          "category": "gear",
+          "featured": false,
+          "lang": "ja",
+          "source": "DTMステーション",
+          "title": "ゲーム感覚で作曲できる!?ゲームコントローラで演奏する無料の新感覚DAW「RyotaDAW」",
+          "summary": "ゲームコントローラのボタンを押すだけでメロディが弾けて、そのまま曲作りまでできてしまうユニークなDAW、RyotaDAWが2026年12月に公開されました。ブラウザーで動くWebアプリなのでインストールは一切不要、しかも [&#8230;]",
+          "takeaway": "ゲームコントローラのボタンを押すだけでメロディが弾けて、そのまま曲作りまでできてしまうユニークなDAW、RyotaDAWが2026年12月に公開されました。",
+          "keyPoints": [],
+          "tags": [
+            "DTM",
+            "制作機材"
+          ],
+          "url": "https://www.dtmstation.com/archives/83225.html",
+          "image": "https://www.dtmstation.com/wp-content/uploads/2026/12/IMG_9157.jpg"
+        },
+        {
+          "id": "2027-01-02-gear-04",
+          "category": "gear",
+          "featured": false,
+          "lang": "en",
+          "source": "Synth Anatomy",
+          "title": "Behringer JT-4000 Micro がカスタム シンセ エンジン用の非公式 SDK を入手",
+          "summary": "Helge Sverre は、カスタム シンセ エンジンを作成できる Behringer JT-4000 マイクロ シンセサイザー用の非公式 SDK を作成しました。 2026 年はハードウェア シンセサイザーのカスタム ファームウェアの年でした。集団をリードしているのは、",
+          "takeaway": "Helge Sverre は、カスタム シンセ エンジンを作成できる Behringer JT-4000 マイクロ シンセサイザー用の非公式 SDK を作成しました。",
+          "keyPoints": [],
+          "tags": [
+            "シンセ",
+            "電子楽器"
+          ],
+          "url": "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html",
+          "image": "https://synthanatomy.com/wp-content/uploads/2026/12/Behringer-JT-4000-Micro-SDK.jpg"
+        },
+        {
+          "id": "2027-01-02-cars-01",
+          "category": "cars",
+          "featured": true,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "BYD「ラッコ」、激戦区のスーパートールワゴンにいち早く投入したBEVの魅力と課題",
+          "summary": "「未来の軽を、ちょっとお先に」というフレーズで登場したBYDの軽BEV（バッテリ電気自動車）「ラッコ」。賛否両論、さまざまな話題を呼んだ1台だ。日本の軽自動車市場を徹底的に睨み、激戦区といえるスーパートールワゴンにいち早くBEVを投入。本来であれば日本メーカーがそれをやるべき立場だったはずだが、いまだスーパートールワゴンにBEVは出現せず。明確な姿勢を示しているのはホンダのN-BOXを2028年にBEV化するのみである。空力、重量、そして電費に不利なスーパートールワゴンには時期尚早との慎重な判断があるのだろう。だが、BYDはそこにいち早く対応した。",
+          "takeaway": "「未来の軽を、ちょっとお先に」というフレーズで登場したBYDの軽BEV（バッテリ電気自動車）「ラッコ」。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2168784.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/784/025.jpg"
+        },
+        {
+          "id": "2027-01-02-cars-02",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Response",
+          "title": "日本導入は今春！ カワサキの新型アドベンチャー『KLE500 SE S スマートライド』実車をチェック！",
+          "summary": "Response が報じた最新ニュースです。詳しい内容は元記事から確認できます。",
+          "takeaway": "Response が報じた最新ニュースです。",
+          "keyPoints": [],
+          "tags": [
+            "自動車",
+            "モビリティ"
+          ],
+          "url": "https://response.jp/article/2027/01/02/420916.html",
+          "image": "https://response.jp/imgs/ogp_f/2275387.jpg"
+        },
+        {
+          "id": "2027-01-02-cars-03",
+          "category": "cars",
+          "featured": false,
+          "lang": "ja",
+          "source": "Car Watch",
+          "title": "スズキの「e SKY」で一般道を走ったら、ユーザーに寄り添うような優しい軽バッテリEVだった",
+          "summary": "ガソリン軽ユーザーが違和感なく、これまでの運転感覚を変えることなく、スムーズにEV（電気自動車）へ乗り替えられる軽EVとして誕生した、スズキ「e SKY」。2026年10月に発表、11月に発売されてからあっという間に受注台数4000台超となり、当初の月販目標1000台を大きく上まわる大健闘を見せている。すでに2026年8月にクローズドコースでプロトタイプに試乗し、その実力を実感してはいるが、だからこそ一般道で試乗する機会を心待ちにしていた。過去の経験から、クローズドコースは路面状態が安定しているため、そこでよいと感じても一般道で同じように感じるとは限らな",
+          "takeaway": "ガソリン軽ユーザーが違和感なく、これまでの運転感覚を変えることなく、スムーズにEV（電気自動車）へ乗り替えられる軽EVとして誕生した、スズキ「e SKY」。",
+          "keyPoints": [],
+          "tags": [
+            "クルマ",
+            "新車"
+          ],
+          "url": "https://car.watch.impress.co.jp/docs/news/impression/2168618.html",
+          "image": "https://car.watch.impress.co.jp/img/car/list/2168/618/001.jpg"
+        },
+        {
+          "id": "2027-01-02-tech-01",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "オールドスクールノーコードアニメーションLEDサイン",
+          "summary": "スルーホール部品の山をはんだ付けするのは好きですか?すべてのプロジェクトで最新のマイクロコントローラーを使用することを嘲笑しますか? LEDは好きですか？次のいずれかに「はい」と答えた場合は…",
+          "takeaway": "Hackaday 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "DIYメカ",
+            "機構設計"
+          ],
+          "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png"
+        },
+        {
+          "id": "2027-01-02-tech-02",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "ビデオフライデー: 2026 年のロボット ホリデーを祝いましょう!",
+          "summary": "Video Friday は、IEEE Spectrum ロボット工学の友人によって収集された素晴らしいロボット工学ビデオを毎週選択したものです。また、今後数か月間行われるロボット イベントの週次カレンダーも掲載します。あなたのイベントを含めてお送りください。 ICRA 2027 : 2027 年 5 月 24 ～ 28 日、ソウル R",
+          "takeaway": "Video Friday は、IEEE Spectrum ロボット工学の友人によって収集された素晴らしいロボット工学ビデオを毎週選択したものです。",
+          "keyPoints": [],
+          "tags": [
+            "ロボット工学",
+            "最新機構"
+          ],
+          "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+          "image": "https://spectrum.ieee.org/media-library/image.gif?id=68995996&width=1200&height=600&coordinates=0%2C177%2C0%2C177"
+        },
+        {
+          "id": "2027-01-02-tech-03",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "Hackaday",
+          "title": "HENON — 有害なキューブサット",
+          "summary": "私たちは通常、CubeSat を、旅行に連れて行かれるミニマリストの衛星として見ていますが、欧州宇宙機関の HENON は、独自に開発する衛星です。あ…",
+          "takeaway": "私たちは通常、CubeSat を、旅行に連れて行かれるミニマリストの衛星として見ていますが、欧州宇宙機関の HENON は、独自に開発する衛星です。",
+          "keyPoints": [],
+          "tags": [
+            "DIYメカ",
+            "機構設計"
+          ],
+          "url": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+          "image": "https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp"
+        },
+        {
+          "id": "2027-01-02-tech-04",
+          "category": "tech",
+          "featured": false,
+          "lang": "en",
+          "source": "IEEE Spectrum",
+          "title": "人型ロボットが脚から一歩退く",
+          "summary": "完全な人型ロボットの約束は、人間の形態を複製することによって、人間が現在行っているあらゆる種類の仕事に迅速に統合できるようになるということです。今のところ、この約束は実現されていない。派手で注目を集めるデモにもかかわらず、人型ロボットはまだ普及していない",
+          "takeaway": "完全な人型ロボットの約束は、人間の形態を複製することによって、人間が現在行っているあらゆる種類の仕事に迅速に統合できるようになるということです。",
+          "keyPoints": [],
+          "tags": [
+            "ロボット工学",
+            "最新機構"
+          ],
+          "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68933859&width=1200&height=600&coordinates=0%2C255%2C0%2C256"
+        },
+        {
+          "id": "2027-01-02-gadgets-01",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "水銀のような美しさ。オランダ発のiPhone Duoアルミ製バンパー",
+          "summary": "オランダでデザインされた航空宇宙グレードのアルミニウム合金製iPhone Duo用バンパー。シルバー、ゴールド、マットブラックの3色展開で価格は1万9900円から2万9900円、3月中旬発売予定。",
+          "takeaway": "オランダでデザインされた航空宇宙グレードのアルミニウム合金製iPhone Duo用バンパー。",
+          "keyPoints": [],
+          "tags": [
+            "ガジェット",
+            "最新ギア"
+          ],
+          "url": "https://www.gizmodo.jp/article/arc-pulse-iphone-duo-aluminum-bumper/",
+          "image": "https://media.loom-app.com/loom/2026/12/25/587e1bc9-489b-4fc0-912f-e405d29220d5/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2027-01-02-gadgets-02",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "スズキ「e SKY」を買ったMT派の筆者、初EVに約1カ月乗って分かった電費と走り",
+          "summary": "スズキ初の軽乗用EV「e SKY」を約322万円で購入し、11月23日に納車されました。 筆者がここ10年ぐらいで所有してきたクルマはすべてスズキ車で、いずれもマニュアルトランスミッション(MT)車です。アルトワークスからスイフトスポーツへと乗り換え、その後、安全装備がより充実したスイフトスポーツに買い替えました。",
+          "takeaway": "スズキ初の軽乗用EV「e SKY」を約322万円で購入し、11月23日に納車されました。",
+          "keyPoints": [],
+          "tags": [
+            "PC周辺機器",
+            "ガジェット"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2168688.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2168/688/PH01a.jpg"
+        },
+        {
+          "id": "2027-01-02-gadgets-03",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "Gizmodo Japan",
+          "title": "「ちょっと外でタブレット作業」の相棒。550円で手に入る中綿入りバッグ",
+          "summary": "スタンダードプロダクツのソフトナイロンクロスボディバッグは税込550円。30×22.5×7cmのサイズで中綿入りのため、9.7インチタブレットやキーボード、小物を身軽に持ち運べる。",
+          "takeaway": "スタンダードプロダクツのソフトナイロンクロスボディバッグは税込550円。",
+          "keyPoints": [],
+          "tags": [
+            "ガジェット",
+            "最新ギア"
+          ],
+          "url": "https://www.gizmodo.jp/article/standard-products-cross-body-bag/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/8d3e5dff-b782-40f2-9122-61c62651fa0b/original.jpg?w=1200&h=630"
+        },
+        {
+          "id": "2027-01-02-gadgets-04",
+          "category": "gadgets",
+          "featured": false,
+          "lang": "ja",
+          "source": "PC Watch",
+          "title": "【大河原克行の「パソコン業界、東奔西走」】顧客満足度6割台に下がる恐れも。デル宮崎拠点がAI本格導入に慎重な理由",
+          "summary": "PC Watch が報じた最新ニュースです。詳しい内容は元記事から確認できます。",
+          "takeaway": "PC Watch が報じた最新ニュースです。",
+          "keyPoints": [],
+          "tags": [
+            "PC周辺機器",
+            "ガジェット"
+          ],
+          "url": "https://pc.watch.impress.co.jp/docs/column/gyokai/2168642.html",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2168/642/1.jpg"
+        },
+        {
+          "id": "2027-01-02-travel-01",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "ヤフートラベル、「スイート＆クラブ」を開催中 1月9日正午まで",
+          "summary": "LINEヤフーは、旅行予約サイト「Yahoo!トラベル（ヤフートラベル）」で、スイートルームやクラブフロアなど、ワンランク上の客室がお得になる「スイート＆クラブ」を1月1日正午から9日正午まで開催している。 対象ホテルの 投稿 ヤフートラベル、「スイート＆クラブ」を開催中 1月9日正午まで は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "TRAICY 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20270102402831/",
+          "image": "https://www.traicy.com/wp-content/uploads/2027/01/y_suiteclub.jpg"
+        },
+        {
+          "id": "2027-01-02-travel-02",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "アメリカ、航空保安料を空港の保安設備投資に充てる「SAFEGUARDS法」が成立 検査機器の刷新加速へ",
+          "summary": "アメリカ国土安全保障省（DHS）と運輸保安庁（TSA）は12月31日、旅客が支払う航空保安料を空港の保安インフラと次世代の保安検査機器の整備に充てる「SAFEGUARDS法（航空保安資金法）」にトランプ大統領が署名し、成 投稿 アメリカ、航空保安料を空港の保安設備投資に充てる「SAFEGUARDS法」が成立 検査機器の刷新加速へ は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "TRAICY 発の注目ニュース。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20270102402818/",
+          "image": "https://www.traicy.com/wp-content/uploads/2025/07/TSA.jpg"
+        },
+        {
+          "id": "2027-01-02-travel-03",
+          "category": "travel",
+          "featured": false,
+          "lang": "ja",
+          "source": "TRAICY",
+          "title": "「ノーガ新宿御苑」、7月15日開業",
+          "summary": "野村不動産と野村不動産ホテルズは、「ノーガ新宿御苑」を7月15日に開業する。 建物は14階建て。客室はガーデンサイド、パノラマ、御苑スイートなど9タイプ全72室を設けた。全室30平米以上で、バルコニーを備え、新宿御苑を望 投稿 「ノーガ新宿御苑」、7月15日開業 は TRAICY（トライシー） に最初に表示されました。",
+          "takeaway": "野村不動産と野村不動産ホテルズは、「ノーガ新宿御苑」を7月15日に開業する。",
+          "keyPoints": [],
+          "tags": [
+            "旅行",
+            "航空・ホテル"
+          ],
+          "url": "https://www.traicy.com/posts/20270102386098/",
+          "image": "https://www.traicy.com/wp-content/uploads/2026/10/s-sub14.jpg"
+        },
+        {
+          "id": "2027-01-02-lifehack-01",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "イヤホンを変えただけ。音で決めたソニー「WF-1000XM6」で、聴き慣れた曲が新鮮に響いた",
+          "summary": "2026年のベストバイは、ソニーの完全ワイヤレスイヤホン「WF-1000XM6」。音楽を毎日聴くからこそ、音にもこだわりたい。久しぶりに家電量販店まで足を運び、店頭でAirPods Pro 3とじっくりと音を聴き比べて決めました。",
+          "takeaway": "2026年のベストバイは、ソニーの完全ワイヤレスイヤホン「WF-1000XM6」。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2612-sony-wf-1000xm6-review/",
+          "image": "https://media.loom-app.com/loom/2026/12/23/2d846214-65f6-4cbc-b223-070feaa7d3c0/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2027-01-02-lifehack-02",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "「100年間も使われ続けている」タスク管理術『アイビー・リー・メソッド』とは？シンプルだから強力",
+          "summary": "100年間使われ続けるシンプルなタスク管理術アイビー・リー・メソッドを紹介します。優先順位の設定と継続のコツを学び生産性を高めましょう。",
+          "takeaway": "100年間使われ続けるシンプルなタスク管理術アイビー・リー・メソッドを紹介します。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2701-the-ivy-lee-productivity-method/",
+          "image": "https://media.loom-app.com/loom/2026/12/28/b3707a84-c191-4279-bfc3-3a0c5f2cf8c4/original.png?w=1200&h=630&f=jpg"
+        },
+        {
+          "id": "2027-01-02-lifehack-03",
+          "category": "lifehack",
+          "featured": false,
+          "lang": "ja",
+          "source": "Lifehacker Japan",
+          "title": "これからの人生が少し楽しみになる。「毎日書評」担当編集が選んだ2026年の5冊",
+          "summary": "自分が大切にしていることに改めて気づいたり、これまでとは違う生き方に目を向けたり。2026年の「印南敦史の毎日書評」から、これからの人生が少し楽しみになる5冊を担当編集が選びました。",
+          "takeaway": "自分が大切にしていることに改めて気づいたり、これまでとは違う生き方に目を向けたり。",
+          "keyPoints": [],
+          "tags": [
+            "ライフハック",
+            "仕事術"
+          ],
+          "url": "https://www.lifehacker.jp/article/2701-best-books-2026-self/",
+          "image": "https://media.loom-app.com/loom/2026/12/29/ec78e8be-da89-4475-91c9-ae4715225a0d/original.jpg?w=1200&h=630&f=jpg"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01 11:42 JST",
       "overview": "全7ジャンルから厳選した最新のテクノロジー、音楽機材、ガジェットなどの注目ニュースをお届けします。今日の朝刊では、特にメカ・機構系ロボットの進化や最新の電子楽器情報にスポットライトを当てています。",
